@@ -395,6 +395,7 @@ function stage4PersonRow(model, npcId) {
   return {
     npcId,
     name: person.identity.name,
+    lineage: Lineages.view(person),
     gender: person.identity.gender,
     pronoun: person.identity.gender === 'male' ? '他' : '她',
     appearance: appearance && typeof appearance === 'object'
@@ -482,6 +483,8 @@ function queryRelationships(input) {
         person.sectName,
         person.officeTitle,
         person.affiliationLabel,
+        person.lineage && person.lineage.speciesName,
+        person.lineage && person.lineage.stateLabel,
         person.realm
       ].join('|').toLowerCase().indexOf(search) >= 0;
     });
@@ -965,6 +968,7 @@ function queryRelationship(input) {
   return Object.freeze({
     npcId,
     name: person.identity.name,
+    lineage: Object.freeze(Lineages.view(person)),
     gender: person.identity.gender,
     pronoun: person.identity.gender === 'male' ? '他' : '她',
     appearance: appearance && typeof appearance === 'object'
@@ -1613,4 +1617,23 @@ function queryWorld(input) {
     recent: page.items,
     nextCursor: page.nextCursor
   });
+}
+
+function queryLineages() {
+  const model = stage4Model();
+  const month = model ? WorldMonth.currentAbsoluteMonth(model) : 0;
+  const events = model && model.systems.world.worldEvents || [];
+  const money = model && model.player && model.player.lingshi || 0;
+  const choices = LineageContent.SPECIES.map(function (row) {
+    return { id: row.id, label: '寻访' + row.name, summary: row.summary };
+  }).concat([{ id: 'corrupted', label: '追查魔气', summary: '循魔气寻找尚存神智的入魔修士。' }]);
+  return readonlyQuery({ species: LineageContent.SPECIES, cost: LineageContent.VISIT_COST,
+    choices: choices.map(function (row) {
+      const visited = events.some(function (event) {
+        return event.type === 'lineage_visit' && event.month === month &&
+          event.participants.indexOf('player') >= 0 && event.tags.indexOf(row.id) >= 0;
+      });
+      return Object.assign({}, row, { available: !!model && !visited && money >= LineageContent.VISIT_COST,
+        reason: visited ? '本月已寻访' : (money < LineageContent.VISIT_COST ? '灵石不足' : '') });
+    }) });
 }

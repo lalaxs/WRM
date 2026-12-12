@@ -3,6 +3,42 @@
 // game-commands.js — command 基座（appearance / action / inventory / shared helpers）
 // Domain files load after this: combat / homestead / social / sect / legacy
 
+// Editor-only preview; never put male indices into the female player save.
+let appearancePreviewGender = 'g';
+let maleAppearancePreview = null;
+let lineageAppearancePreview = { speciesId: 'human', demonic: false };
+
+function commandSetAppearancePreviewTraits(input) {
+  if (state.phase !== 'edit' || !input ||
+      !LineageContent.SPECIES.some(function (row) { return row.id === input.speciesId; }) ||
+      typeof input.demonic !== 'boolean') {
+    return commandResult(false, 'invalid_argument', false, '无效的种族预览参数', null);
+  }
+  lineageAppearancePreview = { speciesId: input.speciesId, demonic: input.demonic };
+  return commandResult(true, 'ok', true, null, lineageAppearancePreview);
+}
+
+function editableAppearance() {
+  return state.phase === 'edit' && appearancePreviewGender === 'b' && maleAppearancePreview
+    ? maleAppearancePreview : state;
+}
+
+function commandSetAppearancePreviewGender(input) {
+  const gender = input && input.gender;
+  if (gender !== 'g' && gender !== 'b') {
+    return commandResult(false, 'invalid_argument', false, '无效的预览性别', null);
+  }
+  if (state.phase !== 'edit') {
+    return commandResult(false, 'invalid_state', false, '请先打开编辑形象', null);
+  }
+  if (gender === 'b' && !maleAppearancePreview) {
+    maleAppearancePreview = randomNieParts('editor-male-preview', 'male');
+  }
+  const changed = appearancePreviewGender !== gender;
+  appearancePreviewGender = gender;
+  return commandResult(true, changed ? 'ok' : 'no_change', changed, null, { gender });
+}
+
 function commandRandomizeAppearance() {
   if (isPersistenceLocked()) {
     return commandResult(
@@ -13,27 +49,30 @@ function commandRandomizeAppearance() {
       null
     );
   }
+  const target = editableAppearance();
+  const random = target === state ? gameRandom : Math.random;
   for (const category of CATS) {
-    const list = NIE[state.gender][category];
+    const list = NIE[target.gender][category];
     const count = Array.isArray(list) ? list.length : 0;
-    state.parts[category] = count > 0
-      ? Math.floor(gameRandom() * count)
+    target.parts[category] = count > 0
+      ? Math.floor(random() * count)
       : 0;
   }
   if (HairRules && typeof HairRules.randomHairParts === 'function') {
     const styled = HairRules.randomHairParts(
-      state.gender,
-      state.parts,
-      (NIE[state.gender].hair_hou || []).length,
-      (NIE[state.gender].hair_qian || []).length,
-      Math.floor(gameRandom() * 1e9)
+      target.gender,
+      target.parts,
+      (NIE[target.gender].hair_hou || []).length,
+      (NIE[target.gender].hair_qian || []).length,
+      Math.floor(random() * 1e9)
     );
-    state.parts.hair_hou = styled.hair_hou;
-    state.parts.hair_qian = styled.hair_qian;
+    target.parts.hair_hou = styled.hair_hou;
+    target.parts.hair_qian = styled.hair_qian;
+    if (Number.isInteger(styled.deco)) target.parts.deco = styled.deco;
   }
-  state.dirty = true;
+  if (target === state) state.dirty = true;
   return commandResult(true, 'ok', true, null, {
-    indices: appearanceIndices()
+    indices: appearanceIndices(target)
   });
 }
 
@@ -58,18 +97,19 @@ function commandStepAppearance(input) {
       null
     );
   }
-  const list = NIE[state.gender][part];
+  const target = editableAppearance();
+  const list = NIE[target.gender][part];
   if (!Array.isArray(list) || list.length === 0) {
     return commandResult(true, 'no_change', false, null, null);
   }
   const offset = Math.trunc(delta);
   if ((part === 'hair_hou' || part === 'hair_qian') && HairRules &&
       typeof HairRules.stepHairPart === 'function') {
-    const beforeHou = state.parts.hair_hou;
-    const beforeQian = state.parts.hair_qian;
+    const beforeHou = target.parts.hair_hou;
+    const beforeQian = target.parts.hair_qian;
     const nextParts = HairRules.stepHairPart(
-      state.gender,
-      state.parts,
+      target.gender,
+      target.parts,
       part,
       offset,
       list.length
@@ -78,9 +118,10 @@ function commandStepAppearance(input) {
         nextParts.hair_qian === beforeQian) {
       return commandResult(true, 'no_change', false, null, null);
     }
-    state.parts.hair_hou = nextParts.hair_hou;
-    state.parts.hair_qian = nextParts.hair_qian;
-    state.dirty = true;
+    target.parts.hair_hou = nextParts.hair_hou;
+    target.parts.hair_qian = nextParts.hair_qian;
+    if (Number.isInteger(nextParts.deco)) target.parts.deco = nextParts.deco;
+    if (target === state) state.dirty = true;
     return commandResult(true, 'ok', true, null, {
       part: part,
       index: nextParts[part],
@@ -88,13 +129,13 @@ function commandStepAppearance(input) {
       hair_qian: nextParts.hair_qian
     });
   }
-  let next = (state.parts[part] + offset) % list.length;
+  let next = (target.parts[part] + offset) % list.length;
   if (next < 0) next += list.length;
-  if (next === state.parts[part]) {
+  if (next === target.parts[part]) {
     return commandResult(true, 'no_change', false, null, null);
   }
-  state.parts[part] = next;
-  state.dirty = true;
+  target.parts[part] = next;
+  if (target === state) state.dirty = true;
   return commandResult(true, 'ok', true, null, {
     part,
     index: next
@@ -138,6 +179,7 @@ function commandSaveAppearance() {
     onSuccess: 'appearance'
   });
   if (result.ok) {
+    appearancePreviewGender = 'g';
     state.phase = 'game';
     state.navIndex = NAV_HOME;
     state.dirty = true;
@@ -165,6 +207,10 @@ function commandSwitchNav(input) {
     ? state.phase !== 'edit'
     : state.navIndex !== index;
   if (label === '设置') {
+    if (changed) {
+      appearancePreviewGender = 'g';
+      lineageAppearancePreview = { speciesId: 'human', demonic: false };
+    }
     state.phase = 'edit';
     state.dirty = true;
   } else {
@@ -258,7 +304,7 @@ function candidateStartAction(candidate, key, now) {
     );
   }
   {
-    const started = simulationRuntime.rules.start(candidate, key, now);
+    const started = simulationRuntime.rules.start(candidate, key, now, { inPlace: true });
     if (!started.ok) {
       const code = started.code || 'requirements_invalid';
       const invalid = code === 'invalid_action';
@@ -273,12 +319,7 @@ function candidateStartAction(candidate, key, now) {
     if (started.code === 'no_change') {
       return commandResult(true, 'no_change', false, null, { key });
     }
-    Object.keys(candidate).forEach(function (field) {
-      delete candidate[field];
-    });
-    Object.keys(started.state).forEach(function (field) {
-      candidate[field] = started.state[field];
-    });
+    replaceCandidateModel(candidate, started.state);
     return commandResult(
       true,
       'ok',
@@ -314,7 +355,7 @@ function commandStartAction(input) {
   const result = commitModel(function (candidate) {
     return candidateStartAction(candidate, actionKey, now);
   }, now, {
-    kind: actionKey.indexOf('gather:explore:') === 0 ? 'save' : 'save',
+    kind: 'save',
     message: '行动保存失败，请重试'
   }, {
     settleToTimestamp: !directHarness

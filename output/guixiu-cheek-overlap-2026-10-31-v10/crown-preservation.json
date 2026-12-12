@@ -1,0 +1,9 @@
+{
+  "v9SolidCrownTopNativeY": 14,
+  "v10SolidCrownTopNativeY": 15,
+  "method": "First dense crown row in native x120:240 with >50 pixels alpha>220; full source render, not clipped runtime.",
+  "rearByteIdenticalToV9": true,
+  "clothByteIdenticalToV9": true,
+  "nativeFacePixelsRevealedInCheekROI": 428,
+  "note": "Only occlusion changes; original native skin is never repainted."
+}

@@ -9,6 +9,7 @@
   'use strict';
   const api = typeof module === 'object' && module.exports
     ? factory(
+      require('./lineages.js'),
       require('./npc-generator.js'),
       require('../content/npc-generation.js'),
       require('../content/regions.js'),
@@ -18,6 +19,7 @@
       require('./dns.js')
     )
     : factory(
+      root && root.Lineages,
       root && root.NpcGenerator,
       root && root.NpcGenerationContent,
       root && root.RegionContent,
@@ -29,6 +31,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else if (root) root.PersonFactory = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  Lineages,
   NpcGenerator,
   NpcGenerationContent,
   RegionContent,
@@ -253,6 +256,7 @@
     npc.metPlayer = opts.metPlayer === true;
     npc.activityStatus = 'normal';
     if (typeof opts.gender === 'string') npc.identity.gender = opts.gender;
+    if (typeof opts.speciesId === 'string') npc.identity.speciesId = Lineages.speciesId(opts.speciesId);
     if (Number.isFinite(opts.ageYears)) {
       npc.ageYears = Math.max(18, Math.floor(opts.ageYears));
     }
@@ -1170,6 +1174,8 @@
       child.identity.name = opts.name.trim();
     }
     const aGender = parentA.identity && parentA.identity.gender;
+    const lineageParent = parentB && (Lineages.hash(child.id) % 2 === 1) ? parentB : parentA;
+    child.identity.speciesId = Lineages.view(lineageParent).speciesId;
     const bGender = parentB && parentB.identity && parentB.identity.gender;
     let faId = null;
     let moId = null;

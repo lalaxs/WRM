@@ -546,6 +546,36 @@
     artifact: ['青岚铃', '镇山印', '赤阳炉', '引魂幡', '雷泽镜', '裂空梭', '归元盘', '万象图', '登仙台']
   };
 
+  // 同名的背包道具和随机装备模板使用同一件实物的美术。
+  const INVENTORY_ICON_KEYS = {
+    "qi-robe": 'cloudRobe',
+    "qi-accessory": 'breathJade',
+    "foundation-weapon": 'ironSword',
+    "foundation-robe": 'stoneguardArmor',
+    "foundation-accessory": 'foundationSeal',
+    "core-weapon": 'scarletCoreBlade',
+    "core-robe": 'sunscaleArmor',
+    "core-accessory": 'corePendant',
+    "nascent-weapon": 'soulCallingStaff',
+    "nascent-robe": 'mistweaveRobe',
+    "nascent-accessory": 'infantSoulPearl',
+    "spirit-weapon": 'thunderSword',
+    "spirit-robe": 'lightningArmor',
+    "spirit-accessory": 'spiritMirror',
+    "void-weapon": 'voidBlade',
+    "void-robe": 'riftRobe',
+    "void-accessory": 'voidRing',
+    "integration-weapon": 'starforgedSpear',
+    "integration-robe": 'unityArmor',
+    "integration-accessory": 'bodySeal',
+    "mahayana-weapon": 'abyssSword',
+    "mahayana-robe": 'mahayanaRobe',
+    "mahayana-accessory": 'daoPendant',
+    "ascension-weapon": 'ascensionBlade',
+    "ascension-robe": 'heavenlyRobe',
+    "ascension-accessory": 'immortalJade'
+  };
+
   const BASE_STAT_PROFILES = {
     weapon: { attack: 9, accuracy: 3 },
     head: { maxQi: 12, controlResistance: 0.01 },
@@ -569,7 +599,7 @@
         );
       });
       const id = realm.id + '-' + slot;
-      const iconKey = SLOT_META[slot].iconKey;
+      const iconKey = INVENTORY_ICON_KEYS[id] || id;
       BASES[id] = {
         id: id,
         name: SLOT_BASE_NAMES[slot][realmIndex],
@@ -585,8 +615,8 @@
         resonanceId: resonanceIds[(realmIndex + slotIndex) % resonanceIds.length],
         sourceRules: ['combat', 'forging'],
         iconKey: iconKey,
-        iconSrc50: 'assets/item-icons/50/' + iconKey + '.svg',
-        iconSrc100: 'assets/item-icons/100/' + iconKey + '.svg'
+        iconSrc50: 'assets/item-icons/50/' + iconKey + '.png',
+        iconSrc100: 'assets/item-icons/100/' + iconKey + '.png'
       };
     });
   });

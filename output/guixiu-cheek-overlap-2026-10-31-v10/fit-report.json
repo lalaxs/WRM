@@ -1,0 +1,180 @@
+{
+  "neck": {
+    "centerSkinBelowChin": 48,
+    "skinWidth": {
+      "300": 73,
+      "310": 61,
+      "320": 49
+    }
+  },
+  "parts": {
+    "cloth": {
+      "registration": {
+        "goodMatches": 242,
+        "inliers": 145,
+        "scale": 0.8888362768541703,
+        "offset720": [
+          29.608482306901337,
+          86.49249563241035
+        ],
+        "medianResidual720": 2.4401021588554337,
+        "maxResidual720": 6.930717702706813,
+        "method": "shared visible art features versus full master; uniform scale and translation",
+        "nativeNecklineTranslationY": 16
+      },
+      "source": "sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3483593620576838,
+          0.0,
+          -43.844273624252466
+        ],
+        [
+          0.0,
+          0.3483593620576838,
+          58.991471103421325
+        ]
+      ],
+      "fixedCanvasCropSourceBox": [
+        0,
+        168,
+        1254,
+        1088
+      ],
+      "reusedFrom": "V9, byte-identical; posterior hair is already closed behind the native face.",
+      "previousRevisionRawSource": "boy-lingshou/sources/cloth-board.png"
+    },
+    "hair_hou": {
+      "source": "sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4599699428832645,
+          0.0,
+          -108.03810238437713
+        ],
+        [
+          0.0,
+          0.4599699428832645,
+          -115.11604693470503
+        ]
+      ],
+      "registration": {
+        "method": "Unchanged V9 rear cap features before/after bottom-cut repair, composed with the previously reviewed V9 rear-to-new-master fit. No V8 cap fitting.",
+        "originalMasterFit": {
+          "method": "Uniform shared visible features against this new traditional master, then native face-only registration.",
+          "goodMatches": 66,
+          "inliers": 9,
+          "scale": 0.9515825594858929,
+          "offset720": [
+            18.226060960296493,
+            -3.815752701551683
+          ],
+          "medianResidual720": 2.470538925815203,
+          "maxResidual720": 3.870164903253824
+        },
+        "repairFit": {
+          "goodMatches": 491,
+          "inliers": 446,
+          "scale": 1.0000015473172887,
+          "offset720": [
+            -0.24408682388840988,
+            -0.07087683910205311
+          ],
+          "medianResidual720": 0.7828014445095891,
+          "maxResidual720": 5.00298216500291
+        },
+        "goodMatches": 491,
+        "inliers": 446,
+        "scale": 1.0000015473172887,
+        "offset720": [
+          -0.24408682388840988,
+          -0.07087683910205311
+        ],
+        "medianResidual720": 0.7828014445095891,
+        "maxResidual720": 5.00298216500291
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          6,
+          7,
+          124,
+          125
+        ],
+        [
+          1129,
+          7,
+          1247,
+          124
+        ],
+        [
+          6,
+          1129,
+          124,
+          1246
+        ],
+        [
+          1130,
+          1129,
+          1247,
+          1246
+        ]
+      ],
+      "reusedFrom": "V9, byte-identical; posterior hair is already closed behind the native face.",
+      "previousRevisionRawSource": "sources/hair_hou-board.png"
+    },
+    "hair_qian": {
+      "source": "sources-clean/hair_qian.png",
+      "rawSource": "sources/hair_qian-board.png",
+      "sourceToNativeMatrix": [
+        [
+          0.47685899929629605,
+          0.0,
+          -119.64940267798737
+        ],
+        [
+          0.0,
+          0.47685899929629605,
+          -119.03729859802925
+        ]
+      ],
+      "registration": {
+        "method": "Only unchanged approved V9 crown/forehead/opposite temple determine uniform pose; the repaired cheek region is excluded.",
+        "goodMatches": 150,
+        "inliers": 94,
+        "scale": 0.9965979768579578,
+        "offset720": [
+          -0.20545930856306288,
+          1.0251362827688675
+        ],
+        "medianResidual720": 1.6580852373108028,
+        "maxResidual720": 7.333563133107044
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          3,
+          4,
+          122,
+          122
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          3,
+          1132,
+          121,
+          1250
+        ],
+        [
+          1133,
+          1132,
+          1251,
+          1250
+        ]
+      ]
+    }
+  }
+}

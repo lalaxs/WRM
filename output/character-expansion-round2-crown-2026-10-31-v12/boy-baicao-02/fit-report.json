@@ -1,0 +1,188 @@
+{
+  "parts": {
+    "cloth": {
+      "source": "boy-baicao-02/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4705405058438674,
+          0.0,
+          -116.47950759656607
+        ],
+        [
+          0.0,
+          0.4705405058438674,
+          -122.90309545275167
+        ]
+      ],
+      "rawSource": "boy-baicao-02/sources/cloth-board.png",
+      "registration": {
+        "goodMatches": 59,
+        "inliers": 20,
+        "scale": 0.9841361658497771,
+        "offset720": [
+          2.4578128926419183,
+          25.957872428890127
+        ],
+        "medianResidual720": 2.023967910081361,
+        "maxResidual720": 3.6944066494419667,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          121,
+          122
+        ],
+        [
+          1132,
+          4,
+          1250,
+          122
+        ],
+        [
+          4,
+          1131,
+          121,
+          1249
+        ],
+        [
+          1132,
+          1131,
+          1250,
+          1249
+        ]
+      ],
+      "skinLikeNativePixels": 6773
+    },
+    "hair_qian": {
+      "source": "boy-baicao-02/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3643480274732406,
+          0.0,
+          -50.17736975227337
+        ],
+        [
+          0.0,
+          0.3643480274732406,
+          -65.555031420813
+        ]
+      ],
+      "rawSource": "boy-baicao-02/sources/hair_qian-board.png",
+      "registration": {
+        "goodMatches": 138,
+        "inliers": 70,
+        "scale": 0.758833168678757,
+        "offset720": [
+          83.8200897964433,
+          89.86155262746101
+        ],
+        "medianResidual720": 1.7140163904467247,
+        "maxResidual720": 4.6633428437648,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1131,
+          4,
+          1249,
+          122
+        ],
+        [
+          4,
+          1131,
+          122,
+          1249
+        ],
+        [
+          1131,
+          1131,
+          1249,
+          1249
+        ]
+      ],
+      "skinLikeNativePixels": 0
+    },
+    "hair_hou": {
+      "source": "boy-baicao-02/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4799289916690739,
+          0.0,
+          -121.01221438670197
+        ],
+        [
+          0.0,
+          0.4799289916690739,
+          -139.61346480052813
+        ]
+      ],
+      "rawSource": "boy-baicao-02/sources/hair_hou-board.png",
+      "registration": {
+        "method": "Strict shared-feature uniform recovery on the complete source canvas against its own corrected master. Wide posterior feature distribution chosen over a looser-match cluster concentrated on the small bow.",
+        "rawLayerToRawMaster": [
+          [
+            0.999512147905318,
+            0.0,
+            0.78961572
+          ],
+          [
+            0.0,
+            0.999512147905318,
+            -0.00716426
+          ]
+        ],
+        "goodMatches": 59,
+        "inliers": 10,
+        "medianResidualSource": 1.1780554936445318,
+        "sourceInlierSpan": [
+          231.10791016,
+          406.42935181
+        ],
+        "ratioTest": 0.75
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1132,
+          4,
+          1250,
+          122
+        ],
+        [
+          4,
+          1131,
+          122,
+          1249
+        ],
+        [
+          1132,
+          1131,
+          1250,
+          1249
+        ]
+      ],
+      "skinLikeNativePixels": 1
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 63,
+    "skinWidth": {
+      "300": 82,
+      "310": 70,
+      "320": 58
+    }
+  }
+}

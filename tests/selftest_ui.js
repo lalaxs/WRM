@@ -15,7 +15,7 @@ const { api, ui, root } = runtime;
 assert.deepStrictEqual(Object.keys(api).sort(), ['commands', 'queries', 'render']);
 for (const surface of [api, api.queries, api.commands, api.render]) assert(Object.isFrozen(surface));
 assert.deepStrictEqual(Object.keys(api.render).sort(),
-  ['drawCharacter', 'drawCharacterAppearance', 'randomNieParts']);
+  ['drawCharacter', 'drawCharacterAppearance', 'portraitLayout', 'randomNieParts']);
 assert.strictEqual(api.queries.app().phase, 'create');
 assert(api.commands.confirmCreate().ok);
 ui.renderGame(true);
@@ -53,6 +53,7 @@ function navigate(label) {
 for (const item of api.queries.navigation().items) {
   navigate(item.label);
   assert(allText(root).length > 0, item.label + ' renders');
+  assert(Object.keys(runtime.sandbox.window.XiuxianUi.contentState.pages).length <= 3);
 }
 navigate('洞府');
 assert.strictEqual(byClass(root, 'cave-card').length, 5);
@@ -62,6 +63,12 @@ navigate('背包');
 navigate('洞府');
 assert.strictEqual(byClass(root, 'plot-card').length, 3,
   'cached home page retains the selected subpage');
+navigate('背包');
+navigate('采药');
+navigate('炼丹');
+assert(!runtime.sandbox.window.XiuxianUi.contentState.pages.home);
+navigate('洞府');
+assert.strictEqual(byClass(root, 'plot-card').length, 3, 'evicted home restores the selected subpage');
 firstClass(root, 'cave-back').click();
 assert.strictEqual(byClass(root, 'cave-card').length, 5);
 

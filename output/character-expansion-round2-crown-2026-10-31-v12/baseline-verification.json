@@ -1,0 +1,71 @@
+{
+  "allTenClothingLayersByteIdentical": true,
+  "clothing": [
+    {
+      "id": "girl-taixuan-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "boy-taixuan-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "girl-baicao-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "boy-baicao-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "girl-tiangong-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "boy-tiangong-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "girl-lingshou-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "boy-lingshou-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "girl-qingyin-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    },
+    {
+      "id": "boy-qingyin-02",
+      "runtimeByteIdentical": true,
+      "sourceByteIdentical": true,
+      "matrixIdentical": true
+    }
+  ],
+  "threeFemaleHairstylesAndCompositesByteIdentical": [
+    "girl-taixuan-02",
+    "girl-baicao-02",
+    "girl-tiangong-02"
+  ],
+  "originalFacesAndFeatures": "Original NIE files composited at (0,0), scale1; no game-original file edited."
+}

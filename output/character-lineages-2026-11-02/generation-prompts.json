@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fox-full",
+    "prompt": "Use case: identity-preserve. Asset: complete FOX-LINEAGE xianxia portrait design using the supplied 600x600 registration plate as edit target. Keep the exact canvas, the four magenta corner crosses at (30,30),(570,30),(30,570),(570,570), ALL original human face/features, hairstyle volume, robe, neck and pose unchanged. Native face canvas360 is at (120,120). Add only ONE reusable pair of traditional fox-spirit ears, naturally emerging on the upper left/right sides of this hair, ear roots approximately plate(210,205) and(390,205); the tips around y115..145 so substantial sides remain inside native top y120. Soft warm ivory outer fur, muted charcoal inner edge with restrained pale rose inner ear, thin warm outline matching the original simple NIE sprite, broad quiet flat shading. These are anatomical ears, not ribbons/cosplay headband; each has a coherent tapered fur base that overlays the hair. The reference human ears should be visually concealed by the ear-root tufts without cutting the face or altering facial geometry. Keep recognizably original face. No tails, new clothing, head resizing, extra animals, realistic fur texture, glossy3D, neon, ornate jewels, labels or text. Produce ONE complete assembled character including only the two added ears and preserved four registration crosses; real transparent background.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-92ae1dd8-3ef8-478c-9475-88cb7073372e.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "references/girl-plate.png"
+    ]
+  },
+  {
+    "id": "fox-overlay",
+    "prompt": "Use case: background-extraction / precise-object-edit. EDIT TARGET is the supplied complete fox-spirit portrait. Extract ONLY the two pale fox ears, including complete tapered root fur, into one transparent overlay sprite. Keep the exact 1280-square canvas, same positions, same size, same colors/outlines as the selected design, and keep the four magenta corner-cross registration marks unchanged. Remove ALL human skin, face, eyes, head hair, buns, pins, ribbons, neck, robe, body, backgrounds. At the inner bases of the ears, complete the actual pale fur ear-root shapes behind the removed dark hair so the ears can sit on different hairstyles; do not include any dark human hair clumps. Keep each ear's coherent closed base, not a face-shaped hole. The result is exactly TWO paired anatomical ears plus four corner marks, genuine alpha=0 everywhere else, no shadow/checkerboard or new objects. Do not move or rescale the ears while extracting.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-e441a603-6d31-477d-be23-b5f98b883cd8.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "sources/fox-full.png"
+    ]
+  },
+  {
+    "id": "merfolk-full",
+    "prompt": "Use case: identity-preserve. EDIT TARGET the supplied 600x600 native xianxia game portrait plate. Preserve its exact face, eyes, nose, mouth, ears' attachment points, chin, neck, full-volume dark hairstyle and low V robe. Keep canvas square and four magenta registration crosses at(30,30),(570,30),(30,570),(570,570). Native360 origin(120,120). Add JIAOREN / traditional Chinese sea-person lineage features, modest and readable in small square avatar: two graceful anatomical fin-ears extending from native human ear positions, plate around(190,310) and(410,310). Muted jade/blue-gray membranes, thin warm-gray outlines, three or four delicate fin ribs and a simple tapered silhouette; shallow translucent rosy inner fin roots smoothly cover the original human ears. No extra pair of human ears left below. Tiny sparse pale-blue scale flecks at outer temples only, avoiding eyes/cheek-center. Retain exactly the original face geometry and ordinary skin. Integrate with the reference simple2D NIE cel shading: a few calm flat shadow shapes, no dense detail or glowing FX. The subject remains a fully dressed ancient Chinese cultivator, not an underwater bikini mermaid. No fish tail, crown, new clothes, pearls all over face, blue skin, webbed hands or text. Output ONE complete assembled design on genuine transparent background, keeping the four magenta crosses.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-cb150a3f-527f-4f4a-8ee9-a370192a5c46.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "references/girl-plate.png"
+    ]
+  },
+  {
+    "id": "merfolk-overlay",
+    "prompt": "Use case: background-extraction. Extract only JIAOREN race additions from the supplied complete design: the two anatomical blue-gray fin-ears with their full rosy skin-to-fin roots, and the few tiny blue-gray temple scales. Keep the same 1280x1280 square canvas and exact positions/sizes. Keep the four magenta corner registration crosses unchanged. Remove all head, skin, original human ears, face, eyes, eyebrows, hair, robe, neck, pins and background. Behind removed original face/hair, COMPLETE the small fin-root shapes so they naturally overlay and conceal human ear pixels on a reusable game face; do not retain a skin-colored face patch or large cheek area. Do not bridge the two ears. The result is isolated symmetrical fin-ears plus separated tiny temple scales plus four corner crosses, genuine transparent alpha0 background. Thin warm outlines and restrained simple flat shading must match the selected complete design exactly; no new decoration or repositioning.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-5ddb154d-a254-4a27-b7ca-40558127de26.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "sources/merfolk-full.png"
+    ]
+  },
+  {
+    "id": "dragon-full",
+    "prompt": "Use case: identity-preserve. Add traditional Chinese DRAGON LINEAGE features to the supplied 600square game portrait edit target, keeping original native face/features, full dark hair crown, robe/neck/body pose and four magenta corner registration crosses exactly in place. Native360 origin(120,120). Add ONE balanced pair of modest Chinese dragon horns (slender gently branching antler-like ivory horns, TWO restrained tines each, small sage/stone bases), emerging from upper sides of head, roots near plate(215,205)/(385,205), highest tips around plate y115. Do not replace the hairstyle or increase the bun. Add a few muted blue-gray dragon scales along outer temples near plate(205,300)/(395,300), sparsely and flat, no large armor patches. This is a fully dressed ancient Chinese water-dragon cultivator in human form. Original warm thin-line NIE simple2D sprite style, broad calm cel shading, ivory/gray-green/charcoal muted palette. No Western bat wings, devil-goat horns, crown, glowing halo, snakes, extra face, dragons beside the person, photorealism or3D, no new clothes or jewelry. Output one COMPLETE assembled design on genuine transparent background with the same four magenta crosses.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-8dc47823-38fe-49f5-beeb-b82e29bb5a57.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "references/girl-plate.png"
+    ]
+  },
+  {
+    "id": "dragon-overlay",
+    "prompt": "Use case: background-extraction / precise-object-edit. From the supplied complete dragon-lineage portrait extract ONLY the paired ivory branching dragon horns WITH their complete small gray-green scale root bases, and the two small temple-scale clusters. Preserve the exact 1280square canvas and exact feature positions/sizes/colors and four magenta corner-cross marks. Remove ALL hair including behind/between horns and on horn roots, all face/skin/human ears, eyebrows/eyes, bun/hairpin/ribbon, clothing and body. Complete the small horn root bases where previously hidden by hair so each horn is one coherent standalone part that can sit over different dark hairstyles. No human hair or skin patch remains. No broad skin-shaped mask. Genuine alpha0 everywhere else; two horns and two sparse scale patches plus four registration crosses only. Keep warm thin contours and calm2D shading identical, no repositioning or scaling.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-3da955e4-da42-45b5-aa91-07bec120e31d.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "sources/dragon-full.png"
+    ]
+  },
+  {
+    "id": "flora-full",
+    "prompt": "Use case: identity-preserve. Add CAOMUJING / Chinese grass-and-tree spirit features to this native game character plate, as a refined plant that has cultivated human form (in the spirit of classical flower-spirit tales). Preserve EXACT original human face/features/neck, generous dark hair crown, full robe and pose, square600canvas with native360 origin(120,120), four magenta corner crosses unchanged. Add a SMALL unisex cluster of white magnolia/orchid-like petals with three muted sage narrow leaves emerging naturally at the VIEWER-LEFT temple/hair root (plate around190,260). At the opposite temple add two tiny leaf-shaped growths and a restrained living leaf-vein trace on outer skin; a tiny three-leaf green forehead birthmark below hairline at(300,230), not a large jewel. Keep eyes and eyebrows completely original. These are modest botanical body traits matching a classical fully dressed cultivator, not forest-elf horns, tree branches, a flower crown, fairy wings or a magical halo. Muted ivory/sage with a little warm ochre; simple NIE2D thin warm outlines, a few broad quiet shadows, no glossy textures. Every visible feature must remain recognizable inside a cropped square headshot. No new hair/clothes, no modern accessories, no text. Output one complete portrait design with genuine transparent background and four preserved magenta crosses.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-2e661894-69fc-4229-b0ac-d31367158786.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "references/girl-plate.png"
+    ]
+  },
+  {
+    "id": "flora-overlay",
+    "prompt": "Use case: background-extraction. Extract ONLY the plant-spirit additions from the supplied complete portrait: the viewer-left small ivory flower-and-sage-leaf cluster, the two tiny viewer-right leaf growths, the tiny three-leaf forehead mark and the delicate viewer-right cheek leaf-vein trace. Keep exact 1280square canvas, positions, shapes, size, original colors/outlines and the four magenta corner registration crosses. Remove ALL skin, face, eyes, eyebrows, hair, bun, hairpins/ribbons, neck, clothing and background. Reconstruct the whole roots of the flowers/leaves where obscured by dark hair so they can overlay another hairstyle, but retain no dark human hair. Keep the leaf-vein trace as separate thin lines with transparent space between them, no skin-colored patch or face-shaped fill. Genuine alpha0 elsewhere. No additional flowers, branches, jewels, glow or text. The result is a precise reusable botanical overlay only plus four corner crosses.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-8bab9de4-14b2-43db-8b57-61edfa508dd6.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "sources/flora-full.png"
+    ]
+  },
+  {
+    "id": "demonic-full",
+    "prompt": "Use case: identity-preserve. Create ONE unified RUMO / fallen-to-inner-demon state variant of the supplied exact native xianxia game character, NOT a new race. Keep the original face shape, face/features position, generous dark hair crown, bun, lowV robe and visible neck exactly unchanged. Keep exact600square canvas, native360 origin(120,120), four magenta corner crosses. Add a SMALL restrained dark cinnabar/ink demon seal high on forehead just below hairline, centered near plate(300,235), and TWO narrow curling ink-red marks at outer lower eye corners, never thick cheek cracks or a mask. Eyes have muted dark-crimson irises while whites and pupils/highlights remain normal. A few sparse dark smoke curls are allowed beside outer shoulders, not across the face. Original muted native NIE2D style with fine warm contour lines and few calm cel shadows; no glossy purple armor, horns, pointed ears, skeletal face, wounds, blood, eye lasers or huge halo, no new clothes. The same recognizable cultivator is now disturbed by inner demons; quiet dark effect, no villain redesign. Output full assembled design on real transparent background, four crosses preserved.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-0c818bbd-a385-4ac4-99a1-82953109f64d.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "references/girl-plate.png"
+    ]
+  },
+  {
+    "id": "demonic-overlay",
+    "prompt": "Use case: background-extraction. From the supplied complete RUMO portrait, extract ONLY the small dark-cinnabar forehead seal, the two thin outer-lower-eye curling marks, and the two sparse smoky wisps beside the shoulders. KEEP their exact 1280square canvas positions, scales, thin lines, colors and alpha softness. Keep four magenta corner crosses unchanged. Remove every part of the human: all face/skin, eyes INCLUDING red irises, eyebrows, head hair, bun/pin/ribbons, neck, clothing and body. Face-mark strokes must be isolated on real transparent alpha0, with no skin rectangle or oval, no eyebrows or eye shapes. Smoke wisps must be complete independent curls with softly tapered roots, not robe/hair cutout fragments. Do not group, enlarge, center or rearrange the extracted parts; this is a perfectly registered overlay for the exact original portrait. Same simple2D sprite shading, no extra marks, symbols, aura or text.",
+    "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-40a6c94f-1247-41e0-806a-8e20652cae7d.png",
+    "mode": "built-in image_gen",
+    "referenceImages": [
+      "sources/demonic-full.png"
+    ]
+  }
+]

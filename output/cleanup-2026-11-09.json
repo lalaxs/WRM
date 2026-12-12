@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-09",
+  "status": "completed_recycled",
+  "targets": [
+    {
+      "path": "output/character-male-preview-2026-11-01/source-creator-390.png",
+      "retained": "output/character-art-framing-2026-11-01/source-creator-390.png",
+      "reason": "Byte-identical duplicate screenshot",
+      "bytes": 97904,
+      "sha256": "dc9136ee6f137833db4d77f82dc2e04afa9d478ff6eaea1ee91ca418a26523c5"
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/source-npc-mobile.png",
+      "retained": "output/character-art-framing-2026-11-01/source-npc-mobile.png",
+      "reason": "Byte-identical duplicate screenshot",
+      "bytes": 91238,
+      "sha256": "18188ff2070e477f3a23417261ed902e16337e621235bf678d87a8af7f9e1995"
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/source-editor-320.png",
+      "retained": "output/character-lineages-2026-11-02/qa/source-editor-320.png",
+      "reason": "Byte-identical duplicate screenshot",
+      "bytes": 80820,
+      "sha256": "771560b2a5a0094553a8481cc01113fbcb6082e17b82ae4fa60a0587a0c94d40"
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/source-editor-390.png",
+      "retained": "output/character-lineages-2026-11-02/qa/source-editor-390.png",
+      "reason": "Byte-identical duplicate screenshot",
+      "bytes": 99629,
+      "sha256": "545fa6dad4a623153b6589d0cc2e547dd08deab0634ab9353bf987d392d04f18"
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/selftest.log",
+      "retained": "output/character-art-integration-2026-11-01/integration-verification.json",
+      "reason": "Old verbose test log; passed result retained in integration report",
+      "bytes": 42470,
+      "sha256": "0b2f662dd0597e0e66507edb33a78e9f06d984274224e9db88ce4310cdbe1901"
+    },
+    {
+      "path": "output/character-lineages-2026-11-02/selftest.log",
+      "retained": "output/character-lineages-2026-11-02/integration-verification.json",
+      "reason": "Old verbose test log; passed result retained in integration report",
+      "bytes": 42777,
+      "sha256": "883a0596b3b718d103c6288f5edc9b2b81c7838f47775fe0489cbc59295dcf8b"
+    }
+  ],
+  "totals": {
+    "files": 6,
+    "bytes": 454838.0
+  },
+  "destination": "Windows Recycle Bin",
+  "permanentlyDeleted": false,
+  "protectedFilesVerified": 2720,
+  "historicalReferences": "Original verification reports remain unchanged. Resolve removed screenshot paths via targets.retained; old log pass results remain in the integration reports."
+}

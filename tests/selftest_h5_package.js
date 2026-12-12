@@ -34,6 +34,14 @@ try {
     offset = start + size;
   }
   assert.deepStrictEqual(names.sort(), result.files.slice().sort());
+  for (const [g, folder] of [['g', 'girl'], ['b', 'boy']]) {
+    const catalog = require('../nie-manifest')[g];
+    assert(names.includes(require('../nie-thumbnail-manifest')[g].file.split('?')[0]));
+    for (const [name, frame] of Object.entries(catalog.layerFrames)) {
+      assert(names.includes('NIE/' + folder + '/' + frame.file));
+      assert(!names.includes('NIE/' + folder + '/' + name));
+    }
+  }
   assert.strictEqual(zip.readUInt32LE(zip.length - 22), 0x06054B50);
   assert.strictEqual(zip.readUInt16LE(zip.length - 12), names.length);
   for (const file of new Set(Object.values(result.assetManifest))) {

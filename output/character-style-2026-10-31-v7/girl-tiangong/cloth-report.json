@@ -1,0 +1,45 @@
+{
+  "part": {
+    "registration": {
+      "goodMatches": 194,
+      "inliers": 128,
+      "scale": 0.917267460368264,
+      "offset720": [
+        29.700022109656516,
+        74.77134611749233
+      ],
+      "medianResidual720": 1.8409565379523545,
+      "maxResidual720": 5.380208036855203,
+      "method": "shared visible art features versus full master; uniform scale and translation"
+    },
+    "source": "girl-tiangong/sources-clean/cloth.png",
+    "sourceToNativeMatrix": [
+      [
+        0.35106710866555674,
+        0.0,
+        -40.29257337793782
+      ],
+      [
+        0.0,
+        0.35106710866555674,
+        37.31674129788934
+      ]
+    ],
+    "rawSource": "girl-tiangong/sources/cloth-board.png",
+    "fixedCanvasCropSourceBox": [
+      0,
+      156,
+      1254,
+      1097
+    ],
+    "reusedFrom": "V5 low-neck cloth, byte-identical"
+  },
+  "neck": {
+    "centerSkinBelowChin": 71,
+    "skinWidth": {
+      "280": 64,
+      "290": 69,
+      "300": 77
+    }
+  }
+}

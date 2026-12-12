@@ -1,0 +1,205 @@
+{
+  "parts": {
+    "cloth": {
+      "registration": {
+        "goodMatches": 168,
+        "inliers": 117,
+        "scale": 0.8023000447178074,
+        "offset720": [
+          69.27447546484166,
+          153.9355569544296
+        ],
+        "medianResidual720": 1.5079888032247861,
+        "maxResidual720": 4.490676140276394,
+        "method": "shared visible art features versus full master; uniform scale and translation"
+      },
+      "source": "girl-baicao/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3134156867731502,
+          0.0,
+          -18.12639815953198
+        ],
+        [
+          0.0,
+          0.3134156867731502,
+          76.89715492399787
+        ]
+      ],
+      "rawSource": "girl-baicao/sources/cloth-board.png",
+      "fixedCanvasCropSourceBox": [
+        0,
+        170,
+        1254,
+        1092
+      ],
+      "reusedFrom": "V5 low-neck cloth, byte-identical"
+    },
+    "hair_qian": {
+      "source": "girl-baicao/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4784095676451912,
+          0.0,
+          -119.91490124285527
+        ],
+        [
+          0.0,
+          0.4784095676451912,
+          -120.129204357501
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.951319497822188,
+        "alignedIoU": 0.951319497822188,
+        "scale": 1.0,
+        "offset600": [
+          0.0,
+          0.0
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.74613475854171,
+            64.081694979958
+          ],
+          [
+            1191.4221613650727,
+            62.641879081525175
+          ],
+          [
+            61.54856653829696,
+            1191.5697475395807
+          ],
+          [
+            1191.8826631509558,
+            1191.098000439464
+          ]
+        ],
+        "residual600": [
+          0.5381288558520876,
+          0.1764729845983481,
+          0.4747921089421953,
+          0.4169828603153391
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          5,
+          122,
+          123
+        ],
+        [
+          1132,
+          4,
+          1250,
+          122
+        ],
+        [
+          3,
+          1133,
+          121,
+          1251
+        ],
+        [
+          1133,
+          1132,
+          1251,
+          1250
+        ]
+      ],
+      "rawSource": "girl-baicao/sources/hair_qian-generated.png"
+    },
+    "hair_hou": {
+      "source": "girl-baicao/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4793307062914744,
+          0.0,
+          -120.58088201845035
+        ],
+        [
+          0.0,
+          0.4793307062914744,
+          -120.38795334965161
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.9617053590800607,
+        "alignedIoU": 0.9617053590800607,
+        "scale": 1.0,
+        "offset600": [
+          0.0,
+          0.0
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            63.54698263984569,
+            63.67897492422155
+          ],
+          [
+            1190.691937765205,
+            63.615558698727014
+          ],
+          [
+            63.55046826222685,
+            1189.7239854318418
+          ],
+          [
+            1190.548826040555,
+            1189.709711846318
+          ]
+        ],
+        "residual600": [
+          0.18144719603338105,
+          0.18662314814284198,
+          0.1668201338774896,
+          0.1503846179479896
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          5,
+          5,
+          122,
+          123
+        ],
+        [
+          1132,
+          5,
+          1250,
+          123
+        ],
+        [
+          5,
+          1131,
+          122,
+          1249
+        ],
+        [
+          1132,
+          1131,
+          1249,
+          1249
+        ]
+      ],
+      "rawSource": "girl-baicao/sources/hair_hou-generated.png"
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 85,
+    "skinWidth": {
+      "280": 66,
+      "290": 69,
+      "300": 78
+    }
+  }
+}

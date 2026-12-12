@@ -1,0 +1,256 @@
+{
+  "canvas": [
+    360,
+    360
+  ],
+  "runtimeCanvas": [
+    300,
+    300
+  ],
+  "runtimeScale": 0.8333333333333334,
+  "coordinateOrigin": "top-left",
+  "anatomy": {
+    "boy": {
+      "chinY": 296,
+      "temples": [
+        [
+          93,
+          170
+        ],
+        [
+          264,
+          170
+        ]
+      ],
+      "templeZones": [
+        [
+          83,
+          147,
+          113,
+          190
+        ],
+        [
+          247,
+          147,
+          277,
+          190
+        ]
+      ],
+      "earEnvelopeApprox": [
+        [
+          78,
+          173,
+          106,
+          227
+        ],
+        [
+          251,
+          174,
+          275,
+          225
+        ]
+      ],
+      "skinGuardRows": [
+        270,
+        322
+      ],
+      "faceAlphaBoundsExclusive": [
+        78,
+        83,
+        275,
+        297
+      ],
+      "chinBottomXs": [
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "chinReferenceX": 176
+    },
+    "girl": {
+      "chinY": 274,
+      "temples": [
+        [
+          93,
+          150
+        ],
+        [
+          267,
+          150
+        ]
+      ],
+      "templeZones": [
+        [
+          83,
+          124,
+          113,
+          169
+        ],
+        [
+          249,
+          124,
+          279,
+          169
+        ]
+      ],
+      "earEnvelopeApprox": [
+        [
+          83,
+          152,
+          109,
+          210
+        ],
+        [
+          255,
+          153,
+          280,
+          205
+        ]
+      ],
+      "skinGuardRows": [
+        250,
+        296
+      ],
+      "faceAlphaBoundsExclusive": [
+        83,
+        54,
+        280,
+        275
+      ],
+      "chinBottomXs": [
+        180,
+        181,
+        182,
+        183,
+        184
+      ],
+      "chinReferenceX": 182
+    }
+  },
+  "nativeFrontHairBounds": [
+    {
+      "gender": "boy",
+      "file": "hair_qian (1).png",
+      "alphaBoundsExclusive": [
+        46,
+        5,
+        314,
+        360
+      ]
+    },
+    {
+      "gender": "boy",
+      "file": "hair_qian (2).png",
+      "alphaBoundsExclusive": [
+        24,
+        0,
+        325,
+        245
+      ]
+    },
+    {
+      "gender": "boy",
+      "file": "hair_qian (3).png",
+      "alphaBoundsExclusive": [
+        22,
+        37,
+        322,
+        360
+      ]
+    },
+    {
+      "gender": "boy",
+      "file": "hair_qian (4).png",
+      "alphaBoundsExclusive": [
+        5,
+        32,
+        342,
+        360
+      ]
+    },
+    {
+      "gender": "boy",
+      "file": "hair_qian (5).png",
+      "alphaBoundsExclusive": [
+        34,
+        53,
+        325,
+        360
+      ]
+    },
+    {
+      "gender": "girl",
+      "file": "hair_qian (1).png",
+      "alphaBoundsExclusive": [
+        0,
+        0,
+        336,
+        285
+      ]
+    },
+    {
+      "gender": "girl",
+      "file": "hair_qian (2).png",
+      "alphaBoundsExclusive": [
+        37,
+        10,
+        325,
+        360
+      ]
+    },
+    {
+      "gender": "girl",
+      "file": "hair_qian (3).png",
+      "alphaBoundsExclusive": [
+        48,
+        16,
+        312,
+        242
+      ]
+    },
+    {
+      "gender": "girl",
+      "file": "hair_qian (4).png",
+      "alphaBoundsExclusive": [
+        62,
+        0,
+        310,
+        360
+      ]
+    },
+    {
+      "gender": "girl",
+      "file": "hair_qian (5).png",
+      "alphaBoundsExclusive": [
+        34,
+        0,
+        301,
+        246
+      ]
+    },
+    {
+      "gender": "girl",
+      "file": "hair_qian (6).png",
+      "alphaBoundsExclusive": [
+        54,
+        2,
+        307,
+        326
+      ]
+    }
+  ],
+  "notes": [
+    "Temples and ear envelopes are approximate anatomical attachment guides, not clipping masks.",
+    "Hair alpha bounds include free tufts, long locks and accessories; they do not define skull anchors.",
+    "Skin color measurements are approximate; a run ending at y359 is censored by the canvas boundary.",
+    "ChinReferenceX is an anchor guide, not a hard skull symmetry axis; native forehead/nose/chin relations must be preserved.",
+    "Upper-crown y=0 is not a universal fitting rule.",
+    "Neck protection relates to clothing, not to face-shaped clipping of hair."
+  ]
+}

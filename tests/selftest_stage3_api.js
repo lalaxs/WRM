@@ -271,7 +271,7 @@ const API = runtime.api;
 const stage1And2Queries = [
   'app', 'navigation', 'top', 'home', 'inventory', 'itemInfo', 'breakModal',
   'skillPage', 'gatherPage', 'homestead', 'charm', 'offline', 'settlingOffline',
-  'events', 'persistence', 'calendar'
+  'events', 'persistence', 'calendar', 'lineages'
 ];
 const stage3Queries = [
   'combat', 'combatLoadouts', 'combatParty', 'equipmentInfo',
@@ -283,7 +283,7 @@ const stage4Queries = [
 ];
 const stage5Queries = ['inheritanceHall', 'legacyTransition'];
 const stage1And2Commands = [
-  'randomizeAppearance', 'stepAppearance', 'confirmCreate',
+  'randomizeAppearance', 'stepAppearance', 'setAppearancePreviewGender', 'setAppearancePreviewTraits', 'seekLineage', 'confirmCreate',
   'saveAppearance', 'switchNav', 'openBreak', 'closeBreak',
   'attemptBreak', 'startAction', 'stopAction', 'sellItem', 'useItem', 'plant',
   'plantAll', 'harvest', 'equipFormation', 'unequipFormation',
@@ -360,6 +360,7 @@ same(
 same(Object.keys(API.render).sort(), [
   'drawCharacter',
   'drawCharacterAppearance',
+  'portraitLayout',
   'randomNieParts'
 ], 'render surface exposes character helpers');
 ok(!('addEventBuff' in API.commands) &&

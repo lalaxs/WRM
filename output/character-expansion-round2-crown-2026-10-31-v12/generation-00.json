@@ -1,0 +1,628 @@
+[
+  {
+    "key": "boy-baicao-02/master",
+    "id": "boy-baicao-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\references\\native-body-plate.png",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-hair-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-cloth-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\approved-loft-detail.png"
+    ],
+    "prompt": "Use case: identity-preserve + precise-object-edit. Create ONE new ancient Chinese xianxia game hairstyle AND garment ensemble. Image1 is the EDIT TARGET: the exact original bald native game face/features/ears/neck and a placeholder garment on a transparent600 square plate; native360 portrait is offset(120,120). Keep native face, eyes, nose, mouth, ears, chin, skin-neck anatomy, body size, facing and position EXACTLY. Replace the placeholder garment and add the specified new hair. Images2 and3 are ONLY the ORIGINAL NIE rendering references for hair and fabric, not haircut/outfit shapes to copy. Image4 is ONLY a small approved root-lift shading/arch detail, not an entire hairstyle template.\nStyle: simple native2D game sprites, fine warm dark outlines, a few broad quiet shadow shapes, dark low-saturation hair with sparse muted broken highlights, plain cloth colors and restrained seams. Avoid dense engraved internal hair lines, individually beveled leaf clumps, light rose-brown sculpted ridges, shiny3D/metallic hair, detailed painterly texture or excessive embroidery. Hair ROOTS rise away from scalp into broad convex soft arches before falling; main crown must have actual upper and side thickness independently of the bun. Keep main crown apex around native y5..18, full rounded upper sides with normal forehead width and ear attachments. Do not flatten to skull or enlarge face to fake volume.\nAll male hair is LONG and traditionally gathered, never modern short salon/shag/fade styling. Keep face-side locks narrow, coherent and tapered, fully attached even if overlapping ears/outer face. Broad upper braids/posterior sheets belong behind the face; do not slash the cheek/jaw with a triangular foreground sheet. ALL rear tails/braids stay BEHIND the shoulders/garment, never drape across the front collar. No new face mask, face-shaped hair clipping, scalp-hugging shell or repeated modern M-fringe.\nGarment must leave a clearly VISIBLE NECK under the existing chin, with low relaxed inner V. On a male keep center native y300..322 as skin and the inner V meeting near y338; on a female keep center native y278..300 as skin and inner V meeting near y316. Do not move shoulders up, wrap throat, raise collar to jaw or fill neck with hair/scarf/armor. Preserve native skin neck and shoulder alignment. Clothing fills the original lower portrait frame; hair behind shoulders ends at the same flat native portrait-bottom crop, do not invent extra curtain below it.\nKeep the full transparent plate and four numbered circles fixed at(30,30),(570,30),(30,570),(570,570); do not center/fill according to art bounds. Output ONE complete assembled front-facing portrait plus the four circles only, real alpha0 empty background. No backing/checkerboard/haze/cast-shadow, labels, handheld objects, weapons, extra people or text.\nSpecific new design: boy / 百草谷 / look 问药. FRONT: Long soft dark brown hair in a relaxed nearly center part, broad lofty upper crown waves and two slender long falling temple locks. Open brows and normal forehead height. Main hair lifts well away from scalp but falls gently, no short curly haircut or dense tiny coils. REAR: A loose LOW looped ponytail at the nape with a simple bamboo pin and broad faded willow cloth tie; straight-to-gently-wavy long back tail kept behind shoulders. No top bun, tiny braids or long hair in front of the collar. NEW CLOTHING: Tea-tan physician cross robe with a moss/sage sleeveless ancient outer vest, pale unbleached low inner V collar and warm brown soft binding. One small wood ring fastening at the shoulder, quiet broad folds and one tiny herb stitch. No scarf, tools or bag held; neck stays exposed.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\master-board.png",
+    "ledger": "generation-01.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-88a79173-0108-4506-a0b7-8a7abbb4aec0.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-baicao-02/sources/master-board.png"
+  },
+  {
+    "key": "girl-tiangong-02/master",
+    "id": "girl-tiangong-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\references\\native-body-plate.png",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-hair-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-cloth-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\approved-loft-detail.png"
+    ],
+    "prompt": "Use case: identity-preserve + precise-object-edit. Create ONE new ancient Chinese xianxia game hairstyle AND garment ensemble. Image1 is the EDIT TARGET: the exact original bald native game face/features/ears/neck and a placeholder garment on a transparent600 square plate; native360 portrait is offset(120,120). Keep native face, eyes, nose, mouth, ears, chin, skin-neck anatomy, body size, facing and position EXACTLY. Replace the placeholder garment and add the specified new hair. Images2 and3 are ONLY the ORIGINAL NIE rendering references for hair and fabric, not haircut/outfit shapes to copy. Image4 is ONLY a small approved root-lift shading/arch detail, not an entire hairstyle template.\nStyle: simple native2D game sprites, fine warm dark outlines, a few broad quiet shadow shapes, dark low-saturation hair with sparse muted broken highlights, plain cloth colors and restrained seams. Avoid dense engraved internal hair lines, individually beveled leaf clumps, light rose-brown sculpted ridges, shiny3D/metallic hair, detailed painterly texture or excessive embroidery. Hair ROOTS rise away from scalp into broad convex soft arches before falling; main crown must have actual upper and side thickness independently of the bun. Keep main crown apex around native y5..18, full rounded upper sides with normal forehead width and ear attachments. Do not flatten to skull or enlarge face to fake volume.\nAll male hair is LONG and traditionally gathered, never modern short salon/shag/fade styling. Keep face-side locks narrow, coherent and tapered, fully attached even if overlapping ears/outer face. Broad upper braids/posterior sheets belong behind the face; do not slash the cheek/jaw with a triangular foreground sheet. ALL rear tails/braids stay BEHIND the shoulders/garment, never drape across the front collar. No new face mask, face-shaped hair clipping, scalp-hugging shell or repeated modern M-fringe.\nGarment must leave a clearly VISIBLE NECK under the existing chin, with low relaxed inner V. On a male keep center native y300..322 as skin and the inner V meeting near y338; on a female keep center native y278..300 as skin and inner V meeting near y316. Do not move shoulders up, wrap throat, raise collar to jaw or fill neck with hair/scarf/armor. Preserve native skin neck and shoulder alignment. Clothing fills the original lower portrait frame; hair behind shoulders ends at the same flat native portrait-bottom crop, do not invent extra curtain below it.\nKeep the full transparent plate and four numbered circles fixed at(30,30),(570,30),(30,570),(570,570); do not center/fill according to art bounds. Output ONE complete assembled front-facing portrait plus the four circles only, real alpha0 empty background. No backing/checkerboard/haze/cast-shadow, labels, handheld objects, weapons, extra people or text.\nSpecific new design: girl / 天工阁 / look 绛火. FRONT: Lofty dark warm-brown long crown with a broad diagonal soft arched curtain flowing toward VIEWER-RIGHT, opposite left forehead open, one right tapered cheek wisp and quiet left root. Few long rounded clumps, not short choppy spikes. REAR: A loose HIGH OVAL woven coil on viewer-left, held with one short plain copper pin and a rust cloth wrap, with several quiet long posterior ends behind the shoulders. No low right spiral bun, crown gears or goggles. NEW CLOTHING: Faded madder-red craft robe with ink-gray plain lapels over an ivory low relaxed V, muted bronze narrow binding and one simple square array clasp on the outer shoulder. A soft dark apron-like panel starts LOW on the chest; no crossing strap above collarbones, no steampunk hardware or metal breastplate.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\master-board.png",
+    "ledger": "generation-01.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-6de97e7f-b70f-455f-994a-764c15135dea.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-tiangong-02/sources/master-board.png"
+  },
+  {
+    "key": "girl-lingshou-02/master",
+    "id": "girl-lingshou-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\references\\native-body-plate.png",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-hair-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-cloth-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\loft-single-lock-detail.png"
+    ],
+    "prompt": "Use case: identity-preserve + precise-object-edit. Create ONE new ancient Chinese xianxia game hairstyle AND garment ensemble. Image1 is the EDIT TARGET: the exact original bald native game face/features/ears/neck and a placeholder garment on a transparent600 square plate; native360 portrait is offset(120,120). Keep native face, eyes, nose, mouth, ears, chin, skin-neck anatomy, body size, facing and position EXACTLY. Replace the placeholder garment and add the specified new hair. Images2 and3 are ONLY the ORIGINAL NIE rendering references for hair and fabric, not haircut/outfit shapes to copy. Image4 is ONLY a small approved root-lift shading/arch detail, not an entire hairstyle template.\nStyle: simple native2D game sprites, fine warm dark outlines, a few broad quiet shadow shapes, dark low-saturation hair with sparse muted broken highlights, plain cloth colors and restrained seams. Avoid dense engraved internal hair lines, individually beveled leaf clumps, light rose-brown sculpted ridges, shiny3D/metallic hair, detailed painterly texture or excessive embroidery. Hair ROOTS rise away from scalp into broad convex soft arches before falling; main crown must have actual upper and side thickness independently of the bun. Keep main crown apex around native y5..18, full rounded upper sides with normal forehead width and ear attachments. Do not flatten to skull or enlarge face to fake volume.\nAll male hair is LONG and traditionally gathered, never modern short salon/shag/fade styling. Keep face-side locks narrow, coherent and tapered, fully attached even if overlapping ears/outer face. Broad upper braids/posterior sheets belong behind the face; do not slash the cheek/jaw with a triangular foreground sheet. ALL rear tails/braids stay BEHIND the shoulders/garment, never drape across the front collar. No new face mask, face-shaped hair clipping, scalp-hugging shell or repeated modern M-fringe.\nGarment must leave a clearly VISIBLE NECK under the existing chin, with low relaxed inner V. On a male keep center native y300..322 as skin and the inner V meeting near y338; on a female keep center native y278..300 as skin and inner V meeting near y316. Do not move shoulders up, wrap throat, raise collar to jaw or fill neck with hair/scarf/armor. Preserve native skin neck and shoulder alignment. Clothing fills the original lower portrait frame; hair behind shoulders ends at the same flat native portrait-bottom crop, do not invent extra curtain below it.\nKeep the full transparent plate and four numbered circles fixed at(30,30),(570,30),(30,570),(570,570); do not center/fill according to art bounds. Output ONE complete assembled front-facing portrait plus the four circles only, real alpha0 empty background. No backing/checkerboard/haze/cast-shadow, labels, handheld objects, weapons, extra people or text.\nSpecific new design: girl / 灵兽山 / look 山雀. FRONT: Long dark chestnut hair lifted in soft root arches off a mostly open forehead, one loose narrow curved forehead wisp and TWO long flowing temple wisps with rounded attached roots. Airy full crown, not short micro-fringe or pixie hair. REAR: A HIGH loosely gathered LONG ponytail on viewer-right, tied with earth-colored rope and a single small wood bead; thick soft tail divides naturally into two long falls behind the shoulder. One small curved carved-wood pin. No shoulder-front braid or giant fur hair ornaments. NEW CLOTHING: Unbleached flax/cream mountain robe with dark ochre woven shoulder edging, moss-green narrow lapels and two small wood toggle fasteners LOW on the upper chest. One low sand-colored woven shoulder flap, no fur pelt. Low ivory V leaves the throat visible, practical light fabric and quiet folds.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\master-board.png",
+    "ledger": "generation-02.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-08714257-784e-4043-988d-9fc69a997a6e.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-lingshou-02/sources/master-board.png"
+  },
+  {
+    "key": "boy-lingshou-02/master",
+    "id": "boy-lingshou-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\references\\native-body-plate.png",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-hair-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-cloth-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\loft-single-lock-detail.png"
+    ],
+    "prompt": "Use case: identity-preserve + precise-object-edit. Create ONE new ancient Chinese xianxia game hairstyle AND garment ensemble. Image1 is the EDIT TARGET: the exact original bald native game face/features/ears/neck and a placeholder garment on a transparent600 square plate; native360 portrait is offset(120,120). Keep native face, eyes, nose, mouth, ears, chin, skin-neck anatomy, body size, facing and position EXACTLY. Replace the placeholder garment and add the specified new hair. Images2 and3 are ONLY the ORIGINAL NIE rendering references for hair and fabric, not haircut/outfit shapes to copy. Image4 is ONLY a small approved root-lift shading/arch detail, not an entire hairstyle template.\nStyle: simple native2D game sprites, fine warm dark outlines, a few broad quiet shadow shapes, dark low-saturation hair with sparse muted broken highlights, plain cloth colors and restrained seams. Avoid dense engraved internal hair lines, individually beveled leaf clumps, light rose-brown sculpted ridges, shiny3D/metallic hair, detailed painterly texture or excessive embroidery. Hair ROOTS rise away from scalp into broad convex soft arches before falling; main crown must have actual upper and side thickness independently of the bun. Keep main crown apex around native y5..18, full rounded upper sides with normal forehead width and ear attachments. Do not flatten to skull or enlarge face to fake volume.\nAll male hair is LONG and traditionally gathered, never modern short salon/shag/fade styling. Keep face-side locks narrow, coherent and tapered, fully attached even if overlapping ears/outer face. Broad upper braids/posterior sheets belong behind the face; do not slash the cheek/jaw with a triangular foreground sheet. ALL rear tails/braids stay BEHIND the shoulders/garment, never drape across the front collar. No new face mask, face-shaped hair clipping, scalp-hugging shell or repeated modern M-fringe.\nGarment must leave a clearly VISIBLE NECK under the existing chin, with low relaxed inner V. On a male keep center native y300..322 as skin and the inner V meeting near y338; on a female keep center native y278..300 as skin and inner V meeting near y316. Do not move shoulders up, wrap throat, raise collar to jaw or fill neck with hair/scarf/armor. Preserve native skin neck and shoulder alignment. Clothing fills the original lower portrait frame; hair behind shoulders ends at the same flat native portrait-bottom crop, do not invent extra curtain below it.\nKeep the full transparent plate and four numbered circles fixed at(30,30),(570,30),(30,570),(570,570); do not center/fill according to art bounds. Output ONE complete assembled front-facing portrait plus the four circles only, real alpha0 empty background. No backing/checkerboard/haze/cast-shadow, labels, handheld objects, weapons, extra people or text.\nSpecific new design: boy / 灵兽山 / look 松野. FRONT: Long dark charcoal-brown hair with a slightly off-center OPEN forehead, two thin curved long temple wisps and a substantial buoyant main crown of three or four broad soft lifted waves. Match the successful tall crown proportions of a classic cultivator, no modern layered short side-fan or radiating leaf spikes. REAR: A loose LOW half-tied long ponytail behind the occiput, bound by rough moss cloth rope with two short cord ends and one modest curved wood clasp. The long tail falls behind the shoulders, unbraided. No high round knot, horizontal top pin, three short tails or shoulder-front braid. NEW CLOTHING: Deep forest/moss-green travel cross robe with camel-tan low turned lining, an ivory open low inner V and a soft brown SINGLE shoulder leather panel with simple lacing near its OUTER edge. No fur collar, animal skulls, chest harness or throat covering. Broad quiet folds and one small leaf-scale stitch.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\master-board.png",
+    "ledger": "generation-02.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-a0f8a754-3789-41cf-9265-8232543101e8.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-lingshou-02/sources/master-board.png"
+  },
+  {
+    "key": "girl-qingyin-02/master",
+    "id": "girl-qingyin-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\references\\native-body-plate.png",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-hair-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-cloth-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\loft-single-lock-detail.png"
+    ],
+    "prompt": "Use case: identity-preserve + precise-object-edit. Create ONE new ancient Chinese xianxia game hairstyle AND garment ensemble. Image1 is the EDIT TARGET: the exact original bald native game face/features/ears/neck and a placeholder garment on a transparent600 square plate; native360 portrait is offset(120,120). Keep native face, eyes, nose, mouth, ears, chin, skin-neck anatomy, body size, facing and position EXACTLY. Replace the placeholder garment and add the specified new hair. Images2 and3 are ONLY the ORIGINAL NIE rendering references for hair and fabric, not haircut/outfit shapes to copy. Image4 is ONLY a small approved root-lift shading/arch detail, not an entire hairstyle template.\nStyle: simple native2D game sprites, fine warm dark outlines, a few broad quiet shadow shapes, dark low-saturation hair with sparse muted broken highlights, plain cloth colors and restrained seams. Avoid dense engraved internal hair lines, individually beveled leaf clumps, light rose-brown sculpted ridges, shiny3D/metallic hair, detailed painterly texture or excessive embroidery. Hair ROOTS rise away from scalp into broad convex soft arches before falling; main crown must have actual upper and side thickness independently of the bun. Keep main crown apex around native y5..18, full rounded upper sides with normal forehead width and ear attachments. Do not flatten to skull or enlarge face to fake volume.\nAll male hair is LONG and traditionally gathered, never modern short salon/shag/fade styling. Keep face-side locks narrow, coherent and tapered, fully attached even if overlapping ears/outer face. Broad upper braids/posterior sheets belong behind the face; do not slash the cheek/jaw with a triangular foreground sheet. ALL rear tails/braids stay BEHIND the shoulders/garment, never drape across the front collar. No new face mask, face-shaped hair clipping, scalp-hugging shell or repeated modern M-fringe.\nGarment must leave a clearly VISIBLE NECK under the existing chin, with low relaxed inner V. On a male keep center native y300..322 as skin and the inner V meeting near y338; on a female keep center native y278..300 as skin and inner V meeting near y316. Do not move shoulders up, wrap throat, raise collar to jaw or fill neck with hair/scarf/armor. Preserve native skin neck and shoulder alignment. Clothing fills the original lower portrait frame; hair behind shoulders ends at the same flat native portrait-bottom crop, do not invent extra curtain below it.\nKeep the full transparent plate and four numbered circles fixed at(30,30),(570,30),(30,570),(570,570); do not center/fill according to art bounds. Output ONE complete assembled front-facing portrait plus the four circles only, real alpha0 empty background. No backing/checkerboard/haze/cast-shadow, labels, handheld objects, weapons, extra people or text.\nSpecific new design: girl / 清音宫 / look 听澜. FRONT: Dark cool brown softly parted long hair in two gently falling broad panels, airy high root arches and two narrow tapered temple ends. Mostly open brows, no deep S-curl at the cheek, no huge swept modern bang. Quiet simple line divisions and full soft crown. REAR: One elegant HIGH double-petal folded knot at the rear, small and softly rounded, one very thin pale-silver pin and two short pearl ribbon ends; long fine rear fall stays behind the shoulders. No low broad chignon or jade flower braid. NEW CLOTHING: Moon-white and pale water-blue ceremonial hanfu with a low open inner V, a thin translucent-looking blue shoulder stole resting LOW along the shoulders and narrow cool-gray binding. One restrained pale-silver clasp and two sparse curved string-like stitches. No choker, high ruff, music-note symbols or instrument.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\master-board.png",
+    "ledger": "generation-02.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-106d8885-50a6-424c-8e81-7dbac1489db2.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-qingyin-02/sources/master-board.png"
+  },
+  {
+    "key": "girl-taixuan-02/master",
+    "id": "girl-taixuan-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\references\\master-before-fringe-edit.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET: the complete new character master with four corner circles on true transparency. Change ONLY the FOREHEAD FRINGE as specified. Keep the exact original face, features, ears, neck, new garment, shoulder silhouette, back hairstyle/buns/pins/ribbons, dark muted native2D rendering and broad raised upper crown envelope unchanged. Do not move the hairline roots, resize/center the portrait, flatten the crown, or change colors. The current tall M/center-opening forelock is too similar to other variants and must be replaced; remove that old central forelock and opening from the fringe design, not the main crown. Make a LIGHT ASYMMETRIC SHALLOW SLANTED FRINGE: four or five long-soft but short-ended, separated broad curved locks sweep diagonally from a part high on viewer-right toward viewer-left, ending ABOVE the left brow, with the right brow mostly open. No central M or central long hooked forelock, no modern choppy pixie. Main hair is still gathered into the SAME high double-loop knot and silver pin, and has the SAME full lifted crown. Preserve complete connected temple wisps; no ear/jaw-shaped clipping or broad dark cheek sheet. Keep ALL four numbered corner circles fixed and retain the exact full canvas and artwork position. Output the same complete character with this one fringe correction, real alpha0 transparency. No backing/checkerboard/labels, extra objects or hair accessories.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\master-board.png",
+    "submittedRefs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-2026-10-31/girl-taixuan-02/sources/master-board.png"
+    ],
+    "referenceSnapshotNote": "Byte-identical copy of the original edit target before the working master source was replaced.",
+    "ledger": "generation-02.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-1f3fe3de-2925-49f7-9d13-c00917112d0a.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-taixuan-02/sources/master-board.png"
+  },
+  {
+    "key": "boy-qingyin-02/master",
+    "id": "boy-qingyin-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\references\\native-body-plate.png",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-hair-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\native-cloth-style.jpg",
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\references\\loft-single-lock-detail.png"
+    ],
+    "prompt": "Use case: identity-preserve + precise-object-edit. Create ONE new ancient Chinese xianxia game hairstyle AND garment ensemble. Image1 is the EDIT TARGET: the exact original bald native game face/features/ears/neck and a placeholder garment on a transparent600 square plate; native360 portrait is offset(120,120). Keep native face, eyes, nose, mouth, ears, chin, skin-neck anatomy, body size, facing and position EXACTLY. Replace the placeholder garment and add the specified new hair. Images2 and3 are ONLY the ORIGINAL NIE rendering references for hair and fabric, not haircut/outfit shapes to copy. Image4 is ONLY a small approved root-lift shading/arch detail, not an entire hairstyle template.\nStyle: simple native2D game sprites, fine warm dark outlines, a few broad quiet shadow shapes, dark low-saturation hair with sparse muted broken highlights, plain cloth colors and restrained seams. Avoid dense engraved internal hair lines, individually beveled leaf clumps, light rose-brown sculpted ridges, shiny3D/metallic hair, detailed painterly texture or excessive embroidery. Hair ROOTS rise away from scalp into broad convex soft arches before falling; main crown must have actual upper and side thickness independently of the bun. Keep main crown apex around native y5..18, full rounded upper sides with normal forehead width and ear attachments. Do not flatten to skull or enlarge face to fake volume.\nAll male hair is LONG and traditionally gathered, never modern short salon/shag/fade styling. Keep face-side locks narrow, coherent and tapered, fully attached even if overlapping ears/outer face. Broad upper braids/posterior sheets belong behind the face; do not slash the cheek/jaw with a triangular foreground sheet. ALL rear tails/braids stay BEHIND the shoulders/garment, never drape across the front collar. No new face mask, face-shaped hair clipping, scalp-hugging shell or repeated modern M-fringe.\nGarment must leave a clearly VISIBLE NECK under the existing chin, with low relaxed inner V. On a male keep center native y300..322 as skin and the inner V meeting near y338; on a female keep center native y278..300 as skin and inner V meeting near y316. Do not move shoulders up, wrap throat, raise collar to jaw or fill neck with hair/scarf/armor. Preserve native skin neck and shoulder alignment. Clothing fills the original lower portrait frame; hair behind shoulders ends at the same flat native portrait-bottom crop, do not invent extra curtain below it.\nKeep the full transparent plate and four numbered circles fixed at(30,30),(570,30),(30,570),(570,570); do not center/fill according to art bounds. Output ONE complete assembled front-facing portrait plus the four circles only, real alpha0 empty background. No backing/checkerboard/haze/cast-shadow, labels, handheld objects, weapons, extra people or text.\nSpecific new design: boy / 清音宫 / look 寒汀. FRONT: Long blue-black hair in a soft nearly symmetric center part, two long rounded forehead-side arches feeding slender temple locks, open central forehead and full elevated upper crown. Calm broad masses rather than the old deep one-sided S-sweep, no short fringe or slick flat shell. REAR: A compact half-up folded tie held by a single small flat pale-jade rectangle and a blue-gray cloth cord, with two wide long straight posterior falls. Modest ancient scholar styling, no cloud-shaped jeweled clasp or elaborate headdress. NEW CLOTHING: Dark crow-blue scholar robe with broad moon-white overlapping lapels, muted pale-teal outer shoulder binding and a soft gray-blue thin shoulder sash sitting well below the neck. Ivory low inner V and tiny silver straight stitching near the outer shoulders only. No high scarf, instrument, lettered motifs or neck jewelry.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\master-board.png",
+    "ledger": "generation-02.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-19b981ae-7b58-4aba-abec-62508449630c.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-qingyin-02/sources/master-board.png"
+  },
+  {
+    "key": "girl-baicao-02/master",
+    "id": "girl-baicao-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\references\\master-before-fringe-edit.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET: the complete new character master with four corner circles on true transparency. Change ONLY the FOREHEAD FRINGE as specified. Keep the exact original face, features, ears, neck, new garment, shoulder silhouette, back hairstyle/buns/pins/ribbons, dark muted native2D rendering and broad raised upper crown envelope unchanged. Do not move the hairline roots, resize/center the portrait, flatten the crown, or change colors. The current tall M/center-opening forelock is too similar to other variants and must be replaced; remove that old central forelock and opening from the fringe design, not the main crown. Make a SOFT ROUNDED FULL FRINGE, five or six broad lightly separated short curved tufts following a shallow horizontal arch just ABOVE both brows. Forehead is covered by the fringe, no exposed center M opening, no long central hooked lock, no modern blunt bob or dense tiny curls. Keep the SAME two low oval looped chignons, sage ribbons and wood leaf pin; the upper crown stays lofty and rounded. Preserve complete connected temple wisps; no ear/jaw-shaped clipping or broad dark cheek sheet. Keep ALL four numbered corner circles fixed and retain the exact full canvas and artwork position. Output the same complete character with this one fringe correction, real alpha0 transparency. No backing/checkerboard/labels, extra objects or hair accessories.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\master-board.png",
+    "submittedRefs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-2026-10-31/girl-baicao-02/sources/master-board.png"
+    ],
+    "referenceSnapshotNote": "Byte-identical copy of the original edit target before the working master source was replaced.",
+    "ledger": "generation-02.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-6d78b1d2-56ec-41f6-aba7-4c72b35f5932.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-baicao-02/sources/master-board.png"
+  },
+  {
+    "key": "boy-taixuan-02/master",
+    "id": "boy-taixuan-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\references\\master-before-front-edit.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the complete NEW ancient male portrait EDIT TARGET. Change ONLY the FRONT HAIR PART/FRINGE to make this look distinct from the other new center-part variants. Preserve the original face/features/ears/neck, low-collar new outfit and its exact colors, rear knot/tail/clasp, main crown HEIGHT and full soft volume, native2D rendering and all four corner circles. Do not rescale/recenter/move the body or lower the crown. Make a fully OPEN FOREHEAD with softly BRUSHED-BACK long hair from a gently rounded natural hairline at the existing forehead-root level. Remove BOTH central descending M/curtain forelocks and their central forehead part. The full main long hair rises in three broad soft arches and flows BACK to the existing high ponytail; no central seam down to the forehead, no short fringe, no slick flattened scalp or modern pompadour. Keep one quiet long thin viewer-left temple lock and a shorter right wisp, attached at ear-side roots. Long facial locks have coherent curved edges, not a broad diagonal sheet slashing the cheek/jaw. No ear/jaw-shaped cutout, no new accessories or braid. Keep every other element and corner circle exactly in place on full real alpha0 transparent canvas. Output the same COMPLETE assembled portrait with this single front-hair edit, no backing/checkerboard/text.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\master-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-83e65a0a-c916-4b9d-bf79-8f8ba285f1d6.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-taixuan-02/sources/master-board.png"
+  },
+  {
+    "key": "boy-tiangong-02/master",
+    "id": "boy-tiangong-02",
+    "part": "master",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\references\\master-before-front-edit.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the complete NEW ancient male portrait EDIT TARGET. Change ONLY the FRONT HAIR PART/FRINGE to make this look distinct from the other new center-part variants. Preserve the original face/features/ears/neck, low-collar new outfit and its exact colors, rear knot/tail/clasp, main crown HEIGHT and full soft volume, native2D rendering and all four corner circles. Do not rescale/recenter/move the body or lower the crown. Make a clear DEEP PART ON VIEWER-LEFT and ONE broad long arched curtain sweeping DOWN TOWARD VIEWER-RIGHT, tapering across the outer right brow and then into a long narrow jaw-side lock. Left forehead/brow stays open. Remove the old central M pair and tiny central wisp. It is ancient long hair gathered into the SAME rectangular folded rear knot/copper bar, not a modern short side-swept haircut. Main crown remains full and raised, soft and rounded; no radiating short spikes. Keep the opposite thin temple root complete. Long facial locks have coherent curved edges, not a broad diagonal sheet slashing the cheek/jaw. No ear/jaw-shaped cutout, no new accessories or braid. Keep every other element and corner circle exactly in place on full real alpha0 transparent canvas. Output the same COMPLETE assembled portrait with this single front-hair edit, no backing/checkerboard/text.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\master-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-03dd4906-7543-4f4b-98ad-074debc2865d.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-tiangong-02/sources/master-board.png"
+  },
+  {
+    "key": "girl-taixuan-02/cloth",
+    "id": "girl-taixuan-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Deep muted indigo training hanfu with a clearly visible ivory low inner V collar; a cloud-gray lightweight shoulder stole sits low OUTSIDE the neck, soft flat diagonal folds, two small silver cloth knots, one extremely sparse straight cloud stitch. No armor plates. Indigo body and pale shoulder stole contrast with the previous light blue/steel outfit.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\cloth-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-d8b46ae1-b9e7-45e5-b5d5-b615f7a64f5e.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-taixuan-02/sources/cloth-board.png"
+  },
+  {
+    "key": "girl-taixuan-02/hair_qian",
+    "id": "girl-taixuan-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. A soft high arched crown with a light, separated shallow slanted forehead curtain ABOVE the brows and two complete tapering temple wisps. Dark charcoal-brown, few broad lifted soft clumps; all long hair gathered, not a short salon bob.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-e7918afe-aba8-45db-9dab-7c8faec660f9.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-taixuan-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "girl-taixuan-02/hair_hou",
+    "id": "girl-taixuan-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. One tall but modest narrow DOUBLE-LOOP folded sword-style knot high behind the crown, one slim silver pin, two indigo short ribbon ends and a quiet long loose rear fall BEHIND the shoulders. No fan ponytail, side braid or huge hair crown.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-taixuan-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-733cca05-82cb-42f3-a793-7c3b2b5bffdf.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-taixuan-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "girl-baicao-02/cloth",
+    "id": "girl-baicao-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Apricot-ivory herbalist robe with wide soft bamboo-green turned lapels and a narrow ochre under-edge. The throat remains clearly visible above a low inner ivory V; one small amber round cloth clasp on the outer shoulder and one simple leaf sprig stitch. Cream body, deeper green lapels, no necklace or high wrap.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\cloth-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-5f808757-61bb-4456-bdb7-c20459b7a9af.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-baicao-02/sources/cloth-board.png"
+  },
+  {
+    "key": "girl-baicao-02/hair_qian",
+    "id": "girl-baicao-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. A rounded but lofty dark chestnut main crown, light gently bowed sparse fringe in five or six broad separated curved locks above brows, complete narrow unbraided side wisps. Raised soft roots, not modern cropped curls or a helmet cap.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-c4f783c6-1dfe-4027-bc51-4e6727f27958.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-baicao-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "girl-baicao-02/hair_hou",
+    "id": "girl-baicao-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. TWO loose LOW oval looped chignons behind the ears with short sage cloth ends and one small carved wood leaf pin; a quiet short rear curtain behind the neck. The two loops are relaxed adult ancient styling, not spherical child buns. No visible braid crossing the face or clothes.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-baicao-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-03.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-a785e507-9ec6-4c00-bb29-bec3022357eb.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-baicao-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "boy-taixuan-02/cloth",
+    "id": "boy-taixuan-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Frost-gray crossed training robe with an ivory relaxed low inner V; a SINGLE soft navy half-shoulder drape over viewer-right with narrow silver edge and one flat dark clasp. Mostly gray cloth body, restrained navy asymmetry. No metal shoulder armor, scarf, high neck or ornamental chest plate.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\cloth-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-fd1f8701-082e-41dd-936d-8e6d93eebe18.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-taixuan-02/sources/cloth-board.png"
+  },
+  {
+    "key": "boy-taixuan-02/hair_qian",
+    "id": "boy-taixuan-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Traditional long hair softly swept BACK off an open forehead in three large ROOT-LIFT arches, slightly off-center natural roots, one long quiet viewer-left temple lock and a shorter right wisp. Full raised dark ash-black main crown, no eyebrow-length modern fringe or radiating spikes.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-d654282f-91d8-44e1-a6a3-6c33cbbfe316.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-taixuan-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "boy-taixuan-02/hair_hou",
+    "id": "boy-taixuan-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A compact high gathered long ponytail held by a modest flat dark-iron rectangular hair clasp, loosely curved rather than a slick tight tie; long tail divides into two broad flowing ends behind the viewer-left shoulder. No braid and no elaborate jeweled crown.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-taixuan-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-1454db3b-7a74-47d6-90f2-3b0b86ef6463.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-taixuan-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "boy-baicao-02/cloth",
+    "id": "boy-baicao-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Tea-tan physician cross robe with a moss/sage sleeveless ancient outer vest, pale unbleached low inner V collar and warm brown soft binding. One small wood ring fastening at the shoulder, quiet broad folds and one tiny herb stitch. No scarf, tools or bag held; neck stays exposed.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\cloth-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-c4dc2417-f2ce-4aab-8a4a-12628b4c0111.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-baicao-02/sources/cloth-board.png"
+  },
+  {
+    "key": "boy-baicao-02/hair_qian",
+    "id": "boy-baicao-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long soft dark brown hair in a relaxed nearly center part, broad lofty upper crown waves and two slender long falling temple locks. Open brows and normal forehead height. Main hair lifts well away from scalp but falls gently, no short curly haircut or dense tiny coils.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-af2d979a-d0a9-46e3-8b3e-7a8708f2e977.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-baicao-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "boy-baicao-02/hair_hou",
+    "id": "boy-baicao-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A loose LOW looped ponytail at the nape with a simple bamboo pin and broad faded willow cloth tie; straight-to-gently-wavy long back tail kept behind shoulders. No top bun, tiny braids or long hair in front of the collar.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-baicao-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-b5aa192c-e587-4b04-8df7-20aad720bba8.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-baicao-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "girl-tiangong-02/cloth",
+    "id": "girl-tiangong-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Faded madder-red craft robe with ink-gray plain lapels over an ivory low relaxed V, muted bronze narrow binding and one simple square array clasp on the outer shoulder. A soft dark apron-like panel starts LOW on the chest; no crossing strap above collarbones, no steampunk hardware or metal breastplate.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\cloth-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-d3dba087-3c0e-4941-ad84-dd15526251f4.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-tiangong-02/sources/cloth-board.png"
+  },
+  {
+    "key": "girl-tiangong-02/hair_hou",
+    "id": "girl-tiangong-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A loose HIGH OVAL woven coil on viewer-left, held with one short plain copper pin and a rust cloth wrap, with several quiet long posterior ends behind the shoulders. No low right spiral bun, crown gears or goggles.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-dcc008aa-60dc-47c5-a6b7-6a2d505881f6.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-tiangong-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "girl-tiangong-02/hair_qian",
+    "id": "girl-tiangong-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Lofty dark warm-brown long crown with a broad diagonal soft arched curtain flowing toward VIEWER-RIGHT, opposite left forehead open, one right tapered cheek wisp and quiet left root. Few long rounded clumps, not short choppy spikes.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-tiangong-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-9fc0e38f-5d3c-4f54-96ef-f9317a2ef6aa.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-tiangong-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "boy-tiangong-02/cloth",
+    "id": "boy-tiangong-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Smoke-gray low shoulder mantle over a muted bronze-green cross robe, ivory relaxed low inner V and one flat dark-brown leather patch at the outer shoulder. Sparse straight geometric seams and tiny matte copper fastening only; no neck guard, high collar, zipper or gears.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\cloth-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-78480755-9a2d-4908-bc42-ce15b4c28aa4.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-tiangong-02/sources/cloth-board.png"
+  },
+  {
+    "key": "boy-tiangong-02/hair_qian",
+    "id": "boy-tiangong-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Traditional full-length black hair loosely gathered back with an OPEN forehead and two distinct soft broad backward arches, complete slim ear roots and one short curved forehead wisp. Lofty full main cap, no squared short fringe or trendy shag.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-0c5059b9-d423-4468-b53c-2b52441618a1.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-tiangong-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "boy-tiangong-02/hair_hou",
+    "id": "boy-tiangong-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A small rectangular FOLDED rear knot secured with a flat matte copper bar, long straight rear hair softly gathered into two broad lower sections behind the shoulders. Quiet practical old-style knot, not a spiky topknot or long face-side braid.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-tiangong-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-04.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-6fdb230d-06ee-4965-b039-954b05f47ae0.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-tiangong-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "girl-lingshou-02/cloth",
+    "id": "girl-lingshou-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Unbleached flax/cream mountain robe with dark ochre woven shoulder edging, moss-green narrow lapels and two small wood toggle fasteners LOW on the upper chest. One low sand-colored woven shoulder flap, no fur pelt. Low ivory V leaves the throat visible, practical light fabric and quiet folds.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\cloth-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-b2b530c9-5141-45f8-9333-200e3b5183ac.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-lingshou-02/sources/cloth-board.png"
+  },
+  {
+    "key": "girl-lingshou-02/hair_qian",
+    "id": "girl-lingshou-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long dark chestnut hair lifted in soft root arches off a mostly open forehead, one loose narrow curved forehead wisp and TWO long flowing temple wisps with rounded attached roots. Airy full crown, not short micro-fringe or pixie hair.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-108c57c9-1002-4a92-9bda-0361ed1a7c52.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-lingshou-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "girl-lingshou-02/hair_hou",
+    "id": "girl-lingshou-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A HIGH loosely gathered LONG ponytail on viewer-right, tied with earth-colored rope and a single small wood bead; thick soft tail divides naturally into two long falls behind the shoulder. One small curved carved-wood pin. No shoulder-front braid or giant fur hair ornaments.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-lingshou-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-4af7b756-3594-4cc8-85fe-bfe22f7b65bb.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-lingshou-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "boy-lingshou-02/cloth",
+    "id": "boy-lingshou-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Deep forest/moss-green travel cross robe with camel-tan low turned lining, an ivory open low inner V and a soft brown SINGLE shoulder leather panel with simple lacing near its OUTER edge. No fur collar, animal skulls, chest harness or throat covering. Broad quiet folds and one small leaf-scale stitch.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\cloth-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-dc13c750-f2d5-4006-a3b6-f473b00fb7b0.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-lingshou-02/sources/cloth-board.png"
+  },
+  {
+    "key": "boy-lingshou-02/hair_qian",
+    "id": "boy-lingshou-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long dark charcoal-brown hair with a slightly off-center OPEN forehead, two thin curved long temple wisps and a substantial buoyant main crown of three or four broad soft lifted waves. Match the successful tall crown proportions of a classic cultivator, no modern layered short side-fan or radiating leaf spikes.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-0a39d4f2-ae11-4279-9db5-b94026f50825.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-lingshou-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "girl-qingyin-02/cloth",
+    "id": "girl-qingyin-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Moon-white and pale water-blue ceremonial hanfu with a low open inner V, a thin translucent-looking blue shoulder stole resting LOW along the shoulders and narrow cool-gray binding. One restrained pale-silver clasp and two sparse curved string-like stitches. No choker, high ruff, music-note symbols or instrument.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\cloth-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-3ce15a86-d4fb-40ff-af2d-47bdf81a2d11.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-qingyin-02/sources/cloth-board.png"
+  },
+  {
+    "key": "boy-lingshou-02/hair_hou",
+    "id": "boy-lingshou-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A loose LOW half-tied long ponytail behind the occiput, bound by rough moss cloth rope with two short cord ends and one modest curved wood clasp. The long tail falls behind the shoulders, unbraided. No high round knot, horizontal top pin, three short tails or shoulder-front braid.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-lingshou-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-c110b13e-431b-4ee6-8aaa-0240aa265462.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-lingshou-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "girl-qingyin-02/hair_qian",
+    "id": "girl-qingyin-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Dark cool brown softly parted long hair in two gently falling broad panels, airy high root arches and two narrow tapered temple ends. Mostly open brows, no deep S-curl at the cheek, no huge swept modern bang. Quiet simple line divisions and full soft crown.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-04fa6405-6424-4d0f-a895-4efd6f69d6e2.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-qingyin-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "girl-qingyin-02/hair_hou",
+    "id": "girl-qingyin-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. One elegant HIGH double-petal folded knot at the rear, small and softly rounded, one very thin pale-silver pin and two short pearl ribbon ends; long fine rear fall stays behind the shoulders. No low broad chignon or jade flower braid.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\girl-qingyin-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-7ba283b3-c43c-4e5a-a56f-86201948efb5.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/girl-qingyin-02/sources/hair_hou-board.png"
+  },
+  {
+    "key": "boy-qingyin-02/cloth",
+    "id": "boy-qingyin-02",
+    "part": "cloth",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. CLOTHING AND COMPLETE NECK ONLY. Preserve the exact NEW garment, shoulders, low lapels, clasps and complete visible SKIN NECK down from the existing jaw base to the collar. Neck skin is essential; do not erase it or raise the collar. Remove ALL head/face/eyes/nose/mouth/ears and ALL hair/accessories. Complete cloth that was hidden by hair naturally, preserve garment silhouette and the original flat lower portrait cutoff. No floating face/eyes/head. Dark crow-blue scholar robe with broad moon-white overlapping lapels, muted pale-teal outer shoulder binding and a soft gray-blue thin shoulder sash sitting well below the neck. Ivory low inner V and tiny silver straight stitching near the outer shoulders only. No high scarf, instrument, lettered motifs or neck jewelry.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\cloth-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-b5ba8186-596c-4458-a41c-d0c4836898a6.png",
+    "status": "baseline",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-qingyin-02/sources/cloth-board.png"
+  },
+  {
+    "key": "boy-qingyin-02/hair_qian",
+    "id": "boy-qingyin-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long blue-black hair in a soft nearly symmetric center part, two long rounded forehead-side arches feeding slender temple locks, open central forehead and full elevated upper crown. Calm broad masses rather than the old deep one-sided S-sweep, no short fringe or slick flat shell.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\hair_qian-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-2488f048-f55e-467f-a14b-8df4a3c320b4.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-qingyin-02/sources/hair_qian-board.png"
+  },
+  {
+    "key": "boy-qingyin-02/hair_hou",
+    "id": "boy-qingyin-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A compact half-up folded tie held by a single small flat pale-jade rectangle and a blue-gray cloth cord, with two wide long straight posterior falls. Modest ancient scholar styling, no cloud-shaped jeweled clasp or elaborate headdress.",
+    "path": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\references\\v11-provenance\\boy-qingyin-02\\sources\\hair_hou-board.png",
+    "ledger": "generation-05.json",
+    "originalGenerationPath": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-ea6ad74b-7e8e-4bda-8487-45e78f5b5c2e.png",
+    "status": "superseded",
+    "provenance": "V11 selected generation, reused as the baseline for V12.",
+    "sourcePackagePath": "references/v11-provenance/boy-qingyin-02/sources/hair_hou-board.png"
+  }
+]

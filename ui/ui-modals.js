@@ -25,6 +25,15 @@
     const body = Ui.el('div', 'modal-body breakthrough-data', modal);
     const realmEl = Ui.el('div', 'bk-realm', body, '');
     const gateEl = Ui.el('div', 'cond', body, '');
+    const travel = Ui.el('button', 'small-btn break-destination', body);
+    travel.type = 'button';
+    travel.addEventListener('click', function () {
+      if (!m.destination) return;
+      Ui.combatUiState.tab = m.destination.tab;
+      Ui.combatUiState.gateTarget = m.destination;
+      a.commands.closeBreak();
+      Ui.goToNavigation('战斗');
+    });
     const cultivationEl = Ui.el('div', 'cond', body, '');
     const baseEl = Ui.el('div', 'break-source', body, '');
     const pillRow = Ui.el('label', 'break-pill-row', body);
@@ -59,6 +68,7 @@
     m.refs = {
       realmEl,
       gateEl,
+      travel,
       cultivationEl,
       baseEl,
       pillEl,
@@ -89,17 +99,16 @@
       }, null);
     }
     const r = m.refs;
+    m.destination = info && info.gate && !info.gate.completed && info.gate.destination
+      ? Object.assign({ targetId: info.gate.targetId }, info.gate.destination) : null;
+    r.travel.hidden = !m.destination;
+    if (m.destination) r.travel.textContent = '前往' + m.destination.name;
     if (!info || !info.ok) {
       m.breakReady = false;
       r.realmEl.textContent = '突破数据暂不可用';
-      r.gateEl.textContent = '永久门槛：未完成（0/0）';
-      r.cultivationEl.textContent = '修为：0/0';
-      r.baseEl.textContent = '基础概率：0%';
-      r.pillEl.textContent = '所选丹药加成：0%';
-      r.eventEl.textContent = '事件增益：0%';
-      r.finalEl.textContent = '最终概率：0%';
-      r.failureEl.textContent =
-        '失败：修为清空；门槛保留；本次丹药消耗';
+      [r.gateEl, r.cultivationEl, r.baseEl, r.pillEl, r.eventEl, r.finalEl, r.failureEl].forEach(function (row) {
+        row.textContent = '';
+      });
       r.pillSelect.innerHTML = '';
       Ui.addOption(r.pillSelect, '0', '不使用丹药');
       r.btn.disabled = true;
@@ -116,8 +125,10 @@
       ' → ' +
       (info.nextRealm ? info.nextRealm.name : '最高境界');
     r.gateEl.textContent =
-      '永久门槛：' + (gate && gate.completed ? '完成' : '未完成') +
-      '（' + progress.current + '/' + progress.required + '）';
+      gate && gate.destination
+        ? (gate.type === 'enemyKills' ? '击败' : '通关') + gate.destination.target +
+          '（' + progress.current + '/' + progress.required + '）'
+        : (gate ? '突破条件（' + progress.current + '/' + progress.required + '）' : '已达最高境界');
     r.gateEl.className = 'cond' + (
       gate && gate.completed ? ' ok' : ' bad'
     );
@@ -696,6 +707,26 @@
     const pw = document.createElement('div'); pw.className = 'preview-wrap';
     Ui.previewCanvas = document.createElement('canvas'); Ui.previewCanvas.className = 'preview';
     pw.appendChild(Ui.previewCanvas); Ui.card.appendChild(pw);
+    const actions = document.createElement('div'); actions.className = 'creator-actions';
+    Ui.genderPreviewGroup = document.createElement('div');
+    Ui.genderPreviewGroup.className = 'creator-genders';
+    Ui.genderPreviewGroup.setAttribute('role', 'group');
+    Ui.genderPreviewGroup.setAttribute('aria-label', '预览性别');
+    Ui.genderPreviewButtons = {};
+    for (const gender of ['g', 'b']) {
+      const button = document.createElement('button');
+      button.type = 'button'; button.className = 'creator-gender';
+      button.textContent = gender === 'b' ? '男性预览' : '女性';
+      button.setAttribute('data-gender', gender);
+      button.addEventListener('click', () => {
+        a.commands.setAppearancePreviewGender({ gender });
+        Ui.refresh();
+      });
+      Ui.genderPreviewGroup.appendChild(button);
+      Ui.genderPreviewButtons[gender] = button;
+      Ui.creatorProgressControls.push(button);
+    }
+    actions.appendChild(Ui.genderPreviewGroup);
     const rnd = document.createElement('button'); rnd.className = 'btn btn-random';
     rnd.textContent = '随机生成';
     rnd.addEventListener('click', () => {
@@ -703,7 +734,30 @@
       Ui.refresh();
     });
     Ui.creatorProgressControls.push(rnd);
-    Ui.card.appendChild(rnd);
+    actions.appendChild(rnd); Ui.card.appendChild(actions);
+    Ui.lineagePreviewGroup = document.createElement('div');
+    Ui.lineagePreviewGroup.className = 'creator-lineage-preview';
+    Ui.lineagePreviewSelect = document.createElement('select');
+    Ui.lineagePreviewSelect.setAttribute('aria-label', '种族预览');
+    a.queries.lineages().species.forEach(function (row) {
+      const option = document.createElement('option');
+      option.value = row.id; option.textContent = row.name;
+      Ui.lineagePreviewSelect.appendChild(option);
+    });
+    Ui.demonicPreviewButton = document.createElement('button');
+    Ui.demonicPreviewButton.type = 'button'; Ui.demonicPreviewButton.className = 'creator-gender';
+    Ui.demonicPreviewButton.textContent = '入魔预览';
+    function changeLineagePreview(toggle) {
+      const appearance = a.queries.app().appearance;
+      a.commands.setAppearancePreviewTraits({ speciesId: Ui.lineagePreviewSelect.value,
+        demonic: toggle ? !appearance.demonic : !!appearance.demonic });
+      Ui.refresh();
+    }
+    Ui.lineagePreviewSelect.addEventListener('change', function () { changeLineagePreview(false); });
+    Ui.demonicPreviewButton.addEventListener('click', function () { changeLineagePreview(true); });
+    Ui.lineagePreviewGroup.appendChild(Ui.lineagePreviewSelect);
+    Ui.lineagePreviewGroup.appendChild(Ui.demonicPreviewButton);
+    Ui.card.appendChild(Ui.lineagePreviewGroup);
     const selBox = document.createElement('div'); selBox.className = 'sel-box';
     for (const c of Ui.CATS) {
       const row = document.createElement('div'); row.className = 'sel-row';
@@ -748,6 +802,16 @@
     const a = Ui.api(); if (!a) return;
     Ui.updatePersistenceStatus();
     const appearance = a.queries.app().appearance;
+    Ui.genderPreviewGroup.style.display = Ui.isCreateMode ? 'none' : 'flex';
+    Ui.lineagePreviewGroup.style.display = Ui.isCreateMode ? 'none' : 'flex';
+    Ui.lineagePreviewSelect.value = appearance.speciesId || 'human';
+    Ui.demonicPreviewButton.setAttribute('aria-pressed', String(!!appearance.demonic));
+    for (const gender of ['g', 'b']) {
+      Ui.genderPreviewButtons[gender].setAttribute('aria-pressed',
+        String(appearance.gender === gender));
+    }
+    Ui.confirmBtn.textContent = Ui.isCreateMode ? '确认创建 · 开始修行'
+      : (appearance.gender === 'b' ? '返回游戏' : '保存并返回');
     const indices = appearance.indices || {};
     const counts = appearance.counts || {};
     for (const c of Ui.CATS) {
@@ -762,14 +826,22 @@
   }
   function refreshPreview() {
     const a = Ui.api(); if (!Ui.previewCanvas || !a) return;
-    a.render.drawCharacter(Ui.previewCanvas);
+    const appearance = a.queries.app().appearance;
+    if (appearance.gender === 'b' || appearance.demonic ||
+        (appearance.speciesId && appearance.speciesId !== 'human')) {
+      a.render.drawCharacterAppearance(Ui.previewCanvas, {
+        gender: appearance.gender, parts: appearance.indices,
+        speciesId: appearance.speciesId, demonic: appearance.demonic
+      });
+    } else {
+      a.render.drawCharacter(Ui.previewCanvas);
+    }
   }
   function showCreator(isCreate) {
     Ui.isCreateMode = !!isCreate; build();
     if (!Ui.created) return;
     Ui.hideShell();
     Ui.titleEl.textContent = isCreate ? '创建角色' : '编辑形象';
-    Ui.confirmBtn.textContent = isCreate ? '确认创建 · 开始修行' : '保存并返回';
     Ui.card.style.display = 'flex'; refresh();
   }
   function hideCreator() { if (Ui.card) Ui.card.style.display = 'none'; }

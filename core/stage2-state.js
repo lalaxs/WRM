@@ -230,7 +230,12 @@
     return incoming.xp > existing.xp ? incoming : existing;
   }
 
+  let masteryRecipeCatalog;
+  let cachedMasteryIds;
+
   function masteryIds() {
+    const catalog = RecipeContent.list(null, { includeLegacy: true });
+    if (catalog === masteryRecipeCatalog) return cachedMasteryIds;
     const result = {};
     Object.keys(LifeSkillContent.SKILLS).forEach(function (skillId) {
       if (skillId !== 'charm') define(result, skillId, []);
@@ -248,7 +253,7 @@
     (GatheringContent.GATHERING.fishing.spots || []).forEach(function (spot) {
       result.fishing.push(masteryKey('fishing', spot.masteryId || spot.id));
     });
-    Object.values(RecipeContent.RECIPES).forEach(function (recipe) {
+    catalog.forEach(function (recipe) {
       result[recipe.skillId].push(
         masteryKey(recipe.skillId, recipe.masteryId)
       );
@@ -263,10 +268,10 @@
     Object.keys(result).forEach(function (skillId) {
       result[skillId] = Array.from(new Set(result[skillId]));
     });
+    masteryRecipeCatalog = catalog;
+    cachedMasteryIds = result;
     return result;
   }
-
-  const MASTERY_IDS = masteryIds();
 
   function createSkills() {
     const result = {};
@@ -278,9 +283,10 @@
 
   function createMastery() {
     const result = {};
-    Object.keys(MASTERY_IDS).forEach(function (skillId) {
+    const ids = masteryIds();
+    Object.keys(ids).forEach(function (skillId) {
       const records = {};
-      MASTERY_IDS[skillId].forEach(function (contentId) {
+      ids[skillId].forEach(function (contentId) {
         define(records, contentId, { level: 1, xp: 0 });
       });
       define(result, skillId, records);
@@ -481,7 +487,7 @@
     const result = createMastery();
 
     Object.keys(raw).forEach(function (rawSkillId) {
-      const skillId = own(MASTERY_IDS, rawSkillId)
+      const skillId = own(result, rawSkillId)
         ? rawSkillId
         : SKILL_ALIASES[rawSkillId];
       const rawSkill = isRecord(raw[rawSkillId]) ? raw[rawSkillId] : {};

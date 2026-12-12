@@ -58,6 +58,8 @@
       label: label,
       durationSeconds: durationSeconds,
       requiredAffection: requiredAffectionValue(requiredAffection),
+      requiredSpecies: typeof opts.requiredSpecies === 'string' ? opts.requiredSpecies : null,
+      requiresDemonic: opts.requiresDemonic === true,
       requiredTags: Array.isArray(opts.requiredTags) ? opts.requiredTags.slice() : [],
       requiredAnyTags: Array.isArray(opts.requiredAnyTags)
         ? opts.requiredAnyTags.slice()
@@ -96,6 +98,21 @@
 
   // requiredAffection：对方对我方好感达到后才解锁。
   const SHARED_INTERACTIONS = deepFreeze([
+    shared('purifyHeart', '清心化魔', 120,
+      relation({ trust: 3 }, { trust: 5, affection: 2 }, 0), rewards(12, 6), 0,
+      { requiresDemonic: true }),
+    shared('foxIllusion', '共研幻术', 180,
+      relation({ trust: 2 }, { affection: 2 }, 0), rewards(12, 6), 0,
+      { requiredSpecies: 'fox' }),
+    shared('merfolkWeave', '共织鲛绡', 180,
+      relation({ affection: 2 }, { trust: 2 }, 0), rewards(10, 8), 0,
+      { requiredSpecies: 'merfolk' }),
+    shared('dragonWaters', '同参水脉', 180,
+      relation({ trust: 2 }, { trust: 2 }, 0), rewards(8, 12), 0,
+      { requiredSpecies: 'dragon' }),
+    shared('floraNurture', '共养灵植', 180,
+      relation({ affection: 2 }, { affection: 2 }, 0), rewards(10, 8), 0,
+      { requiredSpecies: 'flora' }),
     shared(
       'talk',
       '接近',
@@ -347,6 +364,15 @@
   deepFreeze(BY_ID);
 
   const SOCIAL_NARRATIVES = deepFreeze({
+    purifyHeart: {
+      start: '你备好清心法诀，前去为{name}护持心神。',
+      progress: '你正为{name}疏导紊乱气息，守住灵台。',
+      complete: '你在【{loc}】为【{name}】护持心神，引导气息归正。魔纹渐退，故人眼神终于恢复清明。'
+    },
+    foxIllusion: { start: '你与{name}约好共研幻术。', progress: '你与{name}正辨认幻境中的真意。', complete: '你与【{name}】共研幻术，狐耳在幻景间时隐时现；临别时，对方特意教你辨认真身的诀窍。' },
+    merfolkWeave: { start: '你前去向{name}请教鲛绡织法。', progress: '你与{name}正整理鲛绡丝线。', complete: '你与【{name}】共织鲛绡，听对方讲起海中故乡与泣珠旧事，彼此又亲近了一分。' },
+    dragonWaters: { start: '你与{name}相约参看水脉。', progress: '你与{name}正在溪畔辨察灵机。', complete: '你与【{name}】同参水脉，得其指点吐纳之法，修为略有进益。' },
+    floraNurture: { start: '你备好清水，前去与{name}照料灵植。', progress: '你与{name}正在照看灵植。', complete: '你与【{name}】共养灵植，听对方讲起本体初萌时的四季；新叶舒展，心绪也随之安定。' },
     talk: {
       start: '你想接近{name}，开口前手心已悄悄出了汗。',
       progress: '你正与{name}交谈，话越平常，心跳越响。',

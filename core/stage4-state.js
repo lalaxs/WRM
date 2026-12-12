@@ -267,21 +267,34 @@
   }
 
   function normalize(model, options) {
-    const source = jsonRecord(model);
+    return normalizeDetached(jsonRecord(model), options);
+  }
+
+  // For a private, already-detached JSON transaction. External inputs go through normalize.
+  function normalizeDetached(source, options, npcCache) {
     const rawPlayer = isRecord(dataValue(source, 'player'))
       ? dataValue(source, 'player')
       : null;
     const rawSystems = isRecord(dataValue(source, 'systems'))
       ? dataValue(source, 'systems')
       : {};
-    let clean = Stage3State.normalize(source, {
+    // Lower stages only own these branches. Passing the roster and chronicle down
+    // made Stage2 clone them just before Stage4 replaced them.
+    const world = rawSystems.world || {};
+    const baseSystems = {
+      gathering: rawSystems.gathering, homestead: rawSystems.homestead,
+      parallel: rawSystems.parallel, combat: rawSystems.combat,
+      world: { tickAccumulator: world.tickAccumulator, tickAnchorMs: world.tickAnchorMs,
+        tickBaseSeconds: world.tickBaseSeconds }
+    };
+    let clean = Stage3State.normalize(Object.assign({}, source, { systems: baseSystems }), {
       preserveLegacyFields: stableBooleanOption(
         options,
         'preserveLegacyFields'
       )
     });
     normalizePlayer(rawPlayer || {}, clean.player);
-    const npcs = normalizeNpcSystem(dataValue(rawSystems, 'npcs'));
+    const npcs = normalizeNpcSystem(dataValue(rawSystems, 'npcs'), npcCache);
     clean.systems.npcs = npcs;
     clean.systems.teamCombat = normalizeTeamCombat(
       dataValue(rawSystems, 'teamCombat'),
@@ -334,7 +347,12 @@
     // 已有人口但玩家圈子为空时不再全图补种；圈子只靠 creatperson* / 偶遇扩。
     clean = ensureSectOffices(clean);
     // reconcile 可能补写宗门领袖等人物；再过一遍 NPC normalize，保证字段幂等。
-    clean.systems.npcs = normalizeNpcSystem(clean.systems.npcs);
+    clean.systems.npcs = normalizeNpcSystem(clean.systems.npcs, npcCache);
+    if (npcCache) {
+      for (const id of npcCache.keys()) {
+        if (!Object.hasOwn(clean.systems.npcs.records, id)) npcCache.delete(id);
+      }
+    }
     return clean;
   }
 
@@ -720,6 +738,7 @@
     ensureWorldPopulation: ensureWorldPopulation,
     reseedWorldPopulation: reseedWorldPopulation,
     normalize: normalize,
+    normalizeDetached,
     normalizeActionKey: normalizeActionKey,
     validate: validate,
     compactEventHistory: compactEventHistory,

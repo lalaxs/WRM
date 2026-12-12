@@ -1,0 +1,205 @@
+{
+  "parts": {
+    "cloth": {
+      "registration": {
+        "goodMatches": 151,
+        "inliers": 66,
+        "scale": 0.9218166708329851,
+        "offset720": [
+          34.54063760728026,
+          61.18470162546001
+        ],
+        "medianResidual720": 2.6276025339283136,
+        "maxResidual720": 6.548275197031726,
+        "method": "shared visible art features versus full master; uniform scale and translation"
+      },
+      "source": "girl-lingshou/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3530495259139698,
+          0.0,
+          -39.0032258185273
+        ],
+        [
+          0.0,
+          0.3530495259139698,
+          30.409549620144503
+        ]
+      ],
+      "rawSource": "girl-lingshou/sources/cloth-board.png",
+      "fixedCanvasCropSourceBox": [
+        0,
+        158,
+        1254,
+        1099
+      ],
+      "reusedFrom": "V5 low-neck cloth, byte-identical"
+    },
+    "hair_qian": {
+      "source": "girl-lingshou/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3617789099264482,
+          0.0,
+          -49.23867365187918
+        ],
+        [
+          0.0,
+          0.3617789099264482,
+          -111.75415407739719
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.4770664704439539,
+        "alignedIoU": 0.8646412779917273,
+        "scale": 0.7560000000000002,
+        "offset600": [
+          70.75,
+          8.25
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.68838068838069,
+            63.141372141372145
+          ],
+          [
+            1191.1496044114122,
+            62.65859506113642
+          ],
+          [
+            62.23358174196553,
+            1191.2547741034
+          ],
+          [
+            1191.4120639534883,
+            1190.6000484496124
+          ]
+        ],
+        "residual600": [
+          0.21087240222269385,
+          0.03800635766862748,
+          0.21270712971835254,
+          0.29679274918150045
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1132,
+          4,
+          1250,
+          122
+        ],
+        [
+          3,
+          1132,
+          121,
+          1250
+        ],
+        [
+          1132,
+          1132,
+          1250,
+          1250
+        ]
+      ],
+      "rawSource": "girl-lingshou/sources/hair_qian-generated.png"
+    },
+    "hair_hou": {
+      "source": "girl-lingshou/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.41478790361554563,
+          0.0,
+          -93.111902047422
+        ],
+        [
+          0.0,
+          0.41478790361554563,
+          -90.59985600213109
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.6919431279620853,
+        "alignedIoU": 0.919773519163763,
+        "scale": 0.8676000000000004,
+        "offset600": [
+          26.7,
+          29.3
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.529613537617195,
+            62.84930253830323
+          ],
+          [
+            1192.01261682243,
+            62.69252336448598
+          ],
+          [
+            61.540640966093825,
+            1192.2275894101253
+          ],
+          [
+            1192.1089036055923,
+            1191.270542065244
+          ]
+        ],
+        "residual600": [
+          0.19727703820856857,
+          0.13465088285175797,
+          0.37594826641807166,
+          0.383835208315456
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          3,
+          4,
+          122,
+          122
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          2,
+          1133,
+          121,
+          1251
+        ],
+        [
+          1133,
+          1132,
+          1251,
+          1250
+        ]
+      ],
+      "rawSource": "girl-lingshou/sources/hair_hou-generated.png"
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 85,
+    "skinWidth": {
+      "280": 67,
+      "290": 69,
+      "300": 77
+    }
+  }
+}

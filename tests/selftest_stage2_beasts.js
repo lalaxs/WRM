@@ -186,7 +186,7 @@ function browserWithRolls(values) {
   const source = fs.readFileSync('./core/spirit-beasts.js', 'utf8');
   const random = rolls(values);
   const BaseInventory = require('../core/inventory.js');
-  const sandbox = { HomesteadContent: clone(require('../content/homestead.js')), Inventory: { apply(inventory, delta) { const hostDelta = {}; Object.keys(delta).forEach((key) => { hostDelta[key] = delta[key]; }); return BaseInventory.apply(inventory, hostDelta); } }, SkillProgression: require('../core/skill-progression.js'), GameRandom: random };
+  const sandbox = { PlayerCultivation: require('../core/player-cultivation.js'), HomesteadContent: clone(require('../content/homestead.js')), Inventory: { apply(inventory, delta) { const hostDelta = {}; Object.keys(delta).forEach((key) => { hostDelta[key] = delta[key]; }); return BaseInventory.apply(inventory, hostDelta); } }, SkillProgression: require('../core/skill-progression.js'), GameRandom: random };
   sandbox.globalThis = sandbox; vm.createContext(sandbox); vm.runInContext(source, sandbox, { filename: 'core/spirit-beasts.js' });
   return { api: sandbox.SpiritBeasts, calls: random.calls };
 }
@@ -217,7 +217,7 @@ function controlledBeasts(options) {
   if (!options.chanceMissing) progression.masteryYieldOrRetentionChance = function (level) { calls.chance++; if (options.chanceThrow) throw new Error('chance'); if (options.chanceMalformed) return 2; return BaseProgression.masteryYieldOrRetentionChance(level); };
   const content = clone(require('../content/homestead.js'));
   const dependencies = { content, inventory, progression, random };
-  const sandbox = { HomesteadContent: content, Inventory: inventory, SkillProgression: progression, GameRandom: random };
+  const sandbox = { PlayerCultivation: require('../core/player-cultivation.js'), HomesteadContent: content, Inventory: inventory, SkillProgression: progression, GameRandom: random };
   sandbox.globalThis = sandbox; vm.createContext(sandbox); vm.runInContext(source, sandbox, { filename: 'core/spirit-beasts.js' });
   return { api: sandbox.SpiritBeasts, calls, dependencies, sandbox };
 }

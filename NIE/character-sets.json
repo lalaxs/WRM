@@ -1,0 +1,1621 @@
+{
+  "version": 1,
+  "installedOn": "2026-11-01",
+  "originalCatalog": {
+    "b": {
+      "hair_hou": [
+        "hair_hou (1).png",
+        "hair_hou (2).png",
+        "hair_hou (3).png",
+        "hair_hou (4).png"
+      ],
+      "cloth": [
+        "cloth (1).png",
+        "cloth (2).png",
+        "cloth (3).png",
+        "cloth (4).png",
+        "cloth (5).png",
+        "cloth (6).png",
+        "cloth (7).png",
+        "cloth (8).png",
+        "cloth (9).png",
+        "cloth (10).png",
+        "cloth_baicao (1).png",
+        "cloth_baicao (2).png",
+        "cloth_baicao (3).png",
+        "cloth_lingshou (1).png",
+        "cloth_lingshou (2).png",
+        "cloth_lingshou (3).png",
+        "cloth_qinggong (1).png",
+        "cloth_qinggong (2).png",
+        "cloth_qinggong (3).png",
+        "cloth_taixuan (1).png",
+        "cloth_taixuan (2).png",
+        "cloth_taixuan (3).png",
+        "cloth_tiangong (1).png",
+        "cloth_tiangong (2).png",
+        "cloth_tiangong (3).png"
+      ],
+      "body": [
+        "girl_face.png"
+      ],
+      "mouth": [
+        "mouse (1).png"
+      ],
+      "nose": [
+        "nose (1).png",
+        "nose (2).png"
+      ],
+      "eyes": [
+        "eye (1).png",
+        "eye (2).png",
+        "eye (3).png",
+        "eye (4).png",
+        "eye (5).png"
+      ],
+      "hair_qian": [
+        "hair_qian (1).png",
+        "hair_qian (2).png",
+        "hair_qian (3).png",
+        "hair_qian (4).png",
+        "hair_qian (5).png"
+      ],
+      "deco": []
+    },
+    "g": {
+      "hair_hou": [
+        "hair_hou (1).png",
+        "hair_hou (2).png",
+        "hair_hou (3).png",
+        "hair_hou (4).png",
+        "hair_hou (5).png",
+        "hair_hou (6).png"
+      ],
+      "cloth": [
+        "cloth (1).png",
+        "cloth (2).png",
+        "cloth (3).png",
+        "cloth (4).png",
+        "cloth_baicao (1).png",
+        "cloth_baicao (2).png",
+        "cloth_baicao (3).png",
+        "cloth_lingshou (1).png",
+        "cloth_lingshou (2).png",
+        "cloth_lingshou (3).png",
+        "cloth_qingyin (1).png",
+        "cloth_qingyin (2).png",
+        "cloth_qingyin (3).png",
+        "cloth_taixuan (1).png",
+        "cloth_taixuan (2).png",
+        "cloth_taixuan (3).png",
+        "cloth_tiangong (1).png",
+        "cloth_tiangong (2).png",
+        "cloth_tiangong (3).png"
+      ],
+      "body": [
+        "girl_face.png"
+      ],
+      "mouth": [
+        "mouse (1).png",
+        "mouse (2).png"
+      ],
+      "nose": [
+        "nose (1).png",
+        "nose (2).png"
+      ],
+      "eyes": [
+        "eye (1).png",
+        "eye (2).png"
+      ],
+      "hair_qian": [
+        "hair_qian (1).png",
+        "hair_qian (2).png",
+        "hair_qian (3).png",
+        "hair_qian (4).png",
+        "hair_qian (5).png",
+        "hair_qian (6).png"
+      ],
+      "deco": [
+        "deco (1).png",
+        "deco (2).png"
+      ]
+    }
+  },
+  "noDecoration": {
+    "g": "deco (3).png"
+  },
+  "nativeSize": [
+    360,
+    360
+  ],
+  "expandedSize": [
+    540,
+    450
+  ],
+  "expandedOrigin": [
+    90,
+    90
+  ],
+  "sets": [
+    {
+      "id": "girl-taixuan",
+      "label": "霜衡",
+      "gender": "g",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (7).png",
+        "cloth": "cloth_taixuan (4).png",
+        "hair_qian": "hair_qian (7).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/girl-taixuan/sources-clean/hair_hou.png",
+          "sourceSha256": "380bab4b348c6de91486c22e0a304e9b084379baa58db89bc48a60eb1bb9ba05",
+          "sourceToNativeMatrix": [
+            [
+              0.4761655828239383,
+              0.0,
+              -119.62492864487227
+            ],
+            [
+              0.0,
+              0.4761655828239383,
+              -118.89966863771299
+            ]
+          ],
+          "file": "hair_hou (7).png",
+          "sha256": "9e582bb355bfec1418f315581e337e470e65743bc512374d48c7bfb04f6b7eb8",
+          "expanded": "expanded/hair_hou (7).png",
+          "expandedSha256": "dbe3460c412d0675d13df1e20a21e42fc824b9fb8c1158c79f1a8d808bd20982"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/girl-taixuan/sources-clean/cloth.png",
+          "sourceSha256": "ac4de8712f474b7f2a07f4766bb38c7aa5ad111546b52dc73a9b1787a8534a75",
+          "sourceToNativeMatrix": [
+            [
+              0.3589998369951685,
+              0.0,
+              -45.22760991117317
+            ],
+            [
+              0.0,
+              0.3589998369951685,
+              35.960420591772866
+            ]
+          ],
+          "file": "cloth_taixuan (4).png",
+          "sha256": "4ff96e82c15677cb9fc8e57eb9adce26f3c5db1a557baed080ec13b129897f5f"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/girl-taixuan/sources-clean/hair_qian.png",
+          "sourceSha256": "d43cbd0328f4e34c8149ab1509175f9081d405617209b9adea6113455d6d93da",
+          "sourceToNativeMatrix": [
+            [
+              0.47876580980756217,
+              0.0,
+              -119.49151604707441
+            ],
+            [
+              0.0,
+              0.47876580980756217,
+              -119.93398648857584
+            ]
+          ],
+          "file": "hair_qian (7).png",
+          "sha256": "5ce2646d287748f15ced5d9b978ec592ee1cf1fb5f2cd20cc7614e3567810104",
+          "expanded": "expanded/hair_qian (7).png",
+          "expandedSha256": "a7ea86ed08ed18daeafbda62ebc1f2f7fd27a52de3b76db569ef5f42e20f65d8"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/girl-taixuan/full-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "girl-baicao",
+      "label": "蘅露",
+      "gender": "g",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (8).png",
+        "cloth": "cloth_baicao (4).png",
+        "hair_qian": "hair_qian (8).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/girl-baicao/sources-clean/hair_hou.png",
+          "sourceSha256": "10d4ce0a978cd38af6650530a8730b170cb6b7c704a9b6ae315adbe4996ef8e4",
+          "sourceToNativeMatrix": [
+            [
+              0.4793307062914744,
+              0.0,
+              -120.58088201845035
+            ],
+            [
+              0.0,
+              0.4793307062914744,
+              -120.38795334965161
+            ]
+          ],
+          "file": "hair_hou (8).png",
+          "sha256": "a59bc9e254e1dc204478f3f6f71f41953667f9fdfcc60288a213a51ee15a2af1",
+          "expanded": "expanded/hair_hou (8).png",
+          "expandedSha256": "c826ba5c39d0c48fbe7be287835940966e1de954548e2e85a9b794b0f7da72d3"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/girl-baicao/sources-clean/cloth.png",
+          "sourceSha256": "baabe9b9ffa9f2f69598ddb750117e7415665b27e8fd94e612f64d213b7e4b16",
+          "sourceToNativeMatrix": [
+            [
+              0.3134156867731502,
+              0.0,
+              -18.12639815953198
+            ],
+            [
+              0.0,
+              0.3134156867731502,
+              76.89715492399787
+            ]
+          ],
+          "file": "cloth_baicao (4).png",
+          "sha256": "ecdafb5e6b65988caba83f2c869756b17b49c6b936a4fddd8dbfa2a08f5a6af1"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/girl-baicao/sources-clean/hair_qian.png",
+          "sourceSha256": "e4d43c369418254074c3fa430070e2d47b471f3ed6d541e392c847995b18b27a",
+          "sourceToNativeMatrix": [
+            [
+              0.4784095676451912,
+              0.0,
+              -119.91490124285527
+            ],
+            [
+              0.0,
+              0.4784095676451912,
+              -120.129204357501
+            ]
+          ],
+          "file": "hair_qian (8).png",
+          "sha256": "16f418d50672b8f39724febc270a1b0123bb59c1ae3b59bb4ab3f6d6827e1595",
+          "expanded": "expanded/hair_qian (8).png",
+          "expandedSha256": "9a568576f0885e4d729c108563f8456f77563eb69387811512127431296b8eb0"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/girl-baicao/full-preview.png",
+      "eye": 1,
+      "mouth": 2
+    },
+    {
+      "id": "girl-tiangong",
+      "label": "照微",
+      "gender": "g",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (9).png",
+        "cloth": "cloth_tiangong (4).png",
+        "hair_qian": "hair_qian (9).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/girl-tiangong/sources-clean/hair_hou.png",
+          "sourceSha256": "0c287356a431125d11a117f5785913070fa56b9f841b2892b27ec725c81c276a",
+          "sourceToNativeMatrix": [
+            [
+              0.4752403371969012,
+              0.0,
+              -118.45755550433425
+            ],
+            [
+              0.0,
+              0.4752403371969012,
+              -118.33899190655713
+            ]
+          ],
+          "file": "hair_hou (9).png",
+          "sha256": "4760a7c0942a92b5265a82af35bddac2d47c94b83a8e606e52794052d9c043fc",
+          "expanded": "expanded/hair_hou (9).png",
+          "expandedSha256": "1f052e05477677137111466e53501cc9ffadafe018be578c17f1b92c9f520766"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/girl-tiangong/sources-clean/cloth.png",
+          "sourceSha256": "a2755c9bccb26b6b98728222d1db96b76951df9c6a30bcd74d300a1d3231e7dc",
+          "sourceToNativeMatrix": [
+            [
+              0.35106710866555674,
+              0.0,
+              -40.29257337793782
+            ],
+            [
+              0.0,
+              0.35106710866555674,
+              37.31674129788934
+            ]
+          ],
+          "file": "cloth_tiangong (4).png",
+          "sha256": "8abc0e0620109a434e69cc9fe9aaacb8dc7ca54589d21dad9a1d90110255fbac"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/girl-tiangong/sources-clean/hair_qian.png",
+          "sourceSha256": "ebc121957bfb8dc087ae416a726ee497ddf25e7d1bc0d5aa01da22e457dede0d",
+          "sourceToNativeMatrix": [
+            [
+              0.42691674475476427,
+              0.0,
+              -89.92028496396533
+            ],
+            [
+              0.0,
+              0.42691674475476427,
+              -113.12229475907695
+            ]
+          ],
+          "file": "hair_qian (9).png",
+          "sha256": "7aaed7e1f4d4010d450b405df90369860b2d60bb7ad79dfa69e880df8e80aad5",
+          "expanded": "expanded/hair_qian (9).png",
+          "expandedSha256": "78be74fbe89bc34bcc64a9ab85470a4de05f4894778f15594bfdafc0bf38e23a"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/girl-tiangong/full-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "girl-lingshou",
+      "label": "朔风",
+      "gender": "g",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (10).png",
+        "cloth": "cloth_lingshou (4).png",
+        "hair_qian": "hair_qian (10).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/girl-lingshou/sources-clean/hair_hou.png",
+          "sourceSha256": "66cd89831aebf5e537ed8d5fb412ee37a261149e95ad949f554c46e9d8de7672",
+          "sourceToNativeMatrix": [
+            [
+              0.41478790361554563,
+              0.0,
+              -93.111902047422
+            ],
+            [
+              0.0,
+              0.41478790361554563,
+              -90.59985600213109
+            ]
+          ],
+          "file": "hair_hou (10).png",
+          "sha256": "e5a224a7b2c019de52148ffea3903b1652d445f6a6f362eadcc47d856e4d75e9",
+          "expanded": "expanded/hair_hou (10).png",
+          "expandedSha256": "6e2ab7e40f44556408ff52b78821346b1320809b0a35f57f5376ecf9bb3df417"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/girl-lingshou/sources-clean/cloth.png",
+          "sourceSha256": "a9ae05cf9cd7676e74657f878e501dbbe7aa88f5bf8efb52af24b2ecae3db68f",
+          "sourceToNativeMatrix": [
+            [
+              0.3530495259139698,
+              0.0,
+              -39.0032258185273
+            ],
+            [
+              0.0,
+              0.3530495259139698,
+              30.409549620144503
+            ]
+          ],
+          "file": "cloth_lingshou (4).png",
+          "sha256": "384ef86d98708fbaabbb19f4146580e4f54cc75d6ce232bfe45d6fb7026a0649"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/girl-lingshou/sources-clean/hair_qian.png",
+          "sourceSha256": "fb9e9b4a530ea55828472e7954f55878c6216a65e0a4af2409f21a2940496f8e",
+          "sourceToNativeMatrix": [
+            [
+              0.3617789099264482,
+              0.0,
+              -49.23867365187918
+            ],
+            [
+              0.0,
+              0.3617789099264482,
+              -111.75415407739719
+            ]
+          ],
+          "file": "hair_qian (10).png",
+          "sha256": "094f6d6ebf4de294c0f2190a63593c44bb9c179dbd1026909eaa8d7acd6301db",
+          "expanded": "expanded/hair_qian (10).png",
+          "expandedSha256": "c140bc8530d238e16ac4c87f778e654f95d772182258836eb3705a51ee05dc13"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/girl-lingshou/full-preview.png",
+      "eye": 1,
+      "mouth": 2
+    },
+    {
+      "id": "girl-qingyin",
+      "label": "月弦",
+      "gender": "g",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (11).png",
+        "cloth": "cloth_qingyin (4).png",
+        "hair_qian": "hair_qian (11).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/girl-qingyin/sources-clean/hair_hou.png",
+          "sourceSha256": "ba25e551de66f46fbfaac04856c0e3c04b92d59638aa2a35227a5b61ba672117",
+          "sourceToNativeMatrix": [
+            [
+              0.42081524044551544,
+              0.0,
+              -88.71545381609812
+            ],
+            [
+              0.0,
+              0.42081524044551544,
+              -97.04592269030567
+            ]
+          ],
+          "file": "hair_hou (11).png",
+          "sha256": "4915df90b50cfe1b6e156b143a6f949f0e31a249ef7f569965cf85c5844cdce8",
+          "expanded": "expanded/hair_hou (11).png",
+          "expandedSha256": "3cfa205591162178b8452292441f6fd3bd725b40c52e904af09b6dc8b59830aa"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/girl-qingyin/sources-clean/cloth.png",
+          "sourceSha256": "d610dcb61740a1fa4151958288efc045bc6858d8ce072c5e79b18d5a6d9938d7",
+          "sourceToNativeMatrix": [
+            [
+              0.3517051514232178,
+              0.0,
+              -40.21114333487211
+            ],
+            [
+              0.0,
+              0.3517051514232178,
+              48.39722243831336
+            ]
+          ],
+          "file": "cloth_qingyin (4).png",
+          "sha256": "df2492bc1519d1853ac0cd8983ac8b73e92eb07e11f6ab16daaaf21908c2a19f"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/girl-qingyin/sources-clean/hair_qian.png",
+          "sourceSha256": "b4764b189f22d4798fc1de52c68e970349092eb652df40381869a999627574f0",
+          "sourceToNativeMatrix": [
+            [
+              0.44042486621474686,
+              0.0,
+              -97.70080030010618
+            ],
+            [
+              0.0,
+              0.44042486621474686,
+              -114.57321965488518
+            ]
+          ],
+          "file": "hair_qian (11).png",
+          "sha256": "a2342166d896cefa0e538dc14d18297a9c3313f6a4ed17582d115e3642cb1cf2",
+          "expanded": "expanded/hair_qian (11).png",
+          "expandedSha256": "7c079289fb9b10643e16f2dfa011f86623ff986ba4212b3b8bbb1ececb01b731"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/girl-qingyin/full-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "boy-taixuan",
+      "label": "凌铮",
+      "gender": "b",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (5).png",
+        "cloth": "cloth_taixuan (4).png",
+        "hair_qian": "hair_qian (6).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/boy-taixuan/sources-clean/hair_hou.png",
+          "sourceSha256": "8008562e46f4d1a04e4a0ca0ac76ec9086b47682312ebcfa45991c69d83e8284",
+          "sourceToNativeMatrix": [
+            [
+              0.47850008418931345,
+              0.0,
+              -119.97577679742452
+            ],
+            [
+              0.0,
+              0.47850008418931345,
+              -120.06495091661135
+            ]
+          ],
+          "file": "hair_hou (5).png",
+          "sha256": "d48c713419097bb7d0db313f1f6e5216e1d5502076e5d62a10360663c630ea1c",
+          "expanded": "expanded/hair_hou (5).png",
+          "expandedSha256": "bea83ca76aea19d65e87b62647dbb121abcfde7d7466959c48241fb3c0331d7d"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/boy-taixuan/sources-clean/cloth.png",
+          "sourceSha256": "675371764c69286de440b2cfe5c14bdaf19011fb582b3a867449181fe786ef58",
+          "sourceToNativeMatrix": [
+            [
+              0.30793896849623403,
+              0.0,
+              -16.95909029275704
+            ],
+            [
+              0.0,
+              0.30793896849623403,
+              67.54417567084421
+            ]
+          ],
+          "file": "cloth_taixuan (4).png",
+          "sha256": "c88aba616df631586fc4197da61f40e46d0c665fa74a31ffe284dd808425aafa"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/boy-taixuan/sources-clean/hair_qian.png",
+          "sourceSha256": "ef4ea3407a0272c171be41f49262258a63480e5c1d0ee1d6c8ce543396ba5628",
+          "sourceToNativeMatrix": [
+            [
+              0.4165949269002577,
+              0.0,
+              -83.48797166921513
+            ],
+            [
+              0.0,
+              0.4165949269002577,
+              -162.87270199530738
+            ]
+          ],
+          "file": "hair_qian (6).png",
+          "sha256": "00dec73a67011791c89a4b3c5d0b8c862357438db47312a7e29259dd6505c1ec",
+          "expanded": "expanded/hair_qian (6).png",
+          "expandedSha256": "51dee1dea086dd3a91040da5a127b03dfcac31617a4b7da1d785d0daa1c97e45"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/boy-taixuan/full-preview.png",
+      "eye": 4,
+      "mouth": 1
+    },
+    {
+      "id": "boy-baicao",
+      "label": "知蘅",
+      "gender": "b",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (6).png",
+        "cloth": "cloth_baicao (4).png",
+        "hair_qian": "hair_qian (7).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/boy-baicao/sources-clean/hair_hou.png",
+          "sourceSha256": "61d128ab8138ca544d7ba4be30e2dd0b833e2d8cfd1a255948c6df0e0195393c",
+          "sourceToNativeMatrix": [
+            [
+              0.4786951525785241,
+              0.0,
+              -120.06221599139685
+            ],
+            [
+              0.0,
+              0.4786951525785241,
+              -119.91623066498707
+            ]
+          ],
+          "file": "hair_hou (6).png",
+          "sha256": "9f4ce2b261e53a18922283ea865a055d2628ccacf4f3eed636a37ce458b36299",
+          "expanded": "expanded/hair_hou (6).png",
+          "expandedSha256": "c378cf72b594c601f8f5fa4441c83ddab613d31672af3eb13809cedd1829dd9d"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/boy-baicao/sources-clean/cloth.png",
+          "sourceSha256": "224352b17b29e75f0d45bc95f59795715b745bcfd17b8a40456e66d95f0c0a1e",
+          "sourceToNativeMatrix": [
+            [
+              0.33666888813616774,
+              0.0,
+              -32.97214534408603
+            ],
+            [
+              0.0,
+              0.33666888813616774,
+              57.14180260169203
+            ]
+          ],
+          "file": "cloth_baicao (4).png",
+          "sha256": "7ee2c76d7c88d1f7f797bb0f5c778c741646e699c5d48e326d7ecd22af988c0d"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/boy-baicao/sources-clean/hair_qian.png",
+          "sourceSha256": "1a471f424da8e6e3e1afc2835cbdce541efb2d1f7e30a562056919146ebbeccc",
+          "sourceToNativeMatrix": [
+            [
+              0.3242814022130018,
+              0.0,
+              -23.388911583594616
+            ],
+            [
+              0.0,
+              0.3242814022130018,
+              -87.63831983110164
+            ]
+          ],
+          "file": "hair_qian (7).png",
+          "sha256": "06e605805877f9cb9c1d2d09474e47b4acce8dbc75c38f265fb44fa79e0d0422",
+          "expanded": "expanded/hair_qian (7).png",
+          "expandedSha256": "9ee7d70fc5b4ba314311d643d858cc3c0417853b2f5c4490d009a7102c45c155"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/boy-baicao/full-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "boy-tiangong",
+      "label": "闻枢",
+      "gender": "b",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (7).png",
+        "cloth": "cloth_tiangong (4).png",
+        "hair_qian": "hair_qian (8).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/boy-tiangong/sources-clean/hair_hou.png",
+          "sourceSha256": "8d63a2588ea185d250939c4be6d49724ce6a3aff3d94602e43137061e6b866f3",
+          "sourceToNativeMatrix": [
+            [
+              0.33958008867590334,
+              0.0,
+              -37.539788366730235
+            ],
+            [
+              0.0,
+              0.33958008867590334,
+              -104.88140753393603
+            ]
+          ],
+          "file": "hair_hou (7).png",
+          "sha256": "c8eb28b57ca58e37393f52bda40756948f67f7e041e440ce899260b7e1e88f7e",
+          "expanded": "expanded/hair_hou (7).png",
+          "expandedSha256": "d81bbc6cf4e439e910142d9f9bbd04c24369f4d82bf7dc8c0ebd04ca01950b20"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/boy-tiangong/sources-clean/cloth.png",
+          "sourceSha256": "37b5fd06ddbb2e95405f00386bfe0be2c4fe23d565a596f14a17bb717a417d9a",
+          "sourceToNativeMatrix": [
+            [
+              0.37053631979899837,
+              0.0,
+              -54.95781120804452
+            ],
+            [
+              0.0,
+              0.37053631979899837,
+              9.926231335788735
+            ]
+          ],
+          "file": "cloth_tiangong (4).png",
+          "sha256": "9c14e66f6f845f351864bb6773201af8de6c51154cdbfc403e30a95cdecc91d8"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/boy-tiangong/sources-clean/hair_qian.png",
+          "sourceSha256": "6bb1896c7cd0683edcc899dcc37e62ed38adceea4c5b6570d67b923452fb192f",
+          "sourceToNativeMatrix": [
+            [
+              0.43367430088453235,
+              0.0,
+              -93.23698742235275
+            ],
+            [
+              0.0,
+              0.43367430088453235,
+              -107.68319410484726
+            ]
+          ],
+          "file": "hair_qian (8).png",
+          "sha256": "f13364bfaaeb39c624ff355d1bc8e715f41c9b50b088d61404d5f7c74bc46433",
+          "expanded": "expanded/hair_qian (8).png",
+          "expandedSha256": "c75500ab91c3164040df31d86185793c9140794549e28356a3ab40ec00f8fd92"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/boy-tiangong/full-preview.png",
+      "eye": 1,
+      "mouth": 1
+    },
+    {
+      "id": "boy-lingshou",
+      "label": "归岫",
+      "gender": "b",
+      "revision": "guixiu-cheek-overlap-v10",
+      "files": {
+        "hair_hou": "hair_hou (8).png",
+        "cloth": "cloth_lingshou (4).png",
+        "hair_qian": "hair_qian (9).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/guixiu-cheek-overlap-2026-10-31-v10/sources-clean/hair_hou.png",
+          "sourceSha256": "51f1e16308e224433db92cc34cbe13428492e29e3807c1d71a8d818a82f7d280",
+          "sourceToNativeMatrix": [
+            [
+              0.4599699428832645,
+              0.0,
+              -108.03810238437713
+            ],
+            [
+              0.0,
+              0.4599699428832645,
+              -115.11604693470503
+            ]
+          ],
+          "file": "hair_hou (8).png",
+          "sha256": "1df5e29e95f8ff203ba34b72c033394fb12e9307a541fa17f936ed20a6baf3d3",
+          "expanded": "expanded/hair_hou (8).png",
+          "expandedSha256": "edc53b5f3a4ea6f8707f8e83fc6275b9a470fc8f624b0a92bd04bd2434597128"
+        },
+        "cloth": {
+          "source": "output/guixiu-cheek-overlap-2026-10-31-v10/sources-clean/cloth.png",
+          "sourceSha256": "6e549722fc33f052ab14d8a45ce01fe36b484ff31e9ae7e2092114d538f4bbb8",
+          "sourceToNativeMatrix": [
+            [
+              0.3483593620576838,
+              0.0,
+              -43.844273624252466
+            ],
+            [
+              0.0,
+              0.3483593620576838,
+              58.991471103421325
+            ]
+          ],
+          "file": "cloth_lingshou (4).png",
+          "sha256": "cb868bc01dff3b8f61a5be08b7b93a6189163d17354a22539b6e1d72db8ec525"
+        },
+        "hair_qian": {
+          "source": "output/guixiu-cheek-overlap-2026-10-31-v10/sources-clean/hair_qian.png",
+          "sourceSha256": "f88681c0bc34a84e664245252b35db68d712f6063939f714d1ab04722a78bcc7",
+          "sourceToNativeMatrix": [
+            [
+              0.47685899929629605,
+              0.0,
+              -119.64940267798737
+            ],
+            [
+              0.0,
+              0.47685899929629605,
+              -119.03729859802925
+            ]
+          ],
+          "file": "hair_qian (9).png",
+          "sha256": "e08776ef848483441544cf72ac54e4d5304598d9d602c09958f9a85ca814dd7e",
+          "expanded": "expanded/hair_qian (9).png",
+          "expandedSha256": "43b6663a4b041dac2e22f57585335f60473b96f6fdcdc13a90aeae18e86bb6b0"
+        }
+      },
+      "reference": "output/guixiu-cheek-overlap-2026-10-31-v10/full-preview.png",
+      "eye": 5,
+      "mouth": 1
+    },
+    {
+      "id": "boy-qingyin",
+      "label": "疏弦",
+      "gender": "b",
+      "revision": "native-style-v7",
+      "files": {
+        "hair_hou": "hair_hou (9).png",
+        "cloth": "cloth_qinggong (4).png",
+        "hair_qian": "hair_qian (10).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-style-2026-10-31-v7/boy-qingyin/sources-clean/hair_hou.png",
+          "sourceSha256": "993764b92a6ac61954ff156affbca34bc0a44a6b9dfb767dc5d9c8c1e8c108c3",
+          "sourceToNativeMatrix": [
+            [
+              0.4771067158845786,
+              0.0,
+              -119.985782501823
+            ],
+            [
+              0.0,
+              0.4771067158845786,
+              -119.90141531434908
+            ]
+          ],
+          "file": "hair_hou (9).png",
+          "sha256": "874048d3ada0416e30cce3273bc637a35ab844818b11e3ac9fdeb5dbfbe4ca55",
+          "expanded": "expanded/hair_hou (9).png",
+          "expandedSha256": "7ee6907af819100077fff56e14b138a9ddb85478fad1b6175f9e3d66eb6ae93e"
+        },
+        "cloth": {
+          "source": "output/character-style-2026-10-31-v7/boy-qingyin/sources-clean/cloth.png",
+          "sourceSha256": "65fb3d243de9fe6ac5fdb950115ea6eef4847950f22e616a1ad66d91d67be9b5",
+          "sourceToNativeMatrix": [
+            [
+              0.38271664884784795,
+              0.0,
+              -60.54028307251737
+            ],
+            [
+              0.0,
+              0.38271664884784795,
+              0.7897768869395776
+            ]
+          ],
+          "file": "cloth_qinggong (4).png",
+          "sha256": "f81d94bd5e63e538ec61526ff98617ee37fe26e6eb6ed03e4e2fb798754e0821"
+        },
+        "hair_qian": {
+          "source": "output/character-style-2026-10-31-v7/boy-qingyin/sources-clean/hair_qian.png",
+          "sourceSha256": "09f91578e324ec88fbabebd0fdb6addf12e354cd163b7818e8e8065c1d24127c",
+          "sourceToNativeMatrix": [
+            [
+              0.40425963648537355,
+              0.0,
+              -78.71595826401173
+            ],
+            [
+              0.0,
+              0.40425963648537355,
+              -121.17395508583814
+            ]
+          ],
+          "file": "hair_qian (10).png",
+          "sha256": "cdcd6d28811b2972278131a6740ef9238e3d7f2855376eefe249e1dc8abfcfc8",
+          "expanded": "expanded/hair_qian (10).png",
+          "expandedSha256": "66635743201a3a678461c3e1ad32155eeb9a5a66e917114f0fb6db75819a6c74"
+        }
+      },
+      "reference": "output/character-style-2026-10-31-v7/boy-qingyin/full-preview.png",
+      "eye": 3,
+      "mouth": 1
+    },
+    {
+      "id": "girl-taixuan-02",
+      "label": "霁雪",
+      "gender": "g",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (12).png",
+        "cloth": "cloth_taixuan (5).png",
+        "hair_qian": "hair_qian (12).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-taixuan-02/sources-clean/hair_hou.png",
+          "sourceSha256": "f30ba3f93a0c6326738669738cee3955226da57fecf107313f17b1e3f8b621db",
+          "sourceToNativeMatrix": [
+            [
+              0.47516609088941225,
+              0.0,
+              -118.08492164641537
+            ],
+            [
+              0.0,
+              0.47516609088941225,
+              -120.00847279427137
+            ]
+          ],
+          "file": "hair_hou (12).png",
+          "sha256": "dbd48921dbe9f538a7100c8d9b09d09205763c7f886fe73ad8b6390cf7a78851",
+          "expanded": "expanded/hair_hou (12).png",
+          "expandedSha256": "dd31138392d406a989399a68596ea70637147568372ed98dd34402ac30e09c8a"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-taixuan-02/sources-clean/cloth.png",
+          "sourceSha256": "00ad98154d9970a846a686c35c6240198b5869b2b82b4d3834a5d3efa44577d4",
+          "sourceToNativeMatrix": [
+            [
+              0.4183456047117466,
+              0.0,
+              -82.44146788707987
+            ],
+            [
+              0.0,
+              0.4183456047117466,
+              -35.16669136065563
+            ]
+          ],
+          "file": "cloth_taixuan (5).png",
+          "sha256": "23436363cb93d11d3d83fd3b7b2145b3c2b4c27c071632cd56108cd64a9305e0"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-taixuan-02/sources-clean/hair_qian.png",
+          "sourceSha256": "72bc027becafd2b7a8d33412420a0a24075879dc2aa89e87af85640fdd0debc9",
+          "sourceToNativeMatrix": [
+            [
+              0.3506749796883079,
+              0.0,
+              -42.00339649772292
+            ],
+            [
+              0.0,
+              0.3506749796883079,
+              -64.88321510482713
+            ]
+          ],
+          "file": "hair_qian (12).png",
+          "sha256": "9fd803af7fd3b90d013532ddb4a06c934d6b2a2b8a0b375eb6c4fe1eb0324a18",
+          "expanded": "expanded/hair_qian (12).png",
+          "expandedSha256": "e105cd6a057051b0ff63d85070816eaad233213711dd7cfc0b682625cf85ed48"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/girl-taixuan-02/full-crown-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "girl-baicao-02",
+      "label": "新芽",
+      "gender": "g",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (13).png",
+        "cloth": "cloth_baicao (5).png",
+        "hair_qian": "hair_qian (13).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-baicao-02/sources-clean/hair_hou.png",
+          "sourceSha256": "896a3629044d210fa4a1bc201843be0404aa065b6d01ee40319c83c5edba4329",
+          "sourceToNativeMatrix": [
+            [
+              0.3471956252487626,
+              0.0,
+              -40.72353889896708
+            ],
+            [
+              0.0,
+              0.3471956252487626,
+              -67.39457545613952
+            ]
+          ],
+          "file": "hair_hou (13).png",
+          "sha256": "81d1b50751f4b2572095e9fbc9b474254d8ade5048868dfae7e5303fa17a1dfc",
+          "expanded": "expanded/hair_hou (13).png",
+          "expandedSha256": "12f89039bdcd8a49d21b66bdb0f62e5f8ddbd5c3b21e2d2f557a889d6fd9f555"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-baicao-02/sources-clean/cloth.png",
+          "sourceSha256": "a741d1b755cefe4dbbd7cdbb3d953b818bee0d4dbedafddcd14f8dc2d822bb1a",
+          "sourceToNativeMatrix": [
+            [
+              0.44074799618532995,
+              0.0,
+              -96.00053765385677
+            ],
+            [
+              0.0,
+              0.44074799618532995,
+              -106.04743629372267
+            ]
+          ],
+          "file": "cloth_baicao (5).png",
+          "sha256": "240800be547053226504f2c22c0d016ea7c8dcfaca9f5aece52c5c9bed65cbe2"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-baicao-02/sources-clean/hair_qian.png",
+          "sourceSha256": "6875cd0aacd6929a1c69de09eb6b5038349d79121bdd89e041dca4da4f94d334",
+          "sourceToNativeMatrix": [
+            [
+              0.2555286957688882,
+              0.0,
+              18.20867074507379
+            ],
+            [
+              0.0,
+              0.2555286957688882,
+              -41.1068283699114
+            ]
+          ],
+          "file": "hair_qian (13).png",
+          "sha256": "96652f271ba889d60a44add943c86a5a4cd5367cb830c374bb7b69d713328e4d",
+          "expanded": "expanded/hair_qian (13).png",
+          "expandedSha256": "034dc443bb220e5c6e899bcef492607d08e097dbc47608a05365aa6ddc6b7808"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/girl-baicao-02/full-crown-preview.png",
+      "eye": 1,
+      "mouth": 2
+    },
+    {
+      "id": "girl-tiangong-02",
+      "label": "绛火",
+      "gender": "g",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (14).png",
+        "cloth": "cloth_tiangong (5).png",
+        "hair_qian": "hair_qian (14).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-tiangong-02/sources-clean/hair_hou.png",
+          "sourceSha256": "9911e7f4d3a15659024db8289fe730e5794670e40c1a10976aa42bf1e387421e",
+          "sourceToNativeMatrix": [
+            [
+              0.4498639273151368,
+              0.0,
+              -108.12507560238242
+            ],
+            [
+              0.0,
+              0.4498639273151368,
+              -114.05944469386388
+            ]
+          ],
+          "file": "hair_hou (14).png",
+          "sha256": "da98ddc801442b3d6d7db10829af7093c1411cec57954b526951c3986a197747",
+          "expanded": "expanded/hair_hou (14).png",
+          "expandedSha256": "37d4f75967a2f5d146daf8177ae6fb3d4e06dbdc39c5604bbe257a71eed66b5d"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-tiangong-02/sources-clean/cloth.png",
+          "sourceSha256": "c552365c44a8a3d67cb66a3b8e4b970cd7042051e2ef2d07bdf96ba915f919c0",
+          "sourceToNativeMatrix": [
+            [
+              0.4077337312952528,
+              0.0,
+              -74.8983574050793
+            ],
+            [
+              0.0,
+              0.4077337312952528,
+              -55.573358620613575
+            ]
+          ],
+          "file": "cloth_tiangong (5).png",
+          "sha256": "677b393a7b164b03b2557bd3d0ba11491586f88dbdab4348ba8d40e566cbf6eb"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-tiangong-02/sources-clean/hair_qian.png",
+          "sourceSha256": "09674bc226cad5539ddbf486a5bd97aba81f0eaafafaa8af16cf4c1d98821b43",
+          "sourceToNativeMatrix": [
+            [
+              0.27484261662314946,
+              0.0,
+              16.90071312593706
+            ],
+            [
+              0.0,
+              0.27484261662314946,
+              -57.727995262318814
+            ]
+          ],
+          "file": "hair_qian (14).png",
+          "sha256": "2b02ac70a6041b228bb30e887116ac4b0592d799e86971424ec05399e0d7878d",
+          "expanded": "expanded/hair_qian (14).png",
+          "expandedSha256": "3a817de18c04eecd409ff502a4a1fdf643d37860b4853659f7d90bcdd8efd9f2"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/girl-tiangong-02/full-crown-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "girl-lingshou-02",
+      "label": "山雀",
+      "gender": "g",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (15).png",
+        "cloth": "cloth_lingshou (5).png",
+        "hair_qian": "hair_qian (15).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-lingshou-02/sources-clean/hair_hou.png",
+          "sourceSha256": "dd370ca8bd56514b0d00f3f2a4b7dd664119b5369f8bc5ad4fc6dd69b359c9fe",
+          "sourceToNativeMatrix": [
+            [
+              0.4836051585559506,
+              0.0,
+              -124.25116894074056
+            ],
+            [
+              0.0,
+              0.4836051585559506,
+              -122.1913086475706
+            ]
+          ],
+          "file": "hair_hou (15).png",
+          "sha256": "04b4a62f0a5154e44aca0169bdaae6df5d86652750e34e9c30faedc76b91f603",
+          "expanded": "expanded/hair_hou (15).png",
+          "expandedSha256": "284be10172b7554c502dd55c28eb1691b3825a4f6850702d0f0467f5f2f9291f"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-lingshou-02/sources-clean/cloth.png",
+          "sourceSha256": "5a07215995b54e26d614969493cd87b570def9ad902c0bf7daec38556ef35720",
+          "sourceToNativeMatrix": [
+            [
+              0.4811655763795358,
+              0.0,
+              -121.76972063251293
+            ],
+            [
+              0.0,
+              0.4811655763795358,
+              -121.14728426482985
+            ]
+          ],
+          "file": "cloth_lingshou (5).png",
+          "sha256": "28cc6c53405c82afdf1cc6f3b6ab99fa4b081fab5bc8dd869107771426408a0d"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-lingshou-02/sources-clean/hair_qian.png",
+          "sourceSha256": "83afece7843ca530f998b16ff472943c50fba492b4a12803e29126aedbb2a5f1",
+          "sourceToNativeMatrix": [
+            [
+              0.357792081983731,
+              0.0,
+              -40.37134995609943
+            ],
+            [
+              0.0,
+              0.357792081983731,
+              -91.32304350074546
+            ]
+          ],
+          "file": "hair_qian (15).png",
+          "sha256": "ffbcf254e7f261616a5ee9725b878b8ea6f321eab6da7857488de5acd1126869",
+          "expanded": "expanded/hair_qian (15).png",
+          "expandedSha256": "cec45477757f76b0893f8f56d4dde19bbf5b5912d74f1d296c1c88d48f7ece2c"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/girl-lingshou-02/full-crown-preview.png",
+      "eye": 1,
+      "mouth": 2
+    },
+    {
+      "id": "girl-qingyin-02",
+      "label": "听澜",
+      "gender": "g",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (16).png",
+        "cloth": "cloth_qingyin (5).png",
+        "hair_qian": "hair_qian (16).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/sources-clean/hair_hou.png",
+          "sourceSha256": "cad99246a6fd49609cde85aac97b30a26a6612208ad2f234bb6d9dad2ac5d4a4",
+          "sourceToNativeMatrix": [
+            [
+              0.4780560494012115,
+              0.0,
+              -120.09009593416963
+            ],
+            [
+              0.0,
+              0.4780560494012115,
+              -119.5481929609485
+            ]
+          ],
+          "file": "hair_hou (16).png",
+          "sha256": "072b3e67fe051b6f63b0f8b0c738cb9c566899a9c4b25cf259e9f29a8b553565",
+          "expanded": "expanded/hair_hou (16).png",
+          "expandedSha256": "e4eba4bb6c74b63041cb3871ed9ebc0d5931c9353774e6e27a16a7af9e0fb7b0"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/sources-clean/cloth.png",
+          "sourceSha256": "2f0316268cfb68cea71e9f3e0d1d02c86f066bc312f07399ae0f13f5ec4d7d9a",
+          "sourceToNativeMatrix": [
+            [
+              0.3930092363962615,
+              0.0,
+              -66.10584316533837
+            ],
+            [
+              0.0,
+              0.3930092363962615,
+              -0.4650850492991623
+            ]
+          ],
+          "file": "cloth_qingyin (5).png",
+          "sha256": "69db292a595ef6ce54a032b3eaebbd82d4bf3d8dafbd5efe788d24f772adb8fe"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/sources-clean/hair_qian.png",
+          "sourceSha256": "e3277237a40322acf1dfdb803e676731455e96ed9f1a109348f7fbd3ea4df1ff",
+          "sourceToNativeMatrix": [
+            [
+              0.4203322794077876,
+              0.0,
+              -87.46026658033679
+            ],
+            [
+              0.0,
+              0.4203322794077876,
+              -79.63050784703707
+            ]
+          ],
+          "file": "hair_qian (16).png",
+          "sha256": "30d7bbf2dd8eac35ffb337af1fe0348cb3e9db9967aa308504b9e337ce84037a",
+          "expanded": "expanded/hair_qian (16).png",
+          "expandedSha256": "414f0d689bb750066082517c0a2e9d4305b3bc0ea48b93df9edb8def104916ca"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/full-crown-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "boy-taixuan-02",
+      "label": "青霄",
+      "gender": "b",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (10).png",
+        "cloth": "cloth_taixuan (5).png",
+        "hair_qian": "hair_qian (11).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/sources-clean/hair_hou.png",
+          "sourceSha256": "37cc3f4a188b91cd719eb50d9abe71ad4497c7fe1c1297a5c2efb750e6144c7e",
+          "sourceToNativeMatrix": [
+            [
+              0.47570915396140856,
+              0.0,
+              -118.76521479891515
+            ],
+            [
+              0.0,
+              0.47570915396140856,
+              -119.07804470757192
+            ]
+          ],
+          "file": "hair_hou (10).png",
+          "sha256": "7f35a81c7380de7b6246b95ab6ade07e7406fa99e389c9471f4e4d862454b6ff",
+          "expanded": "expanded/hair_hou (10).png",
+          "expandedSha256": "754ded42ffa606105e9b466babb63ef03d696c3303e6d139d7d3f51d096d1e45"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/sources-clean/cloth.png",
+          "sourceSha256": "9571553547c0c618659384152c631e01752652553b810a6db0e87c6d73c79ef1",
+          "sourceToNativeMatrix": [
+            [
+              0.4264056211142553,
+              0.0,
+              -90.292549064117
+            ],
+            [
+              0.0,
+              0.4264056211142553,
+              -79.25607307011296
+            ]
+          ],
+          "file": "cloth_taixuan (5).png",
+          "sha256": "566d09aed56b316c970acc9611b0ae31b4d84a080f2690ebfff21234dac3cac1"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/sources-clean/hair_qian.png",
+          "sourceSha256": "e04a58e1d2f1bfc0f6ca6a4823f6981b1a293543c720be07d7d89acbd1f7f28d",
+          "sourceToNativeMatrix": [
+            [
+              0.4786196828585306,
+              0.0,
+              -120.47532879495382
+            ],
+            [
+              0.0,
+              0.4786196828585306,
+              -118.51076527347192
+            ]
+          ],
+          "file": "hair_qian (11).png",
+          "sha256": "3876cd4d13d13230580b2b7122192dc86659608091437c1b375907bf98143662",
+          "expanded": "expanded/hair_qian (11).png",
+          "expandedSha256": "3179f40c6d605e7849524f46cd7aa2872130ec747946d6ed6684e047eee91893"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/full-crown-preview.png",
+      "eye": 4,
+      "mouth": 1
+    },
+    {
+      "id": "boy-baicao-02",
+      "label": "问药",
+      "gender": "b",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (11).png",
+        "cloth": "cloth_baicao (5).png",
+        "hair_qian": "hair_qian (12).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-baicao-02/sources-clean/hair_hou.png",
+          "sourceSha256": "416c91ff3583927f7b632dc6c2f5f12e466e25bcbf52872324e7327bb5cdb3fc",
+          "sourceToNativeMatrix": [
+            [
+              0.4799289916690739,
+              0.0,
+              -121.01221438670197
+            ],
+            [
+              0.0,
+              0.4799289916690739,
+              -139.61346480052813
+            ]
+          ],
+          "file": "hair_hou (11).png",
+          "sha256": "570365ba863770a72d607eb0d7888c54f2226d6d97071da8f10a251b210c9a57",
+          "expanded": "expanded/hair_hou (11).png",
+          "expandedSha256": "9eba8b7e0b9eba8d2cabf5dbecbd303cfa4c3e6235b09ed6faceabeed9e1e652"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-baicao-02/sources-clean/cloth.png",
+          "sourceSha256": "6622ecc802bd3e74b4ca5524edf8db8c326fe9ee5fd657b9b6dca9daa3a13685",
+          "sourceToNativeMatrix": [
+            [
+              0.4705405058438674,
+              0.0,
+              -116.47950759656607
+            ],
+            [
+              0.0,
+              0.4705405058438674,
+              -122.90309545275167
+            ]
+          ],
+          "file": "cloth_baicao (5).png",
+          "sha256": "2fa4463146d5a58692c991c8c28f8c163a6e0e03773989b1e48fdd487009263a"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-baicao-02/sources-clean/hair_qian.png",
+          "sourceSha256": "9eab402d74287d594ee4cf3bea19be8016428954222560e15f37c0584feaba1a",
+          "sourceToNativeMatrix": [
+            [
+              0.3643480274732406,
+              0.0,
+              -50.17736975227337
+            ],
+            [
+              0.0,
+              0.3643480274732406,
+              -65.555031420813
+            ]
+          ],
+          "file": "hair_qian (12).png",
+          "sha256": "31cb0514e70859f9da761a73372d787421cfc5f715b3e929a3b2139a2f1a8bb1",
+          "expanded": "expanded/hair_qian (12).png",
+          "expandedSha256": "5e12193c6734e5ada087f1559fa61b5fb8c47f2fba62f2abe2b8ccb9ccefe5bb"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/boy-baicao-02/full-crown-preview.png",
+      "eye": 2,
+      "mouth": 1
+    },
+    {
+      "id": "boy-tiangong-02",
+      "label": "砺青",
+      "gender": "b",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (12).png",
+        "cloth": "cloth_tiangong (5).png",
+        "hair_qian": "hair_qian (13).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-tiangong-02/sources-clean/hair_hou.png",
+          "sourceSha256": "c4f49acd294746b235f5b28a03cb887b3c6d6c5a9a360c10a8efb0b717d0640d",
+          "sourceToNativeMatrix": [
+            [
+              0.4747107163344183,
+              0.0,
+              -119.05225578295739
+            ],
+            [
+              0.0,
+              0.4747107163344183,
+              -114.1658798857655
+            ]
+          ],
+          "file": "hair_hou (12).png",
+          "sha256": "289b42b0b1e9ed222b67edec20a89e0b0b53feb13dfd5f546eeb129cd483bf4d",
+          "expanded": "expanded/hair_hou (12).png",
+          "expandedSha256": "501ecff14a9678a204eb3b450fb3be13444169a3424e0b352f5cc82588d8dfe7"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-tiangong-02/sources-clean/cloth.png",
+          "sourceSha256": "021f64acef7ecb47890bdf15c0bfb292295b37d7593a8d4875329c526e6f42f2",
+          "sourceToNativeMatrix": [
+            [
+              0.45862146145815175,
+              0.0,
+              -108.47279401997493
+            ],
+            [
+              0.0,
+              0.45862146145815175,
+              -86.72414216844402
+            ]
+          ],
+          "file": "cloth_tiangong (5).png",
+          "sha256": "95399fdd3419050bcd0ce5943f2c996ee0fca42af2c94128ce773da4a92246d9"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-tiangong-02/sources-clean/hair_qian.png",
+          "sourceSha256": "c1e4826271fa1a2574d1c0302d50446d605d6af04fb6500583fe7321c9272740",
+          "sourceToNativeMatrix": [
+            [
+              0.2976615338501738,
+              0.0,
+              -10.864128301633102
+            ],
+            [
+              0.0,
+              0.2976615338501738,
+              -52.070350080315265
+            ]
+          ],
+          "file": "hair_qian (13).png",
+          "sha256": "d4f5066bd001e1801b10becb713a53db23a7090148dd4ceed258224d666cc235",
+          "expanded": "expanded/hair_qian (13).png",
+          "expandedSha256": "248138daddb8b269e1bc51abadfba82754cbdc981f2a5fe8d6856da545ffe2c7"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/boy-tiangong-02/full-crown-preview.png",
+      "eye": 1,
+      "mouth": 1
+    },
+    {
+      "id": "boy-lingshou-02",
+      "label": "松野",
+      "gender": "b",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (13).png",
+        "cloth": "cloth_lingshou (5).png",
+        "hair_qian": "hair_qian (14).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-lingshou-02/sources-clean/hair_hou.png",
+          "sourceSha256": "b3b817053af5389e5031e5d2237a39956283c6c390c465e0967cc91aff5de268",
+          "sourceToNativeMatrix": [
+            [
+              0.46502090395742074,
+              0.0,
+              -112.62850686920716
+            ],
+            [
+              0.0,
+              0.46502090395742074,
+              -117.73051590126997
+            ]
+          ],
+          "file": "hair_hou (13).png",
+          "sha256": "d75e78efe640f284984d8ff98aa285ce80325a08d89c67924b95323a8ebc3409",
+          "expanded": "expanded/hair_hou (13).png",
+          "expandedSha256": "ae01165d5111af5d0815eb8126fa4a57384aa81f063643d9b012eba39d7e6275"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-lingshou-02/sources-clean/cloth.png",
+          "sourceSha256": "f38346d5e21f19add9f4e5ca1143f86b375c153019f173b7c6f36709d6e7c6a3",
+          "sourceToNativeMatrix": [
+            [
+              0.34551995015999215,
+              0.0,
+              -37.99387799615021
+            ],
+            [
+              0.0,
+              0.34551995015999215,
+              5.117006365480108
+            ]
+          ],
+          "file": "cloth_lingshou (5).png",
+          "sha256": "0445b072e3c78fb61345dd0044d1fc2802a650a582fbe97458f8c1d0571ab78d"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-lingshou-02/sources-clean/hair_qian.png",
+          "sourceSha256": "6ee96e3f3a9c322d8c63ccfe09b14e3a628097ae73ee0ae32e6f09094a6798c7",
+          "sourceToNativeMatrix": [
+            [
+              0.29795966952533476,
+              0.0,
+              -11.875079029773573
+            ],
+            [
+              0.0,
+              0.29795966952533476,
+              -54.181194604688905
+            ]
+          ],
+          "file": "hair_qian (14).png",
+          "sha256": "84aa6d2d01eb56cdac088b4ec050c054177d41ae4b3bbafa0bc6370b98e08162",
+          "expanded": "expanded/hair_qian (14).png",
+          "expandedSha256": "96fe541cdf0dab79833a55780f9d5cf9e6cad7bf58e414aaf09213d3bfe53691"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/boy-lingshou-02/full-crown-preview.png",
+      "eye": 5,
+      "mouth": 1
+    },
+    {
+      "id": "boy-qingyin-02",
+      "label": "寒汀",
+      "gender": "b",
+      "revision": "round2-crown-v12",
+      "files": {
+        "hair_hou": "hair_hou (14).png",
+        "cloth": "cloth_qinggong (5).png",
+        "hair_qian": "hair_qian (15).png"
+      },
+      "layers": {
+        "hair_hou": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-qingyin-02/sources-clean/hair_hou.png",
+          "sourceSha256": "396990bb45fb693a2c04dba15c110a11be7640096a1e3f1e5f0a1a21a48b7af5",
+          "sourceToNativeMatrix": [
+            [
+              0.47159024451761455,
+              0.0,
+              -115.60811384528819
+            ],
+            [
+              0.0,
+              0.47159024451761455,
+              -137.4702756156385
+            ]
+          ],
+          "file": "hair_hou (14).png",
+          "sha256": "a6686185560070b1eecc88e8f0245424042f8714626e1dda3994437577b206c8",
+          "expanded": "expanded/hair_hou (14).png",
+          "expandedSha256": "026add5e75107b9dee6f94d79f4b971fb31de5ed18bd837a0c4d1354aaba235e"
+        },
+        "cloth": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-qingyin-02/sources-clean/cloth.png",
+          "sourceSha256": "7686eb7f8703a875aa735a61b75360c0df7871b95e6b4f41b3f793dd6721ecf2",
+          "sourceToNativeMatrix": [
+            [
+              0.40311578875603027,
+              0.0,
+              -73.7481320708381
+            ],
+            [
+              0.0,
+              0.40311578875603027,
+              -67.73170862742752
+            ]
+          ],
+          "file": "cloth_qinggong (5).png",
+          "sha256": "be3c954a87b762835d14ac29cb5d4415b07803584a69056330e3dc217f0ebb5e"
+        },
+        "hair_qian": {
+          "source": "output/character-expansion-round2-crown-2026-10-31-v12/boy-qingyin-02/sources-clean/hair_qian.png",
+          "sourceSha256": "fed424e7092f9061e0a3c5c7c53c9ae42497857fafaebfc0487f1e5b82742ad9",
+          "sourceToNativeMatrix": [
+            [
+              0.30280514070446674,
+              0.0,
+              -14.46882266437219
+            ],
+            [
+              0.0,
+              0.30280514070446674,
+              -63.64777497170986
+            ]
+          ],
+          "file": "hair_qian (15).png",
+          "sha256": "09abd5a8eb4cfc33e61daeb460aebb3dfbe07541094bfb434585a10e55ff109b",
+          "expanded": "expanded/hair_qian (15).png",
+          "expandedSha256": "d8c56152af9327dc3fc6b482569b0e19091bf735803218c45d1e38cfe3ccdc75"
+        }
+      },
+      "reference": "output/character-expansion-round2-crown-2026-10-31-v12/boy-qingyin-02/full-crown-preview.png",
+      "eye": 3,
+      "mouth": 1
+    }
+  ]
+}

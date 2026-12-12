@@ -22,6 +22,7 @@
   Ui.shell = { built: false };
   Ui.navState = { lastIndex: -1 };
   Ui.contentState = { key: null, refs: {}, pages: Object.create(null) };
+  const pageBookmarks = Object.create(null);
   Ui.contentLiveAt = Object.create(null);
   Ui.shellHud = {
     topSignature: '',
@@ -850,6 +851,9 @@
     const nextXp = info.nextXp == null ? info.xpNeed : info.nextXp;
     const skillId = info.skillId || '';
     const ratio = nextXp ? info.xp / nextXp : 0;
+    const signature = [skillId, info.title, level, ratio, info.description || info.desc].join('|');
+    if (signature === refs.skillHeadSignature) return;
+    refs.skillHeadSignature = signature;
     refs.skillTitle.textContent = info.title || '';
     if (refs.skillLevel) refs.skillLevel.textContent = 'Lv.' + level;
     refs.skillXpFill.style.width = percent(ratio) + '%';
@@ -1064,6 +1068,7 @@
   }
 
   function formatSkillSeconds(value) {
+    if (value == null) return '—';
     const n = Number(value);
     if (!Number.isFinite(n)) return '—';
     if (Math.abs(n - Math.round(n)) < 0.001) return Math.round(n) + '秒';
@@ -1304,6 +1309,15 @@
   function wireSkillTileOpen(card, openFn) {
     if (card._tileWired) return;
     card._tileWired = true;
+    if (card.tagName !== 'BUTTON') {
+      card.setAttribute('role', 'button');
+      card.tabIndex = 0;
+      card.addEventListener('keydown', function (event) {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        openFn();
+      });
+    }
     card.addEventListener('click', function () {
       openFn();
     });
@@ -1866,7 +1880,7 @@
     const nav = payload.nav;
     let next = null;
     if (payload.kind === 'recipe') {
-      const info = api().queries.skillPage(nav);
+      const info = api().queries.skillPage(nav, { recipeId: payload.id });
       if (info) next = skillActionPayloadFromProduction(info, payload.id);
     } else {
       const info = api().queries.gatherPage(nav);
@@ -2013,6 +2027,19 @@
     }
   }
 
+  // Only small navigation choices survive eviction, never elements, lists or canvases.
+  function trimContentPages(limit) {
+    const pages = Ui.contentState.pages;
+    const keys = Object.keys(pages);
+    for (const key of keys.slice(0, Math.max(0, keys.length - limit))) {
+      if (key === Ui.contentState.key) continue;
+      const refs = pages[key].refs;
+      if (refs.recipeFilter) pageBookmarks[key] = { recipeFilter: refs.recipeFilter };
+      if (refs.caveTab) pageBookmarks[key] = { caveTab: refs.caveTab };
+      discardContentPage(key);
+    }
+  }
+
   function syncContentShellClass(key) {
     if (!Ui.shell.content) return;
     Ui.shell.content.className = key === 'inventory'
@@ -2143,6 +2170,7 @@
       Ui.closeRegionDetailModal();
       Ui.closeDungeonDetailModal();
     }
+    if (Ui.pausePersonList) Ui.pausePersonList(Ui.contentState.refs);
     if (forceRebuild) discardContentPage(key);
     const pages = Ui.contentState.pages;
     Object.keys(pages).forEach(function (pageKey) {
@@ -2152,16 +2180,19 @@
     let page = pages[key];
     if (!page) {
       const host = el('div', 'content-page', Ui.shell.content);
-      Ui.contentState.refs = {};
+      Ui.contentState.refs = pageBookmarks[key] || {};
+      delete pageBookmarks[key];
       buildContentInto(navName, host);
       page = { host: host, refs: Ui.contentState.refs };
-      pages[key] = page;
     } else {
       Ui.contentState.refs = page.refs;
+      delete pages[key];
     }
+    pages[key] = page;
     page.host.style.display = '';
     syncContentShellClass(key);
     Ui.contentState.key = key;
+    trimContentPages(3);
     delete Ui.contentLiveAt[key];
     if (keepSkillAction) restoreSkillActionModal(skillActionSnapshot);
   }
@@ -2173,6 +2204,7 @@
 
 
   Ui.api = api;
+  Ui.trimContentPages = trimContentPages;
   Ui.el = el;
   Ui.fmtDur = fmtDur;
   Ui.buildShell = buildShell;

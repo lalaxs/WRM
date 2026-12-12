@@ -7,12 +7,12 @@
     } catch (error) {
       proxyDetector = null;
     }
-    module.exports = factory(proxyDetector);
+    module.exports = factory(proxyDetector, require('./player-cultivation.js'));
   } else if (root) {
-    root.Gathering = factory(null);
+    root.Gathering = factory(null, root.PlayerCultivation);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
-  proxyDetector
+  proxyDetector, PlayerCultivation
 ) {
   'use strict';
 
@@ -859,7 +859,7 @@
     const skillMastery = ownDataValue(mastery, skillId);
     const masteryProgress = ownDataValue(skillMastery, masteryId);
     const nextSpotId = ownDataValue(gathering, 'nextSpotId');
-    const cultivation = ownDataValue(player, 'xiwei');
+    const cultivation = PlayerCultivation.read(player);
 
     if (!isPlainRecord(player) ||
         !isPlainRecord(systems) ||
@@ -907,7 +907,7 @@
     const skillMastery = ownDataValue(mastery, FISHING_SKILL);
     const accumulator = ownDataValue(gathering, 'fishRecoverAcc');
     const timePair = fishTimePair(gathering);
-    const cultivation = ownDataValue(player, 'xiwei');
+    const cultivation = PlayerCultivation.read(player);
     const speciesIds = Object.keys(content.fishing.species);
     const spotIds = content.fishing.spots.map(function (spot) {
       return spot.id;
@@ -1137,14 +1137,10 @@
   }
 
   function addCultivation(player, amount) {
-    const current = ownDataValue(player, 'xiwei');
+    const current = PlayerCultivation.read(player);
     const base = isFiniteNonNegative(current) ? current : 0;
     const next = base + amount;
-    define(
-      player,
-      'xiwei',
-      Number.isFinite(next) ? next : Number.MAX_VALUE
-    );
+    PlayerCultivation.write(player, Number.isFinite(next) ? next : Number.MAX_VALUE);
   }
 
   function applyProgress(

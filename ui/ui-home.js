@@ -9,7 +9,7 @@
     const refs = Ui.contentState.refs;
     // 洞府主页：先展示 5 张卡片（灵田/阵法/灵兽/会客厅/传承殿），点卡片进入对应子页。
     // 不再用页签切换（旧页签式已按功能细化规范清理）。
-    refs.caveTab = 'grid';
+    refs.caveTab = refs.caveTab || 'grid';
     refs.caveHost = Ui.el('div', 'cave-module', c);
     Ui.renderCaveModule();
   }
@@ -40,7 +40,9 @@
     else if (refs.caveTab === 'formations') Ui.buildFormations(host);
     else if (refs.caveTab === 'beasts') Ui.buildBeasts(host);
     else if (refs.caveTab === 'meetingHall') {
-      Ui.buildReserve(host, 'reserve-meetingHall', '会客厅', '将在人物与事件阶段开放');
+      refs.meetingHost = host;
+      refs.visitorSignature = null;
+      renderVisitors(true);
     } else {
       Ui.buildInheritanceHall(host);
     }
@@ -50,8 +52,9 @@
     const refs = Ui.contentState.refs;
     const grid = Ui.el('div', 'cave-grid', c);
     Ui.CAVE_TABS.forEach(function (entry) {
-      const card = Ui.el('div', 'cave-card', grid, '');
-      Ui.el('div', 'cave-card-title', card, entry[1]);
+      const card = Ui.el('button', 'cave-card', grid, '');
+      card.type = 'button';
+      Ui.el('span', 'cave-card-title', card, entry[0] === 'meetingHall' ? '会客厅 · 访友' : entry[1]);
       card.addEventListener('click', function () {
         refs.caveTab = entry[0];
         if (entry[0] !== 'farm') Ui.farmUiState.selectedPlotId = null;
@@ -61,12 +64,37 @@
     });
   }
 
+  function renderVisitors(force) {
+    const refs = Ui.contentState.refs;
+    if (!force && Date.now() - refs.visitorsAt < 2000) return;
+    refs.visitorsAt = Date.now();
+    const list = Ui.safeQuery('relationships', undefined, { people: [] });
+    const people = list.people.filter(person => list.playerRegion && person.regionId === list.playerRegion.id).slice(0, 6);
+    const signature = JSON.stringify(people.map(person => [person.npcId, person.name]));
+    if (refs.visitorSignature === signature) return;
+    refs.visitorSignature = signature;
+    const host = refs.meetingHost;
+    host.innerHTML = '';
+    Ui.el('div', 'card-title', host, '同地故友');
+    if (!people.length) Ui.el('p', '', host, '此地暂无故友');
+    for (const person of people) {
+      const visit = Ui.el('button', 'small-btn', host, '拜访' + person.name);
+      visit.addEventListener('click', function () {
+        Ui.goToNavigation('关系');
+        Ui.openPersonDetailModal(person.npcId);
+      });
+    }
+    const all = Ui.el('button', 'small-btn', host, '查看全部关系');
+    all.addEventListener('click', function () { Ui.goToNavigation('关系'); });
+  }
+
   function liveCaveModule() {
     const refs = Ui.contentState.refs;
     if (refs.caveTab === 'farm') Ui.liveFarm();
     else if (refs.caveTab === 'formations') Ui.liveFormations();
     else if (refs.caveTab === 'beasts') Ui.liveBeasts();
     else if (refs.caveTab === 'inheritance') Ui.liveInheritanceHall();
+    else if (refs.caveTab === 'meetingHall') renderVisitors(false);
   }
 
   function farmStructure(view) {
@@ -1129,6 +1157,11 @@
     const opts = options || {};
     const fallback = itemIconFallback(itemLike, opts.fallback);
     const src = itemIconSource(itemLike, !!opts.large);
+    const alt = itemLike && itemLike.name ? itemLike.name : '';
+    const previous = host.firstChild;
+    if (src && previous && previous._iconSource === src &&
+        previous.alt === alt && previous._iconFallback === fallback) return;
+    if (!src && !host.children.length && host.textContent === fallback) return;
     host.innerHTML = '';
     host.classList.toggle('has-image-icon', !!src);
     if (!src) {
@@ -1138,10 +1171,13 @@
     const img = document.createElement('img');
     img.className = 'item-icon-img';
     img.src = src;
-    img.alt = itemLike && itemLike.name ? itemLike.name : '';
+    img.alt = alt;
+    img._iconSource = src;
+    img._iconFallback = fallback;
     img.loading = 'lazy';
     img.decoding = 'async';
     img.addEventListener('error', function () {
+      if (host.firstChild !== img) return;
       host.classList.remove('has-image-icon');
       host.innerHTML = '';
       host.textContent = fallback;
@@ -2036,27 +2072,6 @@
     if (m) m.root.style.display = 'none';
   }
 
-  function productionTopology(info) {
-    return JSON.stringify({
-      skillId: info.skillId,
-      recipes: info.recipes.map(function (recipe) {
-        return {
-          recipeId: recipe.recipeId,
-          actionKey: recipe.actionKey,
-          costs: recipe.costs.map(function (cost) {
-            return cost.itemId;
-          }),
-          choices: recipe.choiceCosts.map(function (choice) {
-            return choice.options.map(function (option) {
-              return option.itemId;
-            });
-          }),
-          outputId: recipe.output.itemId
-        };
-      })
-    });
-  }
-
   function recipeNeedsMaterials(recipe) {
     if (!recipe.unlocked) return false;
     if (recipe.costAvailable === false) return true;
@@ -2075,33 +2090,42 @@
     const missing = unlocked && recipeNeedsMaterials(recipe);
     const skillXp = Number(recipe.skillXp) || 0;
     const masteryXp = Number(recipe.masteryXp) || 0;
-    ref.cardEl.classList.toggle('locked', !unlocked);
-    ref.cardEl.classList.toggle('needs-mat', missing);
-    ref.cardEl.classList.toggle('active', !!recipe.active);
-    ref.badgeEl.textContent = unlocked
-      ? (missing ? '缺' : '制')
-      : '锁';
-    ref.badgeEl.className =
-      'tile-badge' +
-      (unlocked
-        ? (missing ? ' badge-warn' : ' badge-craft')
-        : ' badge-lock');
-    Ui.setTileIcon(
-      ref.iconEl,
-      recipe.output,
-      (recipe.name || '丹').charAt(0)
-    );
-    ref.titleEl.textContent = recipe.name;
-    Ui.updateSkillActionTileMeta(ref, '');
-    Ui.updateSkillActionTileCountBadge(ref, null);
-    Ui.updateSkillActionTileRewards(ref, {
-      skillXp: skillXp,
-      masteryXp: masteryXp,
-      locked: !unlocked,
-      unlockLevel: recipe.unlockLevel,
-      skillTitle: '技能经验 +' + skillXp,
-      masteryTitle: '配方精通经验 +' + masteryXp
-    });
+    const signature = [unlocked, missing, recipe.active, recipe.name, recipe.unlockLevel,
+      recipe.output.itemId, recipe.output.name, skillXp, masteryXp].join('|');
+    if (ref.cardSignature !== signature) {
+      ref.cardSignature = signature;
+      ref.cardEl.setAttribute('aria-label', recipe.name + (unlocked ? '' : '，等级 ' + recipe.unlockLevel + ' 解锁'));
+      ref.cardEl.classList.toggle('locked', !unlocked);
+      ref.cardEl.classList.toggle('needs-mat', missing);
+      ref.cardEl.classList.toggle('active', !!recipe.active);
+      ref.badgeEl.textContent = unlocked
+        ? (missing ? '缺' : '制')
+        : '锁';
+      ref.badgeEl.className =
+        'tile-badge' +
+        (unlocked
+          ? (missing ? ' badge-warn' : ' badge-craft')
+          : ' badge-lock');
+      Ui.setTileIcon(
+        ref.iconEl,
+        recipe.output,
+        (recipe.name || '丹').charAt(0)
+      );
+      ref.titleEl.textContent = recipe.name;
+      Ui.updateSkillActionTileMeta(ref, '');
+      Ui.updateSkillActionTileCountBadge(ref, null);
+      Ui.updateSkillActionTileRewards(ref, {
+        skillXp: skillXp,
+        masteryXp: masteryXp,
+        locked: !unlocked,
+        unlockLevel: recipe.unlockLevel,
+        skillTitle: '技能经验 +' + skillXp,
+        masteryTitle: '配方精通经验 +' + masteryXp
+      });
+    }
+    const progressSignature = [unlocked, recipe.active, recipe.stalled, recipe.progress, recipe.durationSeconds].join('|');
+    if (ref.progressSignature === progressSignature) return;
+    ref.progressSignature = progressSignature;
     Ui.updateSkillActionTileProgress(ref, {
       unlocked: unlocked,
       active: recipe.active,
@@ -2495,7 +2519,6 @@
   Ui.updateExpandModal = updateExpandModal;
   Ui.openExpandModal = openExpandModal;
   Ui.closeExpandModal = closeExpandModal;
-  Ui.productionTopology = productionTopology;
   Ui.recipeNeedsMaterials = recipeNeedsMaterials;
   Ui.updateProductionCard = updateProductionCard;
   Ui.buildReserve = buildReserve;

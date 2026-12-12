@@ -155,6 +155,7 @@ if (NpcGenerator) {
     'id',
     'identity',
     'ageYears',
+    'demonic',
     'ageRemainderSeconds',
     'lifespanYears',
     'realmStage',
@@ -184,7 +185,7 @@ if (NpcGenerator) {
     'lastDetailedAt',
     'lastBackgroundAt'
   ];
-  const identityKeys = ['name', 'gender', 'appearance'];
+  const identityKeys = ['name', 'gender', 'speciesId', 'appearance'];
   const appearanceKeys = ['buildId', 'faceId', 'hairId', 'featureId'];
   const inventoryKeys = ['wealthTier', 'notableItemIds'];
   const records = first ? Object.keys(first.records).map(function (id) {
@@ -699,6 +700,7 @@ if (NpcGenerator) {
     Math: Math,
     Set: Set,
     GameRandom: GameRandom,
+    Lineages: require('../core/lineages.js'),
     Dns: require('../core/dns.js'),
     EquipmentContent: require('../content/equipment.js'),
     Equipment: require('../core/equipment.js')

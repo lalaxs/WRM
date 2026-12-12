@@ -1,0 +1,177 @@
+{
+  "parts": {
+    "cloth": {
+      "source": "girl-baicao-02/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.44074799618532995,
+          0.0,
+          -96.00053765385677
+        ],
+        [
+          0.0,
+          0.44074799618532995,
+          -106.04743629372267
+        ]
+      ],
+      "rawSource": "girl-baicao-02/sources/cloth-board.png",
+      "registration": {
+        "goodMatches": 136,
+        "inliers": 126,
+        "scale": 1.0000503506237401,
+        "offset720": [
+          -0.14693491605998943,
+          -0.14280092519705007
+        ],
+        "medianResidual720": 0.272970068826141,
+        "maxResidual720": 4.854449764641199,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          5,
+          122,
+          123
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          4,
+          1133,
+          123,
+          1251
+        ],
+        [
+          1133,
+          1133,
+          1251,
+          1251
+        ]
+      ],
+      "skinLikeNativePixels": 10493
+    },
+    "hair_qian": {
+      "source": "girl-baicao-02/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.2555286957688882,
+          0.0,
+          18.20867074507379
+        ],
+        [
+          0.0,
+          0.2555286957688882,
+          -41.1068283699114
+        ]
+      ],
+      "rawSource": "girl-baicao-02/sources/hair_qian-board.png",
+      "registration": {
+        "goodMatches": 104,
+        "inliers": 33,
+        "scale": 0.5794996073842495,
+        "offset720": [
+          146.67639976418891,
+          39.839750755758764
+        ],
+        "medianResidual720": 1.542135973832184,
+        "maxResidual720": 4.975100705759123,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          5,
+          122,
+          123
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          4,
+          1132,
+          122,
+          1250
+        ],
+        [
+          1133,
+          1132,
+          1251,
+          1250
+        ]
+      ],
+      "skinLikeNativePixels": 0
+    },
+    "hair_hou": {
+      "source": "girl-baicao-02/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3471956252487626,
+          0.0,
+          -40.72353889896708
+        ],
+        [
+          0.0,
+          0.3471956252487626,
+          -67.39457545613952
+        ]
+      ],
+      "rawSource": "girl-baicao-02/sources/hair_hou-board.png",
+      "registration": {
+        "goodMatches": 88,
+        "inliers": 32,
+        "scale": 0.7881276254585768,
+        "offset720": [
+          68.7327315065742,
+          32.283759279095904
+        ],
+        "medianResidual720": 1.917377841489343,
+        "maxResidual720": 5.8282833361296005,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1134,
+          3,
+          1252,
+          121
+        ],
+        [
+          4,
+          1132,
+          122,
+          1250
+        ],
+        [
+          1133,
+          1132,
+          1251,
+          1250
+        ]
+      ],
+      "skinLikeNativePixels": 64
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 85,
+    "skinWidth": {
+      "280": 67,
+      "290": 72,
+      "300": 82
+    }
+  }
+}

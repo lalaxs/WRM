@@ -1,0 +1,168 @@
+{
+  "revision": "native-style-v7",
+  "scope": "Restyle V6 hair to the native NIE rendering language. V6 hair proportions broadly accepted by user; male #3 and #4 require limited shape cleanup. Preserve original face and V6 low-neck clothing.",
+  "canvas": {
+    "board": 480,
+    "portrait": [
+      60,
+      60,
+      420,
+      420
+    ],
+    "nativeSize": 360,
+    "guide": "Transparent 480 canvas with four isolated registration circles; no opaque border or background."
+  },
+  "sets": [
+    {
+      "id": "girl-taixuan",
+      "gender": "girl",
+      "name": "霜衡",
+      "sect": "太玄剑宗",
+      "sectId": "taixuan-sword",
+      "theme": "实战剑修；冷峻、利落、金雷灵根意象",
+      "eye": 2,
+      "mouth": 1,
+      "cloth": "ivory crossed inner collar, deep desaturated indigo sword-training overrobe, cool gray lapel edging, small flat silver shoulder guards and extremely sparse angular cloud stitching; practical and restrained, no exposed armor cleavage",
+      "front": "loose airy half-swept fringe with two broad lifted arches flowing diagonally across the upper forehead; several independently curved soft crown bundles, complete freely falling temple wisps; no tightly slicked open forehead",
+      "rear": "a loosely gathered high folded fan ponytail, full relaxed occipital hair with a few hanging rear locks, one slim silver sword pin"
+    },
+    {
+      "id": "boy-taixuan",
+      "gender": "boy",
+      "name": "凌铮",
+      "sect": "太玄剑宗",
+      "sectId": "taixuan-sword",
+      "theme": "实战剑修；直接、克制、剑意",
+      "eye": 4,
+      "mouth": 1,
+      "cloth": "ivory inner cross collar, graphite indigo outer martial robe, layered narrow pale-steel lapels, one understated angular silver shoulder plate, tiny straight sword-line embroidery; no weapon held",
+      "front": "the exact user-approved thick lofted and freefalling layered forelocks from the structure study",
+      "rear": "the exact approved loose rear knot, long rear locks and single right braid with silver clasp"
+    },
+    {
+      "id": "girl-baicao",
+      "gender": "girl",
+      "name": "蘅露",
+      "sect": "百草谷",
+      "sectId": "baicao-valley",
+      "theme": "采药炼丹；耐心照料与草木生机",
+      "eye": 1,
+      "mouth": 2,
+      "cloth": "pale sage green healer hanfu, warm ivory crossed collar, muted ochre piping, small leaf-vein embroidery at shoulder corners and a tiny seed-shaped jade clasp; simple soft cloth suited to herb gathering",
+      "front": "an airy rounded cloud-like full fringe with separated short soft locks above the eyebrows; visibly lifted roots and a full soft domed layered crown, two unbraided temple wisps; no central M opening",
+      "rear": "a softly gathered low double-loop braided chignon, full relaxed rear-head hair with sage ribbons, ONE thin viewer-right behind-ear braid with a tiny gold/jade bead"
+    },
+    {
+      "id": "boy-baicao",
+      "gender": "boy",
+      "name": "知蘅",
+      "sect": "百草谷",
+      "sectId": "baicao-valley",
+      "theme": "丹理与灵草；温和、耐心、清雅",
+      "eye": 2,
+      "mouth": 1,
+      "cloth": "desaturated willow-green outer robe, unbleached ivory inner collar, moss lapel edge and warm tan narrow shoulder binding, one sparse herb sprig stitch and a small wooden ring clasp; no plants or tools held",
+      "front": "fluffy short irregular soft CURLS and S-shaped wave clumps, springy raised roots and rounded lifted loop volumes, one relaxed asymmetric curled fringe; no central M or straight long forelock",
+      "rear": "a loose half-tied LOW round knot with a broad faded willow cloth band, soft full wavy posterior hair and shoulder-length free hanging wavy ends"
+    },
+    {
+      "id": "girl-tiangong",
+      "gender": "girl",
+      "name": "照微",
+      "sect": "天工阁",
+      "sectId": "tiangong-pavilion",
+      "theme": "炼器阵法；务实、精细、讲究章法",
+      "eye": 2,
+      "mouth": 1,
+      "cloth": "desaturated teal-gray and charcoal work hanfu, ivory inner cross collar, narrow matte copper binding, one simple diagonal dark utility shoulder strap and tiny geometric array-line stitching; ancient fantasy craft clothing, no gears, goggles or modern zippers",
+      "front": "a voluminous diagonal arched forelock falling toward viewer-left, thick raised one-piece wave with visible shaded underside, independently lifted soft crown locks and a shorter right temple wisp; airy relaxed layers rather than slick tuck",
+      "rear": "a loose low off-center spiral bun on viewer-right, two restrained copper pins, rounded substantial rear-head hair with short softly hanging nape locks"
+    },
+    {
+      "id": "boy-tiangong",
+      "gender": "boy",
+      "name": "闻枢",
+      "sect": "天工阁",
+      "sectId": "tiangong-pavilion",
+      "theme": "器与阵；沉着、务实、计算",
+      "eye": 1,
+      "mouth": 1,
+      "cloth": "charcoal blue-gray work robe, ivory low relaxed inner cross collar, slate teal cross lapel, matte copper edge and a small geometric fastener, restrained padded shoulder seam and sparse array line accents; no contemporary or steampunk accessories",
+      "front": "thick soft lifted SHORT layered hair, a squared segmented eyebrow-high fringe whose roots visibly lift out and curve down, a fluffy rounded crown with a few overlapping broad curved clumps; short connected temple locks, not a close-cropped cap",
+      "rear": "a small loosely wrapped topknot with a simple horizontal copper bar, full soft posterior crown tapering to a short tidy layered nape; no long ponytail"
+    },
+    {
+      "id": "girl-lingshou",
+      "gender": "girl",
+      "name": "朔风",
+      "sect": "灵兽山",
+      "sectId": "spirit-beast-mountain",
+      "theme": "御兽种植；爽朗、坦诚、适合行山",
+      "eye": 1,
+      "mouth": 2,
+      "cloth": "muted terracotta and olive mountain-travel robe, soft cream cross collar, understated brown leather shoulder edging, a short soft fleece insert only at one shoulder and two small wooden-bead fasteners; friendly beast-tamer, not savage armor",
+      "front": "a fluffy softly tousled medium-short layered crown with large lifted pillow-like bundles, a high uneven short micro-fringe leaving brows open, short outward-folding temple wisps; no thin pixie cap",
+      "rear": "a substantial relaxed rear mass feeding ONE thick low braid over the viewer-left shoulder, wooden bead tie and olive ribbon; no twin braids or buns"
+    },
+    {
+      "id": "boy-lingshou",
+      "gender": "boy",
+      "name": "归岫",
+      "sect": "灵兽山",
+      "sectId": "spirit-beast-mountain",
+      "theme": "御兽山行；爽直、亲和、行动轻便",
+      "eye": 5,
+      "mouth": 1,
+      "cloth": "earthy rust-brown and dark olive travel hanfu, ivory cross collar, one soft tan fleece shoulder panel, simple dark leather lacing and modest scale-leaf stitches; practical approachable mountain disciple, no skull necklace or large animal pelt",
+      "front": "a buoyant thick side-fan of layered ARCHED soft clumps swept toward viewer-left, open right brow, rounded irregular side layers with complete short roots; substantial body between sparse spikes, not spike outlines pasted onto a cap",
+      "rear": "a relaxed thick shaggy posterior crown and nape with exactly three small narrow tied braids and wooden ties, no high knot or long straight ponytail"
+    },
+    {
+      "id": "girl-qingyin",
+      "gender": "girl",
+      "name": "月弦",
+      "sect": "清音宫",
+      "sectId": "qingyin-palace",
+      "theme": "符音调和；重礼、安神、清雅",
+      "eye": 2,
+      "mouth": 1,
+      "cloth": "dusty mauve and pearl ivory formal hanfu, narrow plum binding, delicate cloud-shaped trim along the low lapel and sparse silver parallel curved string-like stitching at the shoulders; tiny pale jade clasp, no music-note symbols or instrument",
+      "front": "large soft lifted S-curving curtain waves with airy root arches across the upper forehead, a curled viewer-left face-side lock and one short unbraided right wisp, broad curved overlapping lock planes; no tight polished shell",
+      "rear": "a wide softly wrapped LOW fan chignon with full relaxed posterior hair, one pale jade flower clip and two mauve ribbons, ONE thin viewer-right behind-ear braid with a bead"
+    },
+    {
+      "id": "boy-qingyin",
+      "gender": "boy",
+      "name": "疏弦",
+      "sect": "清音宫",
+      "sectId": "qingyin-palace",
+      "theme": "符箓符音；礼数、调和、温雅",
+      "eye": 3,
+      "mouth": 1,
+      "cloth": "pearl-gray and muted wisteria formal scholar robe, ivory inner cross collar, dark plum narrow lapels and a small pale jade clasp, extremely sparse silver seven-string-like lines near shoulder edges; ceremonial but understated, no instrument or calligraphy",
+      "front": "a calm deep asymmetric side part with one broad elevated S-wave forelock arch that turns and falls toward viewer-right, full soft crown layers, one long straight tapered right temple lock and a short loosely curved left lock; no rigid slick panel or central M",
+      "rear": "a loosely half-up folded bun with a pale jade cloud clasp and one plum ribbon, substantial rounded rear-head hair and long softly straight rear hair extending to lower frame"
+    }
+  ],
+  "rulesSource": "../character-fit-analysis-2026-10-30/assembly-rules.txt",
+  "volumeRules": [
+    "Root attachment and outer hair envelope are independent constraints.",
+    "Do not globally enlarge the old cap: preserve root openings and add curved lifted clump mass outside.",
+    "Rear hair is closed but substantial, not a thin skull-shaped patch.",
+    "No old-master outer-silhouette matching: V4 is rejected as the volume target.",
+    "No face/ear-shaped subtraction, no anisotropic stretch."
+  ],
+  "approvedReference": {
+    "path": "../hair-loft-study-2026-10-30/full-crown-preview.png",
+    "approvedAt": "2026-10-31",
+    "userQuote": "现在这个版本是对的 基于这个来改之前的，或者直接重新设计之前那一轮的",
+    "scope": "Approved structure and boy-Taixuan sample; other nine new variants still require visual review."
+  },
+  "userFeedback": "现在这个发型大致是对的，除了男性的3、4号还有点奇怪，但现在虽然比例对了，但是画风不对",
+  "approvedInvariants": [
+    "V6 broad hair scale and root/ear attachment",
+    "Native face and feature positions",
+    "Low-neck garments",
+    "Complete temple roots, separate rear hair"
+  ]
+}

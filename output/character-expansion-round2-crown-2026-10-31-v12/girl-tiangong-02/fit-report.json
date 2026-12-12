@@ -1,0 +1,177 @@
+{
+  "parts": {
+    "cloth": {
+      "source": "girl-tiangong-02/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4077337312952528,
+          0.0,
+          -74.8983574050793
+        ],
+        [
+          0.0,
+          0.4077337312952528,
+          -55.573358620613575
+        ]
+      ],
+      "rawSource": "girl-tiangong-02/sources/cloth-board.png",
+      "registration": {
+        "goodMatches": 62,
+        "inliers": 37,
+        "scale": 1.0859322245834266,
+        "offset720": [
+          175.411866257857,
+          213.697938324737
+        ],
+        "medianResidual720": 2.4983167900076926,
+        "maxResidual720": 4.814409926062937,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          1000,
+          1000,
+          1151,
+          1151
+        ],
+        [
+          1115,
+          0,
+          1254,
+          139
+        ],
+        [
+          0,
+          1114,
+          139,
+          1254
+        ],
+        [
+          1116,
+          1114,
+          1254,
+          1254
+        ]
+      ],
+      "skinLikeNativePixels": 7314
+    },
+    "hair_qian": {
+      "source": "girl-tiangong-02/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.27484261662314946,
+          0.0,
+          16.90071312593706
+        ],
+        [
+          0.0,
+          0.27484261662314946,
+          -57.727995262318814
+        ]
+      ],
+      "rawSource": "girl-tiangong-02/sources/hair_qian-board.png",
+      "registration": {
+        "goodMatches": 91,
+        "inliers": 20,
+        "scale": 0.5707340061492804,
+        "offset720": [
+          172.39388465265833,
+          24.17005169891125
+        ],
+        "medianResidual720": 1.8874107747983069,
+        "maxResidual720": 5.71163244493889,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          5,
+          122,
+          123
+        ],
+        [
+          1132,
+          5,
+          1250,
+          123
+        ],
+        [
+          4,
+          1131,
+          122,
+          1249
+        ],
+        [
+          1132,
+          1131,
+          1250,
+          1249
+        ]
+      ],
+      "skinLikeNativePixels": 0
+    },
+    "hair_hou": {
+      "source": "girl-tiangong-02/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4498639273151368,
+          0.0,
+          -108.12507560238242
+        ],
+        [
+          0.0,
+          0.4498639273151368,
+          -114.05944469386388
+        ]
+      ],
+      "rawSource": "girl-tiangong-02/sources/hair_hou-board.png",
+      "registration": {
+        "goodMatches": 99,
+        "inliers": 35,
+        "scale": 0.9342886055710962,
+        "offset720": [
+          11.575741103012016,
+          -0.6092184224407404
+        ],
+        "medianResidual720": 1.3368179978340664,
+        "maxResidual720": 4.771230762600286,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          5,
+          4,
+          122,
+          122
+        ],
+        [
+          1132,
+          4,
+          1250,
+          122
+        ],
+        [
+          5,
+          1131,
+          122,
+          1249
+        ],
+        [
+          1132,
+          1131,
+          1250,
+          1249
+        ]
+      ],
+      "skinLikeNativePixels": 31
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 85,
+    "skinWidth": {
+      "280": 62,
+      "290": 68,
+      "300": 77
+    }
+  }
+}

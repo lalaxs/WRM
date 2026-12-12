@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-01",
+  "feature": "Edit-only female/male preview switch with independent per-gender parts",
+  "originalPlayerRemainsFemale": true,
+  "gameplayRngUnaffectedByMalePreview": true,
+  "frame": "Original fixed 180x180 square crop for both genders",
+  "checkedViewports": [
+    [
+      1440,
+      1120
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "browserResults": [
+    {
+      "label": "source",
+      "maleEditorSelections": 10,
+      "malePreviewSaveIsolation": true,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "label": "package",
+      "maleEditorSelections": 10,
+      "malePreviewSaveIsolation": true,
+      "errors": [],
+      "missing": []
+    }
+  ],
+  "selftestsPassed": [
+    "selftest_appearance_preview",
+    "selftest_ui",
+    "selftest_stage3_api",
+    "selftest_character_art",
+    "selftest_runtime_modules"
+  ],
+  "screenshotsReviewed": [
+    "source-male-editor-390.png",
+    "source-male-editor-320.png"
+  ],
+  "package": "dist/h5/xiuxian-idle-h5.zip",
+  "packageSha256": "4d99ce1973c0b750428e0e3a6f3809269e21e9ede143d7859c372aa92ace0c24"
+}

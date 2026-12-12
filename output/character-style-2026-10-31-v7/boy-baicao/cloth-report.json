@@ -1,0 +1,46 @@
+{
+  "part": {
+    "registration": {
+      "goodMatches": 197,
+      "inliers": 122,
+      "scale": 0.8768430685129898,
+      "offset720": [
+        40.57499036990582,
+        100.49968483246704
+      ],
+      "medianResidual720": 1.8112536907127699,
+      "maxResidual720": 7.481328713188799,
+      "method": "shared visible art features versus full master; uniform scale and translation",
+      "nativeNecklineTranslationY": 7
+    },
+    "source": "boy-baicao/sources-clean/cloth.png",
+    "sourceToNativeMatrix": [
+      [
+        0.33666888813616774,
+        0.0,
+        -32.97214534408603
+      ],
+      [
+        0.0,
+        0.33666888813616774,
+        57.14180260169203
+      ]
+    ],
+    "rawSource": "boy-baicao/sources/cloth-board.png",
+    "fixedCanvasCropSourceBox": [
+      0,
+      158,
+      1254,
+      1096
+    ],
+    "reusedFrom": "V5 low-neck cloth, byte-identical"
+  },
+  "neck": {
+    "centerSkinBelowChin": 49,
+    "skinWidth": {
+      "300": 75,
+      "310": 63,
+      "320": 48
+    }
+  }
+}

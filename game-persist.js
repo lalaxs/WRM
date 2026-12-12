@@ -205,12 +205,8 @@
         }
         if (descriptor.kind === 'repair' &&
             Number.isFinite(descriptor.resumeStartupAt)) {
-          const repairedSnapshot = deps.SaveSystem.load(
-            deps.Platform,
-            descriptor.resumeStartupAt
-          ).snapshot;
           return deps.settleStartupOffline(
-            repairedSnapshot,
+            saved,
             descriptor.resumeStartupAt
           ).ok;
         }
@@ -331,7 +327,8 @@
           settleFrom,
           now,
           'online',
-          null
+          null,
+          { mutateInPlace: true }
         ).state;
         settledToTimestamp = true;
       }

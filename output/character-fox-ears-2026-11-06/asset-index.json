@@ -1,0 +1,67 @@
+{
+  "nativeSize": [
+    360,
+    360
+  ],
+  "stage": "Before foreground hair; compact roots naturally occluded",
+  "assets": [
+    {
+      "speciesOrState": "fox",
+      "gender": "g",
+      "stage": "face",
+      "file": "NIE/lineages/g/fox.png",
+      "sha256": "f32c15afebdb25d40d0ed1753d01915b6be82ac4d43470fce71e73b9391792bd",
+      "source": "output/character-fox-ears-2026-11-06/sources/fox-overlay-compact.png",
+      "sourceSha256": "bfb985b003e6cfda28001fe359ba38bdd9e349017e3c4ca8ddc92c787ac564f9",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4782798945409503,
+              0,
+              -120.01852925135618
+            ],
+            [
+              0,
+              0.4782798945409503,
+              -120.52603414480657
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.017871080386155917
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "fox",
+      "gender": "b",
+      "stage": "face",
+      "file": "NIE/lineages/b/fox.png",
+      "sha256": "a21e294c726bc46d2de417ca0fe251645609b43dc1d1284325a93cb69bc90fef",
+      "source": "output/character-fox-ears-2026-11-06/sources/fox-overlay-compact.png",
+      "sourceSha256": "bfb985b003e6cfda28001fe359ba38bdd9e349017e3c4ca8ddc92c787ac564f9",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4495831008684933,
+              0,
+              -102.01741749627482
+            ],
+            [
+              0,
+              0.4495831008684933,
+              -89.29447209611817
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.017871080386155917
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -252,7 +252,7 @@ const cultivate = Social.query(
 ok(cultivate && cultivate.label === '与沈青梧一起修炼' &&
   !cultivate.label.includes('双修'),
 '共同修炼使用审核安全且带人物名的文案');
-ok(SocialContent.SHARED_INTERACTIONS.length === 10 &&
+ok(SocialContent.SHARED_INTERACTIONS.length === 15 &&
   Social.query(withPersonAffection(fixture(1), 60), 'npc-1')
     .interactions.filter(function (entry) {
       return SocialContent.SHARED_INTERACTIONS.some(function (shared) {
@@ -262,7 +262,7 @@ ok(SocialContent.SHARED_INTERACTIONS.length === 10 &&
   SocialContent.get('repayKindness') &&
   SocialContent.get('confess') &&
   SocialContent.get('formPartnership'),
-'共享互动池扩至 10（含报恩/表白/结契），好感足够时基础项仍可用');
+'互动池含种族与化魔条件项，好感足够时基础互动仍可用');
 ok(SocialContent.get('talk').requiredAffection === 0 &&
   SocialContent.get('gift').requiredAffection === 10,
 '通用互动声明好感解锁阈值');

@@ -1,0 +1,2316 @@
+{
+  "revision": "native-style-v7",
+  "canvas": [
+    360,
+    360
+  ],
+  "gameDisplay": [
+    300,
+    300
+  ],
+  "layerOrder": [
+    "hair_hou",
+    "cloth",
+    "native face",
+    "native mouth",
+    "native nose",
+    "native eyes",
+    "hair_qian",
+    "deco"
+  ],
+  "normalization": "Positive uniform scale and translation to the broadly accepted V6 whole-layer alpha template. No anisotropic stretch, face/ear clipping or creative pixel filtering.",
+  "sets": [
+    {
+      "id": "girl-taixuan",
+      "name": "霜衡",
+      "sect": "太玄剑宗",
+      "gender": "girl",
+      "eye": 2,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 67,
+          "290": 67,
+          "300": 72
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "girl-taixuan/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4761655828239383,
+              0.0,
+              -119.62492864487227
+            ],
+            [
+              0.0,
+              0.4761655828239383,
+              -118.89966863771299
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.8992622278896074,
+            "alignedIoU": 0.9232126276694522,
+            "scale": 0.9951000000000004,
+            "offset600": [
+              0.45,
+              1.2
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                63.14842578710645,
+                63.49946455343757
+              ],
+              [
+                1191.7525332132402,
+                63.27831569466336
+              ],
+              [
+                61.5888765294772,
+                1191.5279199110123
+              ],
+              [
+                1191.922695035461,
+                1190.314657210402
+              ]
+            ],
+            "residual600": [
+              0.31834867686046475,
+              0.2615481964621132,
+              0.6071828847855644,
+              0.5889163538137742
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1133,
+              121,
+              1251
+            ],
+            [
+              1133,
+              1131,
+              1251,
+              1249
+            ]
+          ],
+          "rawSource": "girl-taixuan/sources/hair_hou-generated.png",
+          "runtime": "girl-taixuan/layers/hair_hou.png",
+          "sha256": "9e582bb355bfec1418f315581e337e470e65743bc512374d48c7bfb04f6b7eb8",
+          "sourceSha256": "380bab4b348c6de91486c22e0a304e9b084379baa58db89bc48a60eb1bb9ba05"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 158,
+            "inliers": 103,
+            "scale": 0.9239159195623938,
+            "offset720": [
+              30.35184326008978,
+              72.01420907635644
+            ],
+            "medianResidual720": 1.7817985694104783,
+            "maxResidual720": 6.13970023843938,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "girl-taixuan/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3589998369951685,
+              0.0,
+              -45.22760991117317
+            ],
+            [
+              0.0,
+              0.3589998369951685,
+              35.960420591772866
+            ]
+          ],
+          "rawSource": "girl-taixuan/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            162,
+            1254,
+            1089
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "girl-taixuan/layers/cloth.png",
+          "sha256": "4ff96e82c15677cb9fc8e57eb9adce26f3c5db1a557baed080ec13b129897f5f",
+          "sourceSha256": "ac4de8712f474b7f2a07f4766bb38c7aa5ad111546b52dc73a9b1787a8534a75"
+        },
+        "hair_qian": {
+          "source": "girl-taixuan/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47876580980756217,
+              0.0,
+              -119.49151604707441
+            ],
+            [
+              0.0,
+              0.47876580980756217,
+              -119.93398648857584
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.8840053275214917,
+            "alignedIoU": 0.8840053275214917,
+            "scale": 1.0,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                61.70867539383182,
+                62.95029953405813
+              ],
+              [
+                1189.7306797020485,
+                62.42085661080075
+              ],
+              [
+                61.165173443602114,
+                1190.2492533884677
+              ],
+              [
+                1189.5918264379416,
+                1190.2727043390514
+              ]
+            ],
+            "residual600": [
+              0.2110942227931744,
+              0.12120865048274582,
+              0.22381664850750543,
+              0.08467262807615665
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1131,
+              3,
+              1249,
+              121
+            ],
+            [
+              2,
+              1131,
+              120,
+              1249
+            ],
+            [
+              1131,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "rawSource": "girl-taixuan/sources/hair_qian-generated.png",
+          "runtime": "girl-taixuan/layers/hair_qian.png",
+          "sha256": "5ce2646d287748f15ced5d9b978ec592ee1cf1fb5f2cd20cc7614e3567810104",
+          "sourceSha256": "d43cbd0328f4e34c8149ab1509175f9081d405617209b9adea6113455d6d93da"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-baicao",
+      "name": "蘅露",
+      "sect": "百草谷",
+      "gender": "girl",
+      "eye": 1,
+      "mouth": 2,
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 66,
+          "290": 69,
+          "300": 78
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "girl-baicao/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4793307062914744,
+              0.0,
+              -120.58088201845035
+            ],
+            [
+              0.0,
+              0.4793307062914744,
+              -120.38795334965161
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.9617053590800607,
+            "alignedIoU": 0.9617053590800607,
+            "scale": 1.0,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                63.54698263984569,
+                63.67897492422155
+              ],
+              [
+                1190.691937765205,
+                63.615558698727014
+              ],
+              [
+                63.55046826222685,
+                1189.7239854318418
+              ],
+              [
+                1190.548826040555,
+                1189.709711846318
+              ]
+            ],
+            "residual600": [
+              0.18144719603338105,
+              0.18662314814284198,
+              0.1668201338774896,
+              0.1503846179479896
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              123
+            ],
+            [
+              5,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "rawSource": "girl-baicao/sources/hair_hou-generated.png",
+          "runtime": "girl-baicao/layers/hair_hou.png",
+          "sha256": "a59bc9e254e1dc204478f3f6f71f41953667f9fdfcc60288a213a51ee15a2af1",
+          "sourceSha256": "10d4ce0a978cd38af6650530a8730b170cb6b7c704a9b6ae315adbe4996ef8e4"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 168,
+            "inliers": 117,
+            "scale": 0.8023000447178074,
+            "offset720": [
+              69.27447546484166,
+              153.9355569544296
+            ],
+            "medianResidual720": 1.5079888032247861,
+            "maxResidual720": 4.490676140276394,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "girl-baicao/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3134156867731502,
+              0.0,
+              -18.12639815953198
+            ],
+            [
+              0.0,
+              0.3134156867731502,
+              76.89715492399787
+            ]
+          ],
+          "rawSource": "girl-baicao/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            170,
+            1254,
+            1092
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "girl-baicao/layers/cloth.png",
+          "sha256": "ecdafb5e6b65988caba83f2c869756b17b49c6b936a4fddd8dbfa2a08f5a6af1",
+          "sourceSha256": "baabe9b9ffa9f2f69598ddb750117e7415665b27e8fd94e612f64d213b7e4b16"
+        },
+        "hair_qian": {
+          "source": "girl-baicao/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4784095676451912,
+              0.0,
+              -119.91490124285527
+            ],
+            [
+              0.0,
+              0.4784095676451912,
+              -120.129204357501
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.951319497822188,
+            "alignedIoU": 0.951319497822188,
+            "scale": 1.0,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.74613475854171,
+                64.081694979958
+              ],
+              [
+                1191.4221613650727,
+                62.641879081525175
+              ],
+              [
+                61.54856653829696,
+                1191.5697475395807
+              ],
+              [
+                1191.8826631509558,
+                1191.098000439464
+              ]
+            ],
+            "residual600": [
+              0.5381288558520876,
+              0.1764729845983481,
+              0.4747921089421953,
+              0.4169828603153391
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              3,
+              1133,
+              121,
+              1251
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "rawSource": "girl-baicao/sources/hair_qian-generated.png",
+          "runtime": "girl-baicao/layers/hair_qian.png",
+          "sha256": "16f418d50672b8f39724febc270a1b0123bb59c1ae3b59bb4ab3f6d6827e1595",
+          "sourceSha256": "e4d43c369418254074c3fa430070e2d47b471f3ed6d541e392c847995b18b27a"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-tiangong",
+      "name": "照微",
+      "sect": "天工阁",
+      "gender": "girl",
+      "eye": 2,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 71,
+        "skinWidth": {
+          "280": 64,
+          "290": 69,
+          "300": 77
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "girl-tiangong/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4752403371969012,
+              0.0,
+              -118.45755550433425
+            ],
+            [
+              0.0,
+              0.4752403371969012,
+              -118.33899190655713
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.9154169166166767,
+            "alignedIoU": 0.9284483632309719,
+            "scale": 0.9929000000000002,
+            "offset600": [
+              1.55,
+              1.55
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.79872058487548,
+                62.80351839159241
+              ],
+              [
+                1191.0704524033931,
+                62.641611687087654
+              ],
+              [
+                62.03281397544853,
+                1190.6605288007554
+              ],
+              [
+                1191.272023233301,
+                1190.0704259438528
+              ]
+            ],
+            "residual600": [
+              0.1791950392615711,
+              0.12694924343906805,
+              0.31640638859840203,
+              0.32891517267515274
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "rawSource": "girl-tiangong/sources/hair_hou-generated.png",
+          "runtime": "girl-tiangong/layers/hair_hou.png",
+          "sha256": "4760a7c0942a92b5265a82af35bddac2d47c94b83a8e606e52794052d9c043fc",
+          "sourceSha256": "0c287356a431125d11a117f5785913070fa56b9f841b2892b27ec725c81c276a"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 194,
+            "inliers": 128,
+            "scale": 0.917267460368264,
+            "offset720": [
+              29.700022109656516,
+              74.77134611749233
+            ],
+            "medianResidual720": 1.8409565379523545,
+            "maxResidual720": 5.380208036855203,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "girl-tiangong/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.35106710866555674,
+              0.0,
+              -40.29257337793782
+            ],
+            [
+              0.0,
+              0.35106710866555674,
+              37.31674129788934
+            ]
+          ],
+          "rawSource": "girl-tiangong/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            156,
+            1254,
+            1097
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "girl-tiangong/layers/cloth.png",
+          "sha256": "8abc0e0620109a434e69cc9fe9aaacb8dc7ca54589d21dad9a1d90110255fbac",
+          "sourceSha256": "a2755c9bccb26b6b98728222d1db96b76951df9c6a30bcd74d300a1d3231e7dc"
+        },
+        "hair_qian": {
+          "source": "girl-tiangong/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.42691674475476427,
+              0.0,
+              -89.92028496396533
+            ],
+            [
+              0.0,
+              0.42691674475476427,
+              -113.12229475907695
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.6690371479367456,
+            "alignedIoU": 0.8572267920094007,
+            "scale": 0.8930000000000003,
+            "offset600": [
+              30.0,
+              6.95
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                63.457793482528466,
+                63.090694935217904
+              ],
+              [
+                1191.7801272839254,
+                62.497433791829195
+              ],
+              [
+                61.93000194439043,
+                1192.9121135524013
+              ],
+              [
+                1192.1764705882354,
+                1192.2684080625256
+              ]
+            ],
+            "residual600": [
+              0.4341411566986627,
+              0.2559108856276709,
+              0.37212926608378777,
+              0.09870342953840182
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              123,
+              122
+            ],
+            [
+              1133,
+              3,
+              1251,
+              122
+            ],
+            [
+              3,
+              1134,
+              121,
+              1252
+            ],
+            [
+              1133,
+              1133,
+              1251,
+              1251
+            ]
+          ],
+          "rawSource": "girl-tiangong/sources/hair_qian-generated.png",
+          "runtime": "girl-tiangong/layers/hair_qian.png",
+          "sha256": "7aaed7e1f4d4010d450b405df90369860b2d60bb7ad79dfa69e880df8e80aad5",
+          "sourceSha256": "ebc121957bfb8dc087ae416a726ee497ddf25e7d1bc0d5aa01da22e457dede0d"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-lingshou",
+      "name": "朔风",
+      "sect": "灵兽山",
+      "gender": "girl",
+      "eye": 1,
+      "mouth": 2,
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 67,
+          "290": 69,
+          "300": 77
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "girl-lingshou/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.41478790361554563,
+              0.0,
+              -93.111902047422
+            ],
+            [
+              0.0,
+              0.41478790361554563,
+              -90.59985600213109
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.6919431279620853,
+            "alignedIoU": 0.919773519163763,
+            "scale": 0.8676000000000004,
+            "offset600": [
+              26.7,
+              29.3
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.529613537617195,
+                62.84930253830323
+              ],
+              [
+                1192.01261682243,
+                62.69252336448598
+              ],
+              [
+                61.540640966093825,
+                1192.2275894101253
+              ],
+              [
+                1192.1089036055923,
+                1191.270542065244
+              ]
+            ],
+            "residual600": [
+              0.19727703820856857,
+              0.13465088285175797,
+              0.37594826641807166,
+              0.383835208315456
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              122,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              2,
+              1133,
+              121,
+              1251
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "rawSource": "girl-lingshou/sources/hair_hou-generated.png",
+          "runtime": "girl-lingshou/layers/hair_hou.png",
+          "sha256": "e5a224a7b2c019de52148ffea3903b1652d445f6a6f362eadcc47d856e4d75e9",
+          "sourceSha256": "66cd89831aebf5e537ed8d5fb412ee37a261149e95ad949f554c46e9d8de7672"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 151,
+            "inliers": 66,
+            "scale": 0.9218166708329851,
+            "offset720": [
+              34.54063760728026,
+              61.18470162546001
+            ],
+            "medianResidual720": 2.6276025339283136,
+            "maxResidual720": 6.548275197031726,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "girl-lingshou/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3530495259139698,
+              0.0,
+              -39.0032258185273
+            ],
+            [
+              0.0,
+              0.3530495259139698,
+              30.409549620144503
+            ]
+          ],
+          "rawSource": "girl-lingshou/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            158,
+            1254,
+            1099
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "girl-lingshou/layers/cloth.png",
+          "sha256": "384ef86d98708fbaabbb19f4146580e4f54cc75d6ce232bfe45d6fb7026a0649",
+          "sourceSha256": "a9ae05cf9cd7676e74657f878e501dbbe7aa88f5bf8efb52af24b2ecae3db68f"
+        },
+        "hair_qian": {
+          "source": "girl-lingshou/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3617789099264482,
+              0.0,
+              -49.23867365187918
+            ],
+            [
+              0.0,
+              0.3617789099264482,
+              -111.75415407739719
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.4770664704439539,
+            "alignedIoU": 0.8646412779917273,
+            "scale": 0.7560000000000002,
+            "offset600": [
+              70.75,
+              8.25
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.68838068838069,
+                63.141372141372145
+              ],
+              [
+                1191.1496044114122,
+                62.65859506113642
+              ],
+              [
+                62.23358174196553,
+                1191.2547741034
+              ],
+              [
+                1191.4120639534883,
+                1190.6000484496124
+              ]
+            ],
+            "residual600": [
+              0.21087240222269385,
+              0.03800635766862748,
+              0.21270712971835254,
+              0.29679274918150045
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "rawSource": "girl-lingshou/sources/hair_qian-generated.png",
+          "runtime": "girl-lingshou/layers/hair_qian.png",
+          "sha256": "094f6d6ebf4de294c0f2190a63593c44bb9c179dbd1026909eaa8d7acd6301db",
+          "sourceSha256": "fb9e9b4a530ea55828472e7954f55878c6216a65e0a4af2409f21a2940496f8e"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-qingyin",
+      "name": "月弦",
+      "sect": "清音宫",
+      "gender": "girl",
+      "eye": 2,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 78,
+        "skinWidth": {
+          "280": 69,
+          "290": 71,
+          "300": 78
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "girl-qingyin/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.42081524044551544,
+              0.0,
+              -88.71545381609812
+            ],
+            [
+              0.0,
+              0.42081524044551544,
+              -97.04592269030567
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.7013664413752572,
+            "alignedIoU": 0.947144651657165,
+            "scale": 0.8794000000000002,
+            "offset600": [
+              31.25,
+              22.8
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.46912218791354,
+                62.78253198059109
+              ],
+              [
+                1191.3309811063054,
+                62.471887093102666
+              ],
+              [
+                62.15111213024536,
+                1190.5349690437972
+              ],
+              [
+                1191.4242640075972,
+                1190.4499050332383
+              ]
+            ],
+            "residual600": [
+              0.22848950641156623,
+              0.1399523309474925,
+              0.2521779179136039,
+              0.2335834445033359
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1132,
+              3,
+              1250,
+              121
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "rawSource": "girl-qingyin/sources/hair_hou-generated.png",
+          "runtime": "girl-qingyin/layers/hair_hou.png",
+          "sha256": "4915df90b50cfe1b6e156b143a6f949f0e31a249ef7f569965cf85c5844cdce8",
+          "sourceSha256": "ba25e551de66f46fbfaac04856c0e3c04b92d59638aa2a35227a5b61ba672117"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 181,
+            "inliers": 119,
+            "scale": 0.8960125037851197,
+            "offset720": [
+              38.22732442803951,
+              97.27112509620922
+            ],
+            "medianResidual720": 1.6412310879796157,
+            "maxResidual720": 5.712847746973498,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "girl-qingyin/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3517051514232178,
+              0.0,
+              -40.21114333487211
+            ],
+            [
+              0.0,
+              0.3517051514232178,
+              48.39722243831336
+            ]
+          ],
+          "rawSource": "girl-qingyin/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            169,
+            1254,
+            1087
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "girl-qingyin/layers/cloth.png",
+          "sha256": "df2492bc1519d1853ac0cd8983ac8b73e92eb07e11f6ab16daaaf21908c2a19f",
+          "sourceSha256": "d610dcb61740a1fa4151958288efc045bc6858d8ce072c5e79b18d5a6d9938d7"
+        },
+        "hair_qian": {
+          "source": "girl-qingyin/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.44042486621474686,
+              0.0,
+              -97.70080030010618
+            ],
+            [
+              0.0,
+              0.44042486621474686,
+              -114.57321965488518
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.7052534183201398,
+            "alignedIoU": 0.9013149655604258,
+            "scale": 0.9206000000000004,
+            "offset600": [
+              22.2,
+              5.2
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.00509525919362,
+                62.72995126273815
+              ],
+              [
+                1191.6882016036654,
+                62.427491408934706
+              ],
+              [
+                62.18886588451806,
+                1190.7214170692432
+              ],
+              [
+                1191.522132317944,
+                1190.3667301285102
+              ]
+            ],
+            "residual600": [
+              0.3438018715643697,
+              0.2506810705078112,
+              0.1722928990416947,
+              0.3058808936129745
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1133,
+              3,
+              1251,
+              121
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1132,
+              1131,
+              1251,
+              1249
+            ]
+          ],
+          "rawSource": "girl-qingyin/sources/hair_qian-generated.png",
+          "runtime": "girl-qingyin/layers/hair_qian.png",
+          "sha256": "a2342166d896cefa0e538dc14d18297a9c3313f6a4ed17582d115e3642cb1cf2",
+          "sourceSha256": "b4764b189f22d4798fc1de52c68e970349092eb652df40381869a999627574f0"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-taixuan",
+      "name": "凌铮",
+      "sect": "太玄剑宗",
+      "gender": "boy",
+      "eye": 4,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 47,
+        "skinWidth": {
+          "300": 71,
+          "310": 55,
+          "320": 42
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "boy-taixuan/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47850008418931345,
+              0.0,
+              -119.97577679742452
+            ],
+            [
+              0.0,
+              0.47850008418931345,
+              -120.06495091661135
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.9531314464889843,
+            "alignedIoU": 0.9531314464889843,
+            "scale": 1.0,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.471555860178206,
+                63.54786383367603
+              ],
+              [
+                1191.736143455985,
+                63.22356776897997
+              ],
+              [
+                61.713488372093025,
+                1191.0616279069768
+              ],
+              [
+                1191.712868892114,
+                1190.5464441219158
+              ]
+            ],
+            "residual600": [
+              0.3526460229599448,
+              0.32879311954197565,
+              0.467891537742932,
+              0.46677858244835624
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              5,
+              121,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "rawSource": "boy-taixuan/sources/hair_hou-generated.png",
+          "runtime": "boy-taixuan/layers/hair_hou.png",
+          "sha256": "d48c713419097bb7d0db313f1f6e5216e1d5502076e5d62a10360663c630ea1c",
+          "sourceSha256": "8008562e46f4d1a04e4a0ca0ac76ec9086b47682312ebcfa45991c69d83e8284"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 128,
+            "inliers": 52,
+            "scale": 0.803028614098326,
+            "offset720": [
+              63.37793905973811,
+              135.22972642637882
+            ],
+            "medianResidual720": 1.7121747641167593,
+            "maxResidual720": 5.481951396767251,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "boy-taixuan/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.30793896849623403,
+              0.0,
+              -16.95909029275704
+            ],
+            [
+              0.0,
+              0.30793896849623403,
+              67.54417567084421
+            ]
+          ],
+          "rawSource": "boy-taixuan/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            159,
+            1254,
+            1099
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "boy-taixuan/layers/cloth.png",
+          "sha256": "c88aba616df631586fc4197da61f40e46d0c665fa74a31ffe284dd808425aafa",
+          "sourceSha256": "675371764c69286de440b2cfe5c14bdaf19011fb582b3a867449181fe786ef58"
+        },
+        "hair_qian": {
+          "source": "boy-taixuan/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4165949269002577,
+              0.0,
+              -83.48797166921513
+            ],
+            [
+              0.0,
+              0.4165949269002577,
+              -162.87270199530738
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.3255075531607813,
+            "alignedIoU": 0.9139958125301981,
+            "scale": 0.8715000000000002,
+            "offset600": [
+              36.0,
+              -43.5
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                61.71437965804472,
+                61.81630863656291
+              ],
+              [
+                1191.3844398813599,
+                61.30161989504905
+              ],
+              [
+                60.734446477584626,
+                1190.7003659652332
+              ],
+              [
+                1191.60263653484,
+                1190.5108286252355
+              ]
+            ],
+            "residual600": [
+              0.28335720690668975,
+              0.09662759024522143,
+              0.3933327550342183,
+              0.2755566218730216
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              3,
+              121,
+              121
+            ],
+            [
+              1132,
+              2,
+              1250,
+              120
+            ],
+            [
+              2,
+              1132,
+              120,
+              1250
+            ],
+            [
+              1133,
+              1131,
+              1251,
+              1250
+            ]
+          ],
+          "rawSource": "boy-taixuan/sources/hair_qian-generated.png",
+          "runtime": "boy-taixuan/layers/hair_qian.png",
+          "sha256": "00dec73a67011791c89a4b3c5d0b8c862357438db47312a7e29259dd6505c1ec",
+          "sourceSha256": "ef4ea3407a0272c171be41f49262258a63480e5c1d0ee1d6c8ce543396ba5628"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-baicao",
+      "name": "知蘅",
+      "sect": "百草谷",
+      "gender": "boy",
+      "eye": 2,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 49,
+        "skinWidth": {
+          "300": 75,
+          "310": 63,
+          "320": 48
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "boy-baicao/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4786951525785241,
+              0.0,
+              -120.06221599139685
+            ],
+            [
+              0.0,
+              0.4786951525785241,
+              -119.91623066498707
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.941621803499327,
+            "alignedIoU": 0.941621803499327,
+            "scale": 1.0,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.267571234735414,
+                62.99728629579376
+              ],
+              [
+                1191.5151937552273,
+                63.00083635349875
+              ],
+              [
+                62.327554014403844,
+                1190.0970925580154
+              ],
+              [
+                1191.2241662110443,
+                1190.0194095133952
+              ]
+            ],
+            "residual600": [
+              0.35038305066897235,
+              0.3935128391389834,
+              0.3173887180544011,
+              0.31095872700361643
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1131,
+              121,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "rawSource": "boy-baicao/sources/hair_hou-generated.png",
+          "runtime": "boy-baicao/layers/hair_hou.png",
+          "sha256": "9f4ce2b261e53a18922283ea865a055d2628ccacf4f3eed636a37ce458b36299",
+          "sourceSha256": "61d128ab8138ca544d7ba4be30e2dd0b833e2d8cfd1a255948c6df0e0195393c"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 197,
+            "inliers": 122,
+            "scale": 0.8768430685129898,
+            "offset720": [
+              40.57499036990582,
+              100.49968483246704
+            ],
+            "medianResidual720": 1.8112536907127699,
+            "maxResidual720": 7.481328713188799,
+            "method": "shared visible art features versus full master; uniform scale and translation",
+            "nativeNecklineTranslationY": 7
+          },
+          "source": "boy-baicao/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.33666888813616774,
+              0.0,
+              -32.97214534408603
+            ],
+            [
+              0.0,
+              0.33666888813616774,
+              57.14180260169203
+            ]
+          ],
+          "rawSource": "boy-baicao/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            158,
+            1254,
+            1096
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "boy-baicao/layers/cloth.png",
+          "sha256": "7ee2c76d7c88d1f7f797bb0f5c778c741646e699c5d48e326d7ecd22af988c0d",
+          "sourceSha256": "224352b17b29e75f0d45bc95f59795715b745bcfd17b8a40456e66d95f0c0a1e"
+        },
+        "hair_qian": {
+          "source": "boy-baicao/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3242814022130018,
+              0.0,
+              -23.388911583594616
+            ],
+            [
+              0.0,
+              0.3242814022130018,
+              -87.63831983110164
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.43503816793893124,
+            "alignedIoU": 0.9363130320890635,
+            "scale": 0.6777000000000002,
+            "offset600": [
+              96.65,
+              32.2
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.61072261072261,
+                62.43799533799534
+              ],
+              [
+                1191.464852071006,
+                62.504852071005914
+              ],
+              [
+                62.472054197919185,
+                1190.565932736511
+              ],
+              [
+                1191.7542372881355,
+                1190.3187936191425
+              ]
+            ],
+            "residual600": [
+              0.1513498094676545,
+              0.1598175964492801,
+              0.1795181121527167,
+              0.27648005694388145
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              3,
+              122,
+              121
+            ],
+            [
+              1132,
+              3,
+              1250,
+              122
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1133,
+              1131,
+              1251,
+              1249
+            ]
+          ],
+          "rawSource": "boy-baicao/sources/hair_qian-generated.png",
+          "runtime": "boy-baicao/layers/hair_qian.png",
+          "sha256": "06e605805877f9cb9c1d2d09474e47b4acce8dbc75c38f265fb44fa79e0d0422",
+          "sourceSha256": "1a471f424da8e6e3e1afc2835cbdce541efb2d1f7e30a562056919146ebbeccc"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-tiangong",
+      "name": "闻枢",
+      "sect": "天工阁",
+      "gender": "boy",
+      "eye": 1,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 47,
+        "skinWidth": {
+          "300": 77,
+          "310": 61,
+          "320": 46
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "boy-tiangong/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.33958008867590334,
+              0.0,
+              -37.539788366730235
+            ],
+            [
+              0.0,
+              0.33958008867590334,
+              -104.88140753393603
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.4493366660257643,
+            "alignedIoU": 0.9201419698314108,
+            "scale": 0.7100000000000002,
+            "offset600": [
+              82.3,
+              15.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.369127516778526,
+                62.39980824544583
+              ],
+              [
+                1190.8488633524855,
+                61.90182363227579
+              ],
+              [
+                62.58598562628337,
+                1191.9014373716632
+              ],
+              [
+                1191.2898781134074,
+                1191.3810280869104
+              ]
+            ],
+            "residual600": [
+              0.056891083496988924,
+              0.31088079101293187,
+              0.2813232845413527,
+              0.017212126456798253
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              3,
+              121,
+              121
+            ],
+            [
+              1132,
+              3,
+              1250,
+              121
+            ],
+            [
+              4,
+              1133,
+              122,
+              1251
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "rawSource": "boy-tiangong/sources/hair_hou-generated.png",
+          "runtime": "boy-tiangong/layers/hair_hou.png",
+          "sha256": "c8eb28b57ca58e37393f52bda40756948f67f7e041e440ce899260b7e1e88f7e",
+          "sourceSha256": "8d63a2588ea185d250939c4be6d49724ce6a3aff3d94602e43137061e6b866f3"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 109,
+            "inliers": 76,
+            "scale": 0.968246843530648,
+            "offset720": [
+              6.445961180670604,
+              20.050910011351277
+            ],
+            "medianResidual720": 1.5525864748262581,
+            "maxResidual720": 5.575731721934682,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "boy-tiangong/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.37053631979899837,
+              0.0,
+              -54.95781120804452
+            ],
+            [
+              0.0,
+              0.37053631979899837,
+              9.926231335788735
+            ]
+          ],
+          "rawSource": "boy-tiangong/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            157,
+            1254,
+            1098
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "boy-tiangong/layers/cloth.png",
+          "sha256": "9c14e66f6f845f351864bb6773201af8de6c51154cdbfc403e30a95cdecc91d8",
+          "sourceSha256": "37b5fd06ddbb2e95405f00386bfe0be2c4fe23d565a596f14a17bb717a417d9a"
+        },
+        "hair_qian": {
+          "source": "boy-tiangong/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.43367430088453235,
+              0.0,
+              -93.23698742235275
+            ],
+            [
+              0.0,
+              0.43367430088453235,
+              -107.68319410484726
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.7591328783621035,
+            "alignedIoU": 0.8995492594977463,
+            "scale": 0.9064000000000003,
+            "offset600": [
+              26.8,
+              12.5
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.9485950773252,
+                64.16227401437595
+              ],
+              [
+                1191.6167759439295,
+                62.858467103775716
+              ],
+              [
+                61.85431818181818,
+                1191.604090909091
+              ],
+              [
+                1191.9787735849056,
+                1191.1221698113206
+              ]
+            ],
+            "residual600": [
+              0.5028397917714938,
+              0.16023395533238044,
+              0.4515186746891988,
+              0.40439727151915933
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1133,
+              121,
+              1251
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "rawSource": "boy-tiangong/sources/hair_qian-generated.png",
+          "runtime": "boy-tiangong/layers/hair_qian.png",
+          "sha256": "f13364bfaaeb39c624ff355d1bc8e715f41c9b50b088d61404d5f7c74bc46433",
+          "sourceSha256": "6bb1896c7cd0683edcc899dcc37e62ed38adceea4c5b6570d67b923452fb192f"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-lingshou",
+      "name": "归岫",
+      "sect": "灵兽山",
+      "gender": "boy",
+      "eye": 5,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 48,
+        "skinWidth": {
+          "300": 73,
+          "310": 61,
+          "320": 49
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "boy-lingshou/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47876006996672804,
+              0.0,
+              -120.3373216946489
+            ],
+            [
+              0.0,
+              0.47876006996672804,
+              -120.1437846199863
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.9634088010204082,
+            "alignedIoU": 0.9634088010204082,
+            "scale": 1.0,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.853808894760014,
+                63.84169969176574
+              ],
+              [
+                1191.9257155838254,
+                63.367560199909136
+              ],
+              [
+                62.59734413684448,
+                1190.4625253207291
+              ],
+              [
+                1191.9161199625116,
+                1190.0042174320524
+              ]
+            ],
+            "residual600": [
+              0.487377064017006,
+              0.36499014392157725,
+              0.41800758661170845,
+              0.5165838638764504
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1133,
+              1131,
+              1251,
+              1249
+            ]
+          ],
+          "rawSource": "boy-lingshou/sources/hair_hou-generated.png",
+          "runtime": "boy-lingshou/layers/hair_hou.png",
+          "sha256": "8e7a033619b4c1fb612f96b7da4222e23c97b37aef873496bef797ad4487cd0e",
+          "sourceSha256": "b491c6b21d0d026bf5649b2f7877d306e8b82c5fd233755625b7712dfe504d84"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 242,
+            "inliers": 145,
+            "scale": 0.8888362768541703,
+            "offset720": [
+              29.608482306901337,
+              86.49249563241035
+            ],
+            "medianResidual720": 2.4401021588554337,
+            "maxResidual720": 6.930717702706813,
+            "method": "shared visible art features versus full master; uniform scale and translation",
+            "nativeNecklineTranslationY": 16
+          },
+          "source": "boy-lingshou/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3483593620576838,
+              0.0,
+              -43.844273624252466
+            ],
+            [
+              0.0,
+              0.3483593620576838,
+              58.991471103421325
+            ]
+          ],
+          "rawSource": "boy-lingshou/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            168,
+            1254,
+            1088
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "boy-lingshou/layers/cloth.png",
+          "sha256": "cb868bc01dff3b8f61a5be08b7b93a6189163d17354a22539b6e1d72db8ec525",
+          "sourceSha256": "6e549722fc33f052ab14d8a45ce01fe36b484ff31e9ae7e2092114d538f4bbb8"
+        },
+        "hair_qian": {
+          "source": "boy-lingshou/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3622746393019154,
+              0.0,
+              -57.31152853733796
+            ],
+            [
+              0.0,
+              0.3622746393019154,
+              -103.77689147651796
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.5074556213017751,
+            "alignedIoU": 0.8828474576271187,
+            "scale": 0.7565000000000003,
+            "offset600": [
+              63.0,
+              16.25
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                63.2696,
+                62.9776
+              ],
+              [
+                1191.435584486032,
+                62.90724165988609
+              ],
+              [
+                63.297600417318726,
+                1190.140584246218
+              ],
+              [
+                1191.2706102783725,
+                1190.105192719486
+              ]
+            ],
+            "residual600": [
+              0.16733166906551886,
+              0.17122710337047087,
+              0.13979420848431992,
+              0.13299799490395156
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "rawSource": "boy-lingshou/sources/hair_qian-generated.png",
+          "runtime": "boy-lingshou/layers/hair_qian.png",
+          "sha256": "92767b7efaadeeda4a8e7c81afa67448e7437036186e530ece4a93a3955dd6a6",
+          "sourceSha256": "453f71f97df8255dccead44318d4cc889ef204046ea028f653a7fa817c6595ef"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-qingyin",
+      "name": "疏弦",
+      "sect": "清音宫",
+      "gender": "boy",
+      "eye": 3,
+      "mouth": 1,
+      "neck": {
+        "centerSkinBelowChin": 50,
+        "skinWidth": {
+          "300": 75,
+          "310": 67,
+          "320": 52
+        }
+      },
+      "parts": {
+        "hair_hou": {
+          "source": "boy-qingyin/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4771067158845786,
+              0.0,
+              -119.985782501823
+            ],
+            [
+              0.0,
+              0.4771067158845786,
+              -119.90141531434908
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.9614431444873495,
+            "alignedIoU": 0.9647862851847562,
+            "scale": 0.9975,
+            "offset600": [
+              0.0,
+              0.0
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.46872898453262,
+                63.03519390271239
+              ],
+              [
+                1191.9811802973977,
+                62.719795539033456
+              ],
+              [
+                62.19190751445087,
+                1191.4850867052023
+              ],
+              [
+                1192.1116552399608,
+                1190.8060724779627
+              ]
+            ],
+            "residual600": [
+              0.27068091801046873,
+              0.17229139848890224,
+              0.23945224409354027,
+              0.39291306847756763
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              122,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1132,
+              121,
+              1251
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "rawSource": "boy-qingyin/sources/hair_hou-generated.png",
+          "runtime": "boy-qingyin/layers/hair_hou.png",
+          "sha256": "874048d3ada0416e30cce3273bc637a35ab844818b11e3ac9fdeb5dbfbe4ca55",
+          "sourceSha256": "993764b92a6ac61954ff156affbca34bc0a44a6b9dfb767dc5d9c8c1e8c108c3"
+        },
+        "cloth": {
+          "registration": {
+            "goodMatches": 160,
+            "inliers": 133,
+            "scale": 0.9973477625523782,
+            "offset720": [
+              0.662029451217967,
+              2.1923300097880656
+            ],
+            "medianResidual720": 0.7389110395932319,
+            "maxResidual720": 4.789142425350633,
+            "method": "shared visible art features versus full master; uniform scale and translation"
+          },
+          "source": "boy-qingyin/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.38271664884784795,
+              0.0,
+              -60.54028307251737
+            ],
+            [
+              0.0,
+              0.38271664884784795,
+              0.7897768869395776
+            ]
+          ],
+          "rawSource": "boy-qingyin/sources/cloth-board.png",
+          "fixedCanvasCropSourceBox": [
+            0,
+            155,
+            1254,
+            1094
+          ],
+          "reusedFrom": "V5 low-neck cloth, byte-identical",
+          "runtime": "boy-qingyin/layers/cloth.png",
+          "sha256": "f81d94bd5e63e538ec61526ff98617ee37fe26e6eb6ed03e4e2fb798754e0821",
+          "sourceSha256": "65fb3d243de9fe6ac5fdb950115ea6eef4847950f22e616a1ad66d91d67be9b5"
+        },
+        "hair_qian": {
+          "source": "boy-qingyin/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.40425963648537355,
+              0.0,
+              -78.71595826401173
+            ],
+            [
+              0.0,
+              0.40425963648537355,
+              -121.17395508583814
+            ]
+          ],
+          "registration": {
+            "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+            "initialIoU": 0.6257003433941803,
+            "alignedIoU": 0.8787231368606259,
+            "scale": 0.8450000000000002,
+            "offset600": [
+              41.25,
+              -1.25
+            ]
+          },
+          "markers": {
+            "centers": [
+              [
+                62.92732251948599,
+                62.58563303138825
+              ],
+              [
+                1191.2498362087792,
+                62.40729416903254
+              ],
+              [
+                62.36418948283355,
+                1191.3111690569317
+              ],
+              [
+                1191.4108229988726,
+                1191.2324689966179
+              ]
+            ],
+            "residual600": [
+              0.14902117215961502,
+              0.0728084581897705,
+              0.12733016770275785,
+              0.028762309709329758
+            ],
+            "uniformOnly": true
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              3,
+              1250,
+              121
+            ],
+            [
+              3,
+              1132,
+              121,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "rawSource": "boy-qingyin/sources/hair_qian-generated.png",
+          "runtime": "boy-qingyin/layers/hair_qian.png",
+          "sha256": "cdcd6d28811b2972278131a6740ef9238e3d7f2855376eefe249e1dc8abfcfc8",
+          "sourceSha256": "09f91578e324ec88fbabebd0fdb6addf12e354cd163b7818e8e8065c1d24127c"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    }
+  ]
+}

@@ -875,7 +875,7 @@
       requireFunction(baseRules, key, 'Stage 2 rules');
     });
 
-    function start(state, key, nowMs) {
+    function start(state, key, nowMs, options) {
       const descriptor = parseCombatKey(key);
       if (typeof key === 'string' &&
           key.indexOf('combat:') === 0 &&
@@ -885,7 +885,7 @@
       if (!descriptor) {
         let started;
         try {
-          started = baseRules.start(state, key, nowMs);
+          started = baseRules.start(state, key, nowMs, options);
         } catch (error) {
           return startFailure('invalid_action', state);
         }
@@ -1807,7 +1807,8 @@
         replaceRecord(state, consequence.state);
         if (tick.outcome === 'allies_defeated') {
           clearSession(state);
-          return { stopReason: 'team_defeated' };
+          helpers.report.combat.retreatReason = 'team_defeated';
+          return { stopReason: 'defeated' };
         }
         let candidate;
         let candidateReport;

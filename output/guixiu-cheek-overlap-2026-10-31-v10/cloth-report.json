@@ -1,0 +1,46 @@
+{
+  "part": {
+    "registration": {
+      "goodMatches": 242,
+      "inliers": 145,
+      "scale": 0.8888362768541703,
+      "offset720": [
+        29.608482306901337,
+        86.49249563241035
+      ],
+      "medianResidual720": 2.4401021588554337,
+      "maxResidual720": 6.930717702706813,
+      "method": "shared visible art features versus full master; uniform scale and translation",
+      "nativeNecklineTranslationY": 16
+    },
+    "source": "sources-clean/cloth.png",
+    "sourceToNativeMatrix": [
+      [
+        0.3483593620576838,
+        0.0,
+        -43.844273624252466
+      ],
+      [
+        0.0,
+        0.3483593620576838,
+        58.991471103421325
+      ]
+    ],
+    "rawSource": "boy-lingshou/sources/cloth-board.png",
+    "fixedCanvasCropSourceBox": [
+      0,
+      168,
+      1254,
+      1088
+    ],
+    "reusedFrom": "V7 guixiu low-neck cloth; byte-identical"
+  },
+  "neck": {
+    "centerSkinBelowChin": 48,
+    "skinWidth": {
+      "300": 73,
+      "310": 61,
+      "320": 49
+    }
+  }
+}

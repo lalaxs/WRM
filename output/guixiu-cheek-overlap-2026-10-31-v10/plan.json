@@ -1,0 +1,22 @@
+{
+  "revision": "guixiu-cheek-overlap-v10",
+  "id": "boy-lingshou",
+  "name": "归岫",
+  "sect": "灵兽山",
+  "gender": "boy",
+  "eye": 5,
+  "mouth": 1,
+  "userFeedback": "头顶对了但是左侧脸部头发和脸部重叠有点穿帮了",
+  "design": "古风半束长发；松束发髻、横木簪和苔绿布绳；额前留少量完整长鬓发；长后发及一条肩侧粗辫。保留蓬松主发体，去掉短碎侧扫和三条短尾辫。",
+  "nativeSize": 360,
+  "boardSize": 600,
+  "nativeOffset": [
+    120,
+    120
+  ],
+  "status": "Local layer-occlusion correction awaiting user feedback.",
+  "scope": "Keep user-approved V9 crown height. Repair viewer-left cheek occlusion by placing the upper braid/root behind the native face, while foreground temple wisp and lower shoulder braid stay in front.",
+  "crownEdit": "主发体顶部增加约24原生像素的向上拱起，发根向上抬起后回落；发髻木簪随衔接上移约16像素，维持原大小。额前发际线与鬓角不整体上移。",
+  "implementation": "Single local foreground edit. Existing closed V9 posterior is sufficient for behind-face occlusion and is retained byte-identically. No new crown or rear design.",
+  "approvedScope": "User explicitly approved V9 crown height; V10 cheek repair awaits user feedback."
+}

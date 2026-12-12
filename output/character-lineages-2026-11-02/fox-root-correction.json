@@ -1,0 +1,9 @@
+{
+  "id": "fox-overlay-roots",
+  "prompt": "Use case: precise-object-edit. EDIT TARGET is this isolated pair of FOX EARS overlay with four magenta registration crosses. Preserve the two existing ears' exact tips, overall upper outlines, positions, sizes, colors and all four corner-cross marks. Extend only their LOWER ROOT FUR into two slim connected natural side tufts that will cover a human character's original side ears. In the current 1254-square plate, the original human ears to cover are centered approximately at (425,600) and(830,600), extending y565..655. Extend each fur root smoothly down from the existing ear base to around y650..665, curving along the OUTER temple, with warm ivory fur and a muted dark-brown shadow at the inward edge. The downward tufts must have enough opaque fur width at x405..455 and800..850 to cover the human ear, but remain narrow and tapered, never a wide cheek mask or face-shaped hole. Keep the original two large pointed ears attached through coherent roots. This is still ONLY a reusable anatomical ear-and-root-fur layer; no face, skin, eyes, hair, head, clothes, jewelry, background or new objects. Real transparent alpha0 elsewhere. Native simple2D game warm thin outlines, a few quiet flat shadows. Do not enlarge, reposition or stretch the existing ears, and do not make extra little ears.",
+  "generatedSource": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-229b2ade-3426-4630-80ad-435f41b42b5c.png",
+  "mode": "built-in image_gen",
+  "referenceImages": [
+    "sources/fox-overlay.png"
+  ]
+}

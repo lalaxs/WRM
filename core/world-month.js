@@ -2,6 +2,7 @@
   'use strict';
   const api = typeof module === 'object' && module.exports
     ? factory(
+      require('./lineages.js'),
       require('../content/original-event-bindings.js'),
       require('./dns.js'),
       require('./person-graph.js'),
@@ -12,6 +13,7 @@
       require('./world-event-gen.js')
     )
     : factory(
+      root && root.Lineages,
       root && root.OriginalEventBindings,
       root && root.Dns,
       root && root.PersonGraph,
@@ -24,6 +26,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else if (root) root.WorldMonth = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  Lineages,
   OriginalEventBindings,
   DnsConfig,
   PersonGraph,
@@ -399,6 +402,11 @@
         // 对标：getpe∩cans 进池，再由 randomlevel 抽 1～2。
         if (known) {
           if (PersonGraph.cans(state, id)) {
+            const lineageAction = Lineages.monthlyAction(person, absoluteMonth(cal), random());
+            if (lineageAction) soloCandidates.push({
+              kind: 'lineage', aId: id, bId: null, regionId: regionId,
+              action: lineageAction, known: true, characterBeat: false
+            });
             soloCandidates.push({
               kind: 'solo',
               aId: id,
@@ -523,6 +531,7 @@
         return row.acquaintance && row.kind === 'pair';
       });
       const leapPool = pool.filter(function (row) { return row.leap; });
+      const lineagePool = pool.filter(function (row) { return row.kind === 'lineage'; });
       const romancePool = pool.filter(function (row) {
         return row.romance && !row.conflict;
       });
@@ -543,7 +552,8 @@
       } else if (acquaintancePool.length && random() < 0.18) {
         // 结识也出镜；不再只播戏剧开线。
         pickPool = acquaintancePool;
-      } else if (leapPool.length && random() < 0.22) pickPool = leapPool;
+      } else if (lineagePool.length && random() < 0.22) pickPool = lineagePool;
+      else if (leapPool.length && random() < 0.22) pickPool = leapPool;
       else if (romancePool.length && random() < 0.32) pickPool = romancePool;
       else if (beatPool.length && random() < 0.5) pickPool = beatPool;
       else if (romanceConflictPool.length && random() < 0.35) {
@@ -551,6 +561,13 @@
       } else if (softPool.length && random() < 0.88) pickPool = softPool;
       const pick = randomOf(pickPool, random);
       if (!pick) break;
+      // 新增种族/入魔内容有独立叙事；沿用同一事件预算与人物出场配额。
+      if (pick.kind === 'lineage') {
+        if (doevent(state, pick, random)) created += 1;
+        removeCandidate(known, pick);
+        removeCandidate(unknown, pick);
+        continue;
+      }
       // 完全还原：有绑定池 / 别名池必抽原版 ID；同意提问已在 pickEventId 内改拒绝。
       if (pick.eventId == null &&
           OriginalEventBindings &&
@@ -631,56 +648,17 @@
     }
   }
 
-  function nudgeSkippedMonths(state, extraMonths) {
-    if (!(extraMonths > 0) || !state.systems.npcs || !state.systems.npcs.records) {
-      return;
-    }
-    // 跳过的月份只等价于「这些月份对应的真实流逝秒数」；
-    // 绝不能按日历年（extraMonths/12）直接加年龄——日历年=12×180s，
-    // 而 NPC 年龄年=12×60×60s，两者差约 20 倍，离线一长就集体寿元尽。
-    const NPC_YEAR_SECONDS = 12 * 60 * 60;
-    const seconds = extraMonths * MONTH_REAL_SECONDS;
-    Object.keys(state.systems.npcs.records).forEach(function (id) {
-      const person = state.systems.npcs.records[id];
-      if (!person || person.status !== 'living') return;
-      const total = Math.max(0, finite(person.ageRemainderSeconds, 0)) +
-        seconds;
-      const years = Math.floor(total / NPC_YEAR_SECONDS);
-      person.ageYears = Math.max(0, Math.floor(finite(person.ageYears, 0))) +
-        years;
-      person.ageRemainderSeconds = total - years * NPC_YEAR_SECONDS;
-      const lifespan = finite(person.lifespanYears, Infinity);
-      if (lifespan < Infinity && person.ageYears >= lifespan) {
-        person.status = 'dead';
-        person.activityStatus = 'normal';
-        if (!Array.isArray(person.biography)) person.biography = [];
-        const already = person.biography.some(function (entry) {
-          return entry && entry.kind === 'lifespan-end';
-        });
-        if (!already) {
-          person.biography.push({
-            kind: 'lifespan-end',
-            atAge: person.ageYears
-          });
-        }
-      }
-    });
-    const npcs = state.systems.npcs;
-    if (Array.isArray(npcs.activeIds)) {
-      npcs.activeIds = npcs.activeIds.filter(function (id) {
-        const person = npcs.records[id];
-        return person && person.status === 'living';
-      });
-    }
-    if (Array.isArray(npcs.backgroundIds)) {
-      npcs.backgroundIds = npcs.backgroundIds.filter(function (id) {
-        const person = npcs.records[id];
-        return person && person.status === 'living';
-      });
-    }
+  function skipCalendarMonths(state, extraMonths) {
+    // NPC age and lifespan are owned by the lifecycle lane, including skipped months.
     const cal = state.systems.world.calendar;
+    cal.monthEventsCreated = 0;
     cal.month += extraMonths;
-    cal.year += Math.floor((cal.month - 1) / MONTHS_PER_YEAR);
+    const yearsElapsed = Math.floor((cal.month - 1) / MONTHS_PER_YEAR);
+    if (yearsElapsed > 0) {
+      cal.year += yearsElapsed;
+      cal.yearEventsCreated = 0;
+      cal.npcYearAppearances = {};
+    }
     cal.month = ((cal.month - 1) % MONTHS_PER_YEAR) + 1;
   }
 
@@ -698,18 +676,17 @@
         capped = true;
         runnable = budget;
         helpers.offlineMonthBudget = 0;
-        nudgeSkippedMonths(state, total - runnable);
       } else {
         helpers.offlineMonthBudget = budget - total;
       }
     } else if (total > OFFLINE_MONTH_CAP) {
       capped = true;
       runnable = OFFLINE_MONTH_CAP;
-      nudgeSkippedMonths(state, total - runnable);
     }
     for (let index = 0; index < runnable; index++) {
       advanceOneMonth(state, helpers);
     }
+    if (total > runnable) skipCalendarMonths(state, total - runnable);
     return { months: runnable, capped: capped };
   }
 

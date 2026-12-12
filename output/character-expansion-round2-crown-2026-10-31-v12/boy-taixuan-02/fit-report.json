@@ -1,0 +1,231 @@
+{
+  "parts": {
+    "cloth": {
+      "source": "boy-taixuan-02/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4264056211142553,
+          0.0,
+          -90.292549064117
+        ],
+        [
+          0.0,
+          0.4264056211142553,
+          -79.25607307011296
+        ]
+      ],
+      "rawSource": "boy-taixuan-02/sources/cloth-board.png",
+      "registration": {
+        "goodMatches": 105,
+        "inliers": 55,
+        "scale": 0.873647820111824,
+        "offset720": [
+          40.09314540331971,
+          60.74850380931659
+        ],
+        "medianResidual720": 2.0035758297049577,
+        "maxResidual720": 4.523508059629279,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          5,
+          122,
+          123
+        ],
+        [
+          1132,
+          5,
+          1249,
+          123
+        ],
+        [
+          4,
+          1132,
+          122,
+          1250
+        ],
+        [
+          1131,
+          1132,
+          1249,
+          1250
+        ]
+      ],
+      "skinLikeNativePixels": 3825
+    },
+    "hair_qian": {
+      "source": "boy-taixuan-02/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4786196828585306,
+          0.0,
+          -120.47532879495382
+        ],
+        [
+          0.0,
+          0.4786196828585306,
+          -118.51076527347192
+        ]
+      ],
+      "rawSource": "boy-taixuan-02/sources/hair_qian-board.png",
+      "registration": {
+        "method": "Uniform registration to the already-native edit target, using only unchanged lower foreground roots/wisps or unchanged upper rear clasp/head; final front crown or extended tail excluded from fitting. Original face correction explicitly canceled because the edit target was already in native coordinates.",
+        "reference": "boy-taixuan-02/references/front-registered-before-final-crown.png",
+        "referenceMarkerToNative": [
+          [
+            0.9999770481399332,
+            0.0,
+            -120.0345907879813
+          ],
+          [
+            0.0,
+            0.9999770481399332,
+            -120.06117448538363
+          ]
+        ],
+        "partToNativeReference": [
+          [
+            1.0005694387484037,
+            0.0,
+            -0.494327689887616
+          ],
+          [
+            0.0,
+            1.0005694387484037,
+            1.428946087728682
+          ]
+        ],
+        "fit": {
+          "goodMatches": 100,
+          "inliers": 35,
+          "scale": 1.0005694387484037,
+          "offset720": [
+            -0.988655379775232,
+            2.857892175457364
+          ],
+          "medianResidual720": 2.6250169749983505,
+          "maxResidual720": 6.345070911282691
+        }
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1133,
+          3,
+          1251,
+          121
+        ],
+        [
+          3,
+          1133,
+          121,
+          1251
+        ],
+        [
+          1132,
+          1132,
+          1250,
+          1250
+        ]
+      ],
+      "skinLikeNativePixels": 0
+    },
+    "hair_hou": {
+      "source": "boy-taixuan-02/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.47570915396140856,
+          0.0,
+          -118.76521479891515
+        ],
+        [
+          0.0,
+          0.47570915396140856,
+          -119.07804470757192
+        ]
+      ],
+      "rawSource": "boy-taixuan-02/sources/hair_hou-board.png",
+      "registration": {
+        "method": "Uniform registration to the already-native edit target, using only unchanged lower foreground roots/wisps or unchanged upper rear clasp/head; final front crown or extended tail excluded from fitting. Original face correction explicitly canceled because the edit target was already in native coordinates.",
+        "reference": "boy-taixuan-02/references/rear-registered-before-tail-fix.png",
+        "referenceMarkerToNative": [
+          [
+            0.9999770481399332,
+            0.0,
+            -120.0345907879813
+          ],
+          [
+            0.0,
+            0.9999770481399332,
+            -120.06117448538363
+          ]
+        ],
+        "partToNativeReference": [
+          [
+            0.9950774412085455,
+            0.0,
+            0.06933074513382512
+          ],
+          [
+            0.0,
+            0.9950774412085455,
+            0.21715900633431579
+          ]
+        ],
+        "fit": {
+          "goodMatches": 194,
+          "inliers": 137,
+          "scale": 0.9950774412085455,
+          "offset720": [
+            0.13866149026765023,
+            0.43431801266863157
+          ],
+          "medianResidual720": 1.6868004525328295,
+          "maxResidual720": 5.212992561428227
+        }
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          1,
+          4,
+          119,
+          122
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          3,
+          1133,
+          121,
+          1251
+        ],
+        [
+          1132,
+          1132,
+          1250,
+          1250
+        ]
+      ],
+      "skinLikeNativePixels": 5
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 56,
+    "skinWidth": {
+      "300": 74,
+      "310": 63,
+      "320": 50
+    }
+  }
+}

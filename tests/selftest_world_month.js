@@ -1037,8 +1037,17 @@ ok(
   'npc can still confess to player when npc-npc cap is full'
 );
 
-// 跳过月份的衰老必须按真实秒数折算（与 NpcSimulation.YEAR_SECONDS 对齐），
-// 不能按日历年 extraMonths/12，否则离线一长就集体寿终。
+// Processing one long interval or two slices must use the same first detailed months.
+const bulk = fixture();
+const sliced = JSON.parse(JSON.stringify(bulk));
+const wholeBudget = { source: 'offline', offlineMonthBudget: 2, random: () => 0.5 };
+const sliceBudget = Object.assign({}, wholeBudget);
+WorldMonth.advanceMonths(bulk, 15, wholeBudget);
+WorldMonth.advanceMonths(sliced, 2, sliceBudget);
+WorldMonth.advanceMonths(sliced, 13, sliceBudget);
+ok(JSON.stringify(bulk) === JSON.stringify(sliced), 'offline calendar fidelity budget is independent of slice boundaries');
+
+// NPC age is simulated by the lifecycle lane, even after the world-event budget runs out.
 const ageNudge = fixture();
 ageNudge.systems.npcs.records['npc-1'].ageYears = 20;
 ageNudge.systems.npcs.records['npc-1'].ageRemainderSeconds = 0;
@@ -1058,9 +1067,9 @@ WorldMonth.advanceMonths(ageNudge, 240, {
   random: function () { return 0.5; }
 });
 ok(
-  ageNudge.systems.npcs.records['npc-1'].ageYears === 21 &&
+  ageNudge.systems.npcs.records['npc-1'].ageYears === 20 &&
     ageNudge.systems.npcs.records['npc-1'].status === 'living',
-  'skipped 240 months ages about 1 real year, not 20 calendar years'
+  'skipping calendar months leaves aging to the NPC lifecycle lane'
 );
 ok(
   ageNudge.systems.npcs.records['npc-1'].status !== 'dead',

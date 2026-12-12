@@ -1,0 +1,903 @@
+{
+  "nativeSize": [
+    360,
+    360
+  ],
+  "genderFit": "Male attachment anchors use uniform 0.94 scale and (10.8,24) translation from female native coordinates.",
+  "assets": [
+    {
+      "speciesOrState": "fox",
+      "gender": "g",
+      "stage": "face",
+      "file": "NIE/lineages/g/fox.png",
+      "sha256": "f32c15afebdb25d40d0ed1753d01915b6be82ac4d43470fce71e73b9391792bd",
+      "source": "output/character-fox-ears-2026-11-06/sources/fox-overlay-compact.png",
+      "sourceSha256": "bfb985b003e6cfda28001fe359ba38bdd9e349017e3c4ca8ddc92c787ac564f9",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4782798945409503,
+              0,
+              -120.01852925135618
+            ],
+            [
+              0,
+              0.4782798945409503,
+              -120.52603414480657
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.017871080386155917
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "fox",
+      "gender": "b",
+      "stage": "face",
+      "file": "NIE/lineages/b/fox.png",
+      "sha256": "a21e294c726bc46d2de417ca0fe251645609b43dc1d1284325a93cb69bc90fef",
+      "source": "output/character-fox-ears-2026-11-06/sources/fox-overlay-compact.png",
+      "sourceSha256": "bfb985b003e6cfda28001fe359ba38bdd9e349017e3c4ca8ddc92c787ac564f9",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4495831008684933,
+              0,
+              -102.01741749627482
+            ],
+            [
+              0,
+              0.4495831008684933,
+              -89.29447209611817
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.017871080386155917
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "merfolk",
+      "gender": "g",
+      "stage": "face",
+      "file": "NIE/lineages/g/merfolk.png",
+      "sha256": "0a2378f1fe1cbfcfb62222627ebd145b0e3e2186b6566259b32f14f7f557e481",
+      "source": "output/character-lineages-2026-11-02/sources/merfolk-overlay.png",
+      "sourceSha256": "41d7b90a910f99aa10d1677a32682a0a7ab4729b24aeca65e7393b6a0e26eab8",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.47792934790359604,
+              0,
+              -119.61725254210816
+            ],
+            [
+              0,
+              0.47792934790359604,
+              -120.1906396606873
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.2388210460675492
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "merfolk",
+      "gender": "b",
+      "stage": "face",
+      "file": "NIE/lineages/b/merfolk.png",
+      "sha256": "605b8a2d45012d308cd5680675c8fd851ba5a0e9378318df76c2b673ed1617b5",
+      "source": "output/character-lineages-2026-11-02/sources/merfolk-overlay.png",
+      "sourceSha256": "41d7b90a910f99aa10d1677a32682a0a7ab4729b24aeca65e7393b6a0e26eab8",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.44925358702938023,
+              0,
+              -101.64021738958166
+            ],
+            [
+              0,
+              0.44925358702938023,
+              -88.97920128104604
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.2388210460675492
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "dragon",
+      "gender": "g",
+      "stage": "head",
+      "file": "NIE/lineages/g/dragon-head.png",
+      "sha256": "3698b226137839f91d26a450363e7e901004a782334c90a53979358ccd9ae9a3",
+      "source": "output/character-lineages-2026-11-02/sources/dragon-overlay.png",
+      "sourceSha256": "58ca78ebfad02049aa32e48df5be88be894affac1c7adcc5be52bcec18d4038d",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.47718740120075237,
+              0,
+              -119.13071437634903
+            ],
+            [
+              0,
+              0.47718740120075237,
+              -119.0816035624148
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.17556378382287452
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "dragon",
+      "gender": "g",
+      "stage": "face",
+      "file": "NIE/lineages/g/dragon-face.png",
+      "sha256": "4a103e1f298911eda843157f5cc2e2b170efa09f52e69b2839c19f90a3d2dd3e",
+      "source": "output/character-lineages-2026-11-02/sources/dragon-overlay.png",
+      "sourceSha256": "58ca78ebfad02049aa32e48df5be88be894affac1c7adcc5be52bcec18d4038d",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.47718740120075237,
+              0,
+              -119.13071437634903
+            ],
+            [
+              0,
+              0.47718740120075237,
+              -119.0816035624148
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.17556378382287452
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "dragon",
+      "gender": "b",
+      "stage": "head",
+      "file": "NIE/lineages/b/dragon-head.png",
+      "sha256": "7640a953a99761a51e8a71a22fd6ac5b7abed6f0a4f71af3bd0e03fc81650439",
+      "source": "output/character-lineages-2026-11-02/sources/dragon-overlay.png",
+      "sourceSha256": "58ca78ebfad02049aa32e48df5be88be894affac1c7adcc5be52bcec18d4038d",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4485561571287072,
+              0,
+              -101.18287151376809
+            ],
+            [
+              0,
+              0.4485561571287072,
+              -87.9367073486699
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.17556378382287452
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "dragon",
+      "gender": "b",
+      "stage": "face",
+      "file": "NIE/lineages/b/dragon-face.png",
+      "sha256": "dcae8b440492b5dbf5c87d0acc105733dedf00822f930ce61982e8915abd95f5",
+      "source": "output/character-lineages-2026-11-02/sources/dragon-overlay.png",
+      "sourceSha256": "58ca78ebfad02049aa32e48df5be88be894affac1c7adcc5be52bcec18d4038d",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4485561571287072,
+              0,
+              -101.18287151376809
+            ],
+            [
+              0,
+              0.4485561571287072,
+              -87.9367073486699
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.17556378382287452
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "flora",
+      "gender": "g",
+      "stage": "head",
+      "file": "NIE/lineages/g/flora-head.png",
+      "sha256": "24ec35bba64d86270d5a9ca1be1638649da6e3fcdd431e5d3b96dc7274a994cb",
+      "source": "output/character-lineages-2026-11-02/sources/flora-overlay.png",
+      "sourceSha256": "31e9a40b2b2b21299fb9516c0d77eb7ade5c557a7ff84f56d2a7c4050b6e2dd0",
+      "parts": [
+        {
+          "part": "flower",
+          "matrix": [
+            [
+              0.2921049410539997,
+              0,
+              -25.201528156576117
+            ],
+            [
+              0,
+              0.2921049410539997,
+              -38.22483773569492
+            ]
+          ],
+          "fit": {
+            "method": "SIFT shared details",
+            "samples": 12,
+            "residualSourcePixels": 1.6674368763155547
+          }
+        },
+        {
+          "part": "mark",
+          "matrix": [
+            [
+              0.2857217207738996,
+              0,
+              3.0213319453554277
+            ],
+            [
+              0,
+              0.2857217207738996,
+              -33.64198887348468
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 345,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "leaf",
+          "matrix": [
+            [
+              0.31160377849241094,
+              0,
+              -3.8727017857773376
+            ],
+            [
+              0,
+              0.31160377849241094,
+              -47.453341476496874
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 341,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "vein",
+          "matrix": [
+            [
+              0.2490943962282719,
+              0,
+              44.858547103895205
+            ],
+            [
+              0,
+              0.2490943962282719,
+              5.186596270499294
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 273,
+            "residualSourcePixels": 0
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "flora",
+      "gender": "g",
+      "stage": "face",
+      "file": "NIE/lineages/g/flora-face.png",
+      "sha256": "1df7539df94335fdfc2d08f70cabad7eca10ec4351c378e4ae66f4b1eed8294d",
+      "source": "output/character-lineages-2026-11-02/sources/flora-overlay.png",
+      "sourceSha256": "31e9a40b2b2b21299fb9516c0d77eb7ade5c557a7ff84f56d2a7c4050b6e2dd0",
+      "parts": [
+        {
+          "part": "flower",
+          "matrix": [
+            [
+              0.2921049410539997,
+              0,
+              -25.201528156576117
+            ],
+            [
+              0,
+              0.2921049410539997,
+              -38.22483773569492
+            ]
+          ],
+          "fit": {
+            "method": "SIFT shared details",
+            "samples": 12,
+            "residualSourcePixels": 1.6674368763155547
+          }
+        },
+        {
+          "part": "mark",
+          "matrix": [
+            [
+              0.2857217207738996,
+              0,
+              3.0213319453554277
+            ],
+            [
+              0,
+              0.2857217207738996,
+              -33.64198887348468
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 345,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "leaf",
+          "matrix": [
+            [
+              0.31160377849241094,
+              0,
+              -3.8727017857773376
+            ],
+            [
+              0,
+              0.31160377849241094,
+              -47.453341476496874
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 341,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "vein",
+          "matrix": [
+            [
+              0.2490943962282719,
+              0,
+              44.858547103895205
+            ],
+            [
+              0,
+              0.2490943962282719,
+              5.186596270499294
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 273,
+            "residualSourcePixels": 0
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "flora",
+      "gender": "g",
+      "stage": "face-demonic",
+      "file": "NIE/lineages/g/flora-face-demonic.png",
+      "sha256": "b80cd7268baa188d79621d5b1fadf9b02c6dd91584d49a6cb9f6f4bf1a495a47",
+      "source": "output/character-lineages-2026-11-02/sources/flora-overlay.png",
+      "sourceSha256": "31e9a40b2b2b21299fb9516c0d77eb7ade5c557a7ff84f56d2a7c4050b6e2dd0",
+      "parts": [
+        {
+          "part": "flower",
+          "matrix": [
+            [
+              0.2921049410539997,
+              0,
+              -25.201528156576117
+            ],
+            [
+              0,
+              0.2921049410539997,
+              -38.22483773569492
+            ]
+          ],
+          "fit": {
+            "method": "SIFT shared details",
+            "samples": 12,
+            "residualSourcePixels": 1.6674368763155547
+          }
+        },
+        {
+          "part": "mark",
+          "matrix": [
+            [
+              0.2857217207738996,
+              0,
+              3.0213319453554277
+            ],
+            [
+              0,
+              0.2857217207738996,
+              -33.64198887348468
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 345,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "leaf",
+          "matrix": [
+            [
+              0.31160377849241094,
+              0,
+              -3.8727017857773376
+            ],
+            [
+              0,
+              0.31160377849241094,
+              -47.453341476496874
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 341,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "vein",
+          "matrix": [
+            [
+              0.2490943962282719,
+              0,
+              44.858547103895205
+            ],
+            [
+              0,
+              0.2490943962282719,
+              5.186596270499294
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 273,
+            "residualSourcePixels": 0
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "flora",
+      "gender": "b",
+      "stage": "head",
+      "file": "NIE/lineages/b/flora-head.png",
+      "sha256": "9e15b52ca54f1a7396a6da893e0681a497e967efe356938d665cd79c48d59850",
+      "source": "output/character-lineages-2026-11-02/sources/flora-overlay.png",
+      "sourceSha256": "31e9a40b2b2b21299fb9516c0d77eb7ade5c557a7ff84f56d2a7c4050b6e2dd0",
+      "parts": [
+        {
+          "part": "flower",
+          "matrix": [
+            [
+              0.2745786445907597,
+              0,
+              -12.889436467181547
+            ],
+            [
+              0,
+              0.2745786445907597,
+              -11.931347471553224
+            ]
+          ],
+          "fit": {
+            "method": "SIFT shared details",
+            "samples": 12,
+            "residualSourcePixels": 1.6674368763155547
+          }
+        },
+        {
+          "part": "mark",
+          "matrix": [
+            [
+              0.26857841752746564,
+              0,
+              13.640052028634102
+            ],
+            [
+              0,
+              0.26857841752746564,
+              -7.623469541075597
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 345,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "leaf",
+          "matrix": [
+            [
+              0.29290755178286626,
+              0,
+              7.159660321369303
+            ],
+            [
+              0,
+              0.29290755178286626,
+              -20.60614098790706
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 341,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "vein",
+          "matrix": [
+            [
+              0.23414873245457557,
+              0,
+              52.9670342776615
+            ],
+            [
+              0,
+              0.23414873245457557,
+              28.875400494269336
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 273,
+            "residualSourcePixels": 0
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "flora",
+      "gender": "b",
+      "stage": "face",
+      "file": "NIE/lineages/b/flora-face.png",
+      "sha256": "ce5571d58c151b09a2116b1a13795fc1151424beb0568914c00ad77212132a69",
+      "source": "output/character-lineages-2026-11-02/sources/flora-overlay.png",
+      "sourceSha256": "31e9a40b2b2b21299fb9516c0d77eb7ade5c557a7ff84f56d2a7c4050b6e2dd0",
+      "parts": [
+        {
+          "part": "flower",
+          "matrix": [
+            [
+              0.2745786445907597,
+              0,
+              -12.889436467181547
+            ],
+            [
+              0,
+              0.2745786445907597,
+              -11.931347471553224
+            ]
+          ],
+          "fit": {
+            "method": "SIFT shared details",
+            "samples": 12,
+            "residualSourcePixels": 1.6674368763155547
+          }
+        },
+        {
+          "part": "mark",
+          "matrix": [
+            [
+              0.26857841752746564,
+              0,
+              13.640052028634102
+            ],
+            [
+              0,
+              0.26857841752746564,
+              -7.623469541075597
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 345,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "leaf",
+          "matrix": [
+            [
+              0.29290755178286626,
+              0,
+              7.159660321369303
+            ],
+            [
+              0,
+              0.29290755178286626,
+              -20.60614098790706
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 341,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "vein",
+          "matrix": [
+            [
+              0.23414873245457557,
+              0,
+              52.9670342776615
+            ],
+            [
+              0,
+              0.23414873245457557,
+              28.875400494269336
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 273,
+            "residualSourcePixels": 0
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "flora",
+      "gender": "b",
+      "stage": "face-demonic",
+      "file": "NIE/lineages/b/flora-face-demonic.png",
+      "sha256": "64effbae5652cc7ebd34f156098eacbd8ef54ae983e3d3666c7a59ceb1e81a8b",
+      "source": "output/character-lineages-2026-11-02/sources/flora-overlay.png",
+      "sourceSha256": "31e9a40b2b2b21299fb9516c0d77eb7ade5c557a7ff84f56d2a7c4050b6e2dd0",
+      "parts": [
+        {
+          "part": "flower",
+          "matrix": [
+            [
+              0.2745786445907597,
+              0,
+              -12.889436467181547
+            ],
+            [
+              0,
+              0.2745786445907597,
+              -11.931347471553224
+            ]
+          ],
+          "fit": {
+            "method": "SIFT shared details",
+            "samples": 12,
+            "residualSourcePixels": 1.6674368763155547
+          }
+        },
+        {
+          "part": "mark",
+          "matrix": [
+            [
+              0.26857841752746564,
+              0,
+              13.640052028634102
+            ],
+            [
+              0,
+              0.26857841752746564,
+              -7.623469541075597
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 345,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "leaf",
+          "matrix": [
+            [
+              0.29290755178286626,
+              0,
+              7.159660321369303
+            ],
+            [
+              0,
+              0.29290755178286626,
+              -20.60614098790706
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 341,
+            "residualSourcePixels": 0
+          }
+        },
+        {
+          "part": "vein",
+          "matrix": [
+            [
+              0.23414873245457557,
+              0,
+              52.9670342776615
+            ],
+            [
+              0,
+              0.23414873245457557,
+              28.875400494269336
+            ]
+          ],
+          "fit": {
+            "method": "shared olive-pigment centroid and second moment",
+            "samples": 273,
+            "residualSourcePixels": 0
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "demonic",
+      "gender": "g",
+      "stage": "face",
+      "file": "NIE/lineages/g/demonic-front.png",
+      "sha256": "c0c44d781acb82f4f373652b63ccc9e49251524a1305b52924d7fa1b48dcef94",
+      "source": "output/character-lineages-2026-11-02/sources/demonic-overlay.png",
+      "sourceSha256": "acd7e2f3721a2f59d5fe86db692906cb5504aa8ccbe84e7d287899fcb7b46f69",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.47821038828855195,
+              0,
+              -119.99481690142512
+            ],
+            [
+              0,
+              0.47821038828855195,
+              -120.1646500995266
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.27064920545780363
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "demonic",
+      "gender": "g",
+      "stage": "back",
+      "file": "NIE/lineages/g/demonic-back.png",
+      "sha256": "bf7c8a4aba362391454847452ca93398fdacfdd29fd38360382facf375294043",
+      "source": "output/character-lineages-2026-11-02/sources/demonic-overlay.png",
+      "sourceSha256": "acd7e2f3721a2f59d5fe86db692906cb5504aa8ccbe84e7d287899fcb7b46f69",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.47821038828855195,
+              0,
+              -119.99481690142512
+            ],
+            [
+              0,
+              0.47821038828855195,
+              -120.1646500995266
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.27064920545780363
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "demonic",
+      "gender": "b",
+      "stage": "face",
+      "file": "NIE/lineages/b/demonic-front.png",
+      "sha256": "4d63a220341dcd18409403aef46d40b333e39257378f715c83be72f0fee623fe",
+      "source": "output/character-lineages-2026-11-02/sources/demonic-overlay.png",
+      "sourceSha256": "acd7e2f3721a2f59d5fe86db692906cb5504aa8ccbe84e7d287899fcb7b46f69",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4495177649912388,
+              0,
+              -101.99512788733962
+            ],
+            [
+              0,
+              0.4495177649912388,
+              -88.954771093555
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.27064920545780363
+          }
+        }
+      ]
+    },
+    {
+      "speciesOrState": "demonic",
+      "gender": "b",
+      "stage": "back",
+      "file": "NIE/lineages/b/demonic-back.png",
+      "sha256": "5bfa9b9df5d6065df131185fc52f70083796d39ef9912def40d5f8991830b45e",
+      "source": "output/character-lineages-2026-11-02/sources/demonic-overlay.png",
+      "sourceSha256": "acd7e2f3721a2f59d5fe86db692906cb5504aa8ccbe84e7d287899fcb7b46f69",
+      "parts": [
+        {
+          "part": "all",
+          "matrix": [
+            [
+              0.4495177649912388,
+              0,
+              -101.99512788733962
+            ],
+            [
+              0,
+              0.4495177649912388,
+              -88.954771093555
+            ]
+          ],
+          "fit": {
+            "markerResidual": 0.27064920545780363
+          }
+        }
+      ]
+    }
+  ]
+}

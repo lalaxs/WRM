@@ -1,0 +1,43 @@
+{
+  "verifiedOn": "2026-11-09",
+  "status": "integrated_in_source_and_release",
+  "batch": "catalog-v4-no-outline",
+  "newItemIcons": 661,
+  "additionalEquipmentTemplateIcons": 46,
+  "newDistinctIcons": 707,
+  "newAssetFiles": 1414,
+  "allItemsCovered": 830,
+  "allEquipmentTemplatesCovered": 72,
+  "allMappedAssetFilesCompared": 1752,
+  "sizes": [
+    50,
+    100
+  ],
+  "workflow": "docs/art/2026-07-30-item-icon-art-standard.md",
+  "runtimeAssetRoot": "assets/item-icons",
+  "runtimeModulesVerifiedInRelease": [
+    "content/item-art.js",
+    "content/items.js",
+    "content/equipment.js",
+    "ui/ui-home.js",
+    "ui/ui-core.js"
+  ],
+  "package": "dist/h5/xiuxian-idle-h5.zip",
+  "packageBytes": 23663669,
+  "packageSha256": "b2897e9e0317c55d48e2291462a46fc0392f507fd4ba91973b9e9f757af14c7e",
+  "zipCrcValid": true,
+  "sourceAndPackagedAssetsByteIdentical": true,
+  "newAssetSetSha256": "dc5250ae7dd98375d856f13e0824e9ed550a939fe523760ffb36dc94add28e9a",
+  "targetedSelftestsPassed": [
+    "tests/selftest_item_icon_transparency.js",
+    "tests/selftest_latest_material_outputs.js",
+    "tests/selftest_ui.js"
+  ],
+  "preserved": [
+    "50px and 100px runtime assets",
+    "item and equipment icon mappings",
+    "material art prompts and art standard",
+    "PNG normalization utilities",
+    "character workflow, sources, final layers, matrices, references and historical exports"
+  ]
+}

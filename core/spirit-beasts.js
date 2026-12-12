@@ -5,19 +5,19 @@
       require('../content/homestead.js'),
       require('./inventory.js'),
       require('./skill-progression.js'),
-      require('./random.js')
+      require('./random.js'), require('./player-cultivation.js')
     );
   } else if (root) {
     root.SpiritBeasts = factory(root.HomesteadContent,
       root.Inventory,
       root.SkillProgression,
-      root.GameRandom);
+      root.GameRandom, root.PlayerCultivation);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
   HomesteadContent,
   Inventory,
   SkillProgression,
-  GameRandom
+  GameRandom, PlayerCultivation
 ) {
   'use strict';
 
@@ -76,7 +76,7 @@
   function addBeastXp(progress, amount, growthId) { let level = progress.level; let xp = progress.xp + amount; while (level < MAX_LEVEL) { const need = beastXpNeed(level, growthId); if (xp < need) break; xp -= need; level++; } return { level, xp: level >= MAX_LEVEL ? 0 : xp }; }
   function usableBeast(value) { return record(value) && typeof data(value, 'id') === 'string' && content.bySpecies[data(value, 'speciesId')] && validProgress(value) && content.traits[data(value, 'traitId')] && content.growth[data(value, 'growthId')]; }
   function tameProgress(player, speciesId) { const skills = data(player, 'skills'); const mastery = data(player, 'mastery'); const beastTaming = data(skills, 'beastTaming'); const species = data(data(mastery, 'beastTaming'), speciesId); return validProgress(beastTaming) && validProgress(species) ? { skill: beastTaming, mastery: species } : null; }
-  function canCultivate(player, amount) { const current = data(player, 'xiwei'); return (current === undefined || safe(current, 0)) && (current === undefined || safe(current + amount, 0)); }
+  function canCultivate(player, amount) { const current = PlayerCultivation.read(player); return (current === undefined || safe(current, 0)) && (current === undefined || safe(current + amount, 0)); }
   function roll(seed) { if (!validRng(seed) || typeof randomNext !== 'function') return null; try { const value = randomNext(seed); return record(value) && validRng(data(value, 'seed')) && typeof data(value, 'value') === 'number' && Number.isFinite(data(value, 'value')) && data(value, 'value') >= 0 && data(value, 'value') < 1 ? { seed: data(value, 'seed'), value: data(value, 'value') } : null; } catch (error) { return null; } }
   function applyInventory(inventory, delta) { try { const result = inventoryApply(inventory, delta); if (!record(result) || typeof data(result, 'ok') !== 'boolean') return null; if (data(result, 'ok') === false) return { ok: false, code: typeof data(result, 'code') === 'string' ? data(result, 'code') : 'dependency_failure' }; return record(data(result, 'value')) ? { ok: true, value: data(result, 'value') } : null; } catch (error) { return null; } }
   function progressGain(fn, progress, amount) { try { const result = fn(progress, amount); return record(result) && validProgress(data(result, 'value')) ? data(result, 'value') : null; } catch (error) { return null; } }
@@ -119,7 +119,9 @@
     nextPlayer.inventory = applied.value;
     const progress = tameProgress(nextPlayer, speciesId); const skillGain = progressGain(addSkillXp, progress.skill, 30); const masteryGain = progressGain(addMasteryXp, progress.mastery, 15);
     if (!skillGain || !masteryGain) return failure('dependency_failure', model, growthRoll.seed);
-    nextPlayer.skills.beastTaming = skillGain; nextPlayer.mastery.beastTaming[speciesId] = masteryGain; nextPlayer.xiwei = (data(nextPlayer, 'xiwei') || 0) + 5;
+    nextPlayer.skills.beastTaming = skillGain;
+    nextPlayer.mastery.beastTaming[speciesId] = masteryGain;
+    PlayerCultivation.write(nextPlayer, (PlayerCultivation.read(nextPlayer) || 0) + 5);
     const next = beastsOf(copied.value); const nextId = data(next, 'nextId'); if (!safe(nextId, 1) || !safe(nextId + 1, 1)) return failure('invalid_model', model, growthRoll.seed);
     next.encounters.splice(index, 1); next.roster.push({ id: 'beast-' + nextId, speciesId, level: 1, xp: 0, traitId: indexed(content.traitOrder, traitRoll.value), growthId: indexed(content.growthOrder, growthRoll.value) }); next.nextId = nextId + 1;
     return success(copied.value, growthRoll.seed, 'ok', { skillXp: { beastTaming: 30 }, masteryXp: { ['beastTaming:' + speciesId]: 15 }, cultivation: 5 });
@@ -149,7 +151,9 @@
     const beastGain = addBeastXp(nextBeast, base + extra, nextBeast.growthId); nextBeast.level = beastGain.level; nextBeast.xp = beastGain.xp;
     const progress = tameProgress(nextPlayer, speciesId); const skillGain = progressGain(addSkillXp, progress.skill, 10); const masteryGain = progressGain(addMasteryXp, progress.mastery, 5);
     if (!skillGain || !masteryGain) return failure('dependency_failure', model, drawn.seed);
-    nextPlayer.skills.beastTaming = skillGain; nextPlayer.mastery.beastTaming[speciesId] = masteryGain; nextPlayer.xiwei = (data(nextPlayer, 'xiwei') || 0) + 2;
+    nextPlayer.skills.beastTaming = skillGain;
+    nextPlayer.mastery.beastTaming[speciesId] = masteryGain;
+    PlayerCultivation.write(nextPlayer, (PlayerCultivation.read(nextPlayer) || 0) + 2);
     return success(copied.value, drawn.seed, 'ok', { beastXp: base + extra, skillXp: { beastTaming: 10 }, masteryXp: { ['beastTaming:' + speciesId]: 5 }, cultivation: 2 });
   }
 

@@ -8,6 +8,7 @@
       proxyDetector = null;
     }
     module.exports = factory(
+      require('./player-cultivation.js'),
       require('../content/combat.js'),
       require('../content/realms.js'),
       require('../content/techniques.js'),
@@ -22,6 +23,7 @@
     );
   } else if (root) {
     root.CombatProgress = factory(
+      root.PlayerCultivation,
       root.CombatContent,
       root.RealmContent,
       root.TechniqueContent,
@@ -36,6 +38,7 @@
     );
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  PlayerCultivation,
   CombatContent,
   RealmContent,
   TechniqueContent,
@@ -1429,7 +1432,7 @@
         !Number.isSafeInteger(cultivation + cultivationGain)) {
       return failure('invalid_state', model);
     }
-    cultivationState.cultivation = cultivation + cultivationGain;
+    PlayerCultivation.write(workingPlayer, cultivation + cultivationGain);
 
     const passives = grantPassivesForEnemies(
       working,

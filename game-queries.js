@@ -4,16 +4,21 @@ function queryApp() {
   // 游戏态不需要捏脸索引/数量；避免主循环每帧 normalizeParts。
   const needAppearance = state.phase === 'create' || state.phase === 'edit';
   let appearance = {
+    gender: state.gender,
     indices: state.parts || null,
     counts: null
   };
   if (needAppearance) {
+    const target = editableAppearance();
     appearance = {
+      gender: target.gender,
+      speciesId: state.phase === 'edit' ? lineageAppearancePreview.speciesId : 'human',
+      demonic: state.phase === 'edit' && lineageAppearancePreview.demonic,
       indices: typeof appearanceIndices === 'function'
-        ? appearanceIndices()
-        : (state.parts || null),
+        ? appearanceIndices(target)
+        : (target.parts || null),
       counts: typeof appearanceCounts === 'function'
-        ? appearanceCounts()
+        ? appearanceCounts(target)
         : null
     };
   }
@@ -251,7 +256,7 @@ function queryBreakModal() {
   return readonlyQuery(getBreakInfo());
 }
 
-function querySkillPage(navName) {
+function querySkillPage(navName, options) {
   if (typeof LazyContent !== 'undefined' &&
       LazyContent && typeof LazyContent.ensureHerblore === 'function') {
     LazyContent.ensureHerblore();
@@ -263,7 +268,20 @@ function querySkillPage(navName) {
     if (!model.player) return readonlyQuery(null);
     const progress = stage2Progress(model.player, page.skillId);
     const bonuses = stage2ProductionBonuses(model, page.skillId);
-    const recipes = stage2RecipeCards(model, page, bonuses);
+    let definitions = stage2Bootstrap.RecipeContent.list(page.skillId);
+    let pagination = null;
+    if (options && options.recipeId) {
+      definitions = definitions.filter(recipe => recipe.id === options.recipeId);
+    } else if (options && Number.isInteger(options.page)) {
+      const search = String(options.search || '').trim().toLowerCase();
+      if (search) definitions = definitions.filter(recipe => recipe.name.toLowerCase().includes(search));
+      const size = 24;
+      const pages = Math.max(1, Math.ceil(definitions.length / size));
+      const index = Math.max(0, Math.min(pages - 1, options.page));
+      pagination = { index, pages, total: definitions.length };
+      definitions = definitions.slice(index * size, (index + 1) * size);
+    }
+    const recipes = stage2RecipeCards(model, page, bonuses, definitions);
     return readonlyQuery({
       title: page.title,
       skillId: page.skillId,
@@ -280,6 +298,7 @@ function querySkillPage(navName) {
         progress.level
       ),
       bonuses,
+      pagination,
       recipes,
       actions: recipes.map(function (recipe) {
         return {
@@ -824,27 +843,18 @@ function queryPersistence() {
 
 function breakthroughGateProgress(model, view) {
   if (!view || !view.gate) return view;
-  if (!stage3Bootstrap.CombatProgress) {
-    kickEnsureCombatRuntime();
-    return view;
-  }
-  let current = 0;
-  if (view.gate.type === 'enemyKills') {
-    const regions = stage3Bootstrap.CombatProgress.queryRegions(model);
-    regions.regions.some(function (region) {
-      const enemy = region.enemies.find(function (row) {
-        return row.id === view.gate.targetId;
-      });
-      if (!enemy) return false;
-      current = enemy.killCount;
-      return true;
-    });
-  } else if (view.gate.type === 'dungeonClears') {
-    const dungeons = stage3Bootstrap.CombatProgress.queryDungeons(model);
-    const dungeon = dungeons.dungeons.find(function (row) {
-      return row.id === view.gate.targetId;
-    });
-    current = dungeon ? dungeon.clearCount : 0;
+  const gate = view.gate;
+  const combat = stage3Bootstrap.CombatContent;
+  const progress = model.player && model.player.combatProgress;
+  const counts = progress && progress[gate.type];
+  let current = counts && Number(counts[gate.targetId]) || 0;
+  if (gate.type === 'enemyKills') {
+    const enemy = combat.getEnemy(gate.targetId);
+    const region = Object.values(combat.REGIONS).find(row => row.enemyIds.includes(gate.targetId));
+    if (enemy && region) gate.destination = { tab: 'regions', id: region.id, name: region.name, target: enemy.name };
+  } else if (gate.type === 'dungeonClears') {
+    const dungeon = combat.getDungeon(gate.targetId);
+    if (dungeon) gate.destination = { tab: 'dungeons', id: dungeon.id, name: dungeon.name, target: dungeon.name };
   }
   if (view.gate.completed) current = view.gate.count;
   view.gate.progress = {

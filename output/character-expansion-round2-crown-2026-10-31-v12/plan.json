@@ -1,0 +1,208 @@
+{
+  "revision": "round2-crown-v12",
+  "scope": "Ten additional mix-and-match hairstyle/garment ensembles: five female, five male across the existing five sects. Look names are asset variant labels, not new NPC entries.",
+  "userRequest": "New hairstyles: some main crowns remain too low.",
+  "nativeSize": 360,
+  "boardSize": 600,
+  "nativeOffset": [
+    120,
+    120
+  ],
+  "sets": [
+    {
+      "id": "girl-taixuan-02",
+      "gender": "girl",
+      "name": "霁雪",
+      "sect": "太玄剑宗",
+      "eye": 2,
+      "mouth": 1,
+      "front": "A soft high arched crown with a light, separated shallow slanted forehead curtain ABOVE the brows and two complete tapering temple wisps. Dark charcoal-brown, few broad lifted soft clumps; all long hair gathered, not a short salon bob.",
+      "rear": "One tall but modest narrow DOUBLE-LOOP folded sword-style knot high behind the crown, one slim silver pin, two indigo short ribbon ends and a quiet long loose rear fall BEHIND the shoulders. No fan ponytail, side braid or huge hair crown.",
+      "cloth": "Deep muted indigo training hanfu with a clearly visible ivory low inner V collar; a cloud-gray lightweight shoulder stole sits low OUTSIDE the neck, soft flat diagonal folds, two small silver cloth knots, one extremely sparse straight cloud stitch. No armor plates. Indigo body and pale shoulder stole contrast with the previous light blue/steel outfit."
+    },
+    {
+      "id": "boy-taixuan-02",
+      "gender": "boy",
+      "name": "青霄",
+      "sect": "太玄剑宗",
+      "eye": 4,
+      "mouth": 1,
+      "front": "Traditional long hair softly swept BACK off a fully OPEN forehead in three large root-lift arches, no descending central M forelocks. Full raised dark ash-black main crown with one long quiet viewer-left temple lock and a shorter right wisp; no modern cropped fringe or radiating spikes.",
+      "rear": "A compact high gathered long ponytail held by a modest flat dark-iron rectangular hair clasp, loosely curved rather than a slick tight tie; long tail divides into two broad flowing ends behind the viewer-left shoulder. No braid and no elaborate jeweled crown.",
+      "cloth": "Frost-gray crossed training robe with an ivory relaxed low inner V; a SINGLE soft navy half-shoulder drape over viewer-right with narrow silver edge and one flat dark clasp. Mostly gray cloth body, restrained navy asymmetry. No metal shoulder armor, scarf, high neck or ornamental chest plate.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 30,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    },
+    {
+      "id": "girl-baicao-02",
+      "gender": "girl",
+      "name": "新芽",
+      "sect": "百草谷",
+      "eye": 1,
+      "mouth": 2,
+      "front": "A rounded but lofty dark chestnut main crown, light gently bowed sparse fringe in five or six broad separated curved locks above brows, complete narrow unbraided side wisps. Raised soft roots, not modern cropped curls or a helmet cap.",
+      "rear": "TWO loose LOW oval looped chignons behind the ears with short sage cloth ends and one small carved wood leaf pin; a quiet short rear curtain behind the neck. The two loops are relaxed adult ancient styling, not spherical child buns. No visible braid crossing the face or clothes.",
+      "cloth": "Apricot-ivory herbalist robe with wide soft bamboo-green turned lapels and a narrow ochre under-edge. The throat remains clearly visible above a low inner ivory V; one small amber round cloth clasp on the outer shoulder and one simple leaf sprig stitch. Cream body, deeper green lapels, no necklace or high wrap."
+    },
+    {
+      "id": "boy-baicao-02",
+      "gender": "boy",
+      "name": "问药",
+      "sect": "百草谷",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Long soft dark brown hair in a relaxed nearly center part, broad lofty upper crown waves and two slender long falling temple locks. Open brows and normal forehead height. Main hair lifts well away from scalp but falls gently, no short curly haircut or dense tiny coils.",
+      "rear": "A loose LOW looped ponytail at the nape with a simple bamboo pin and broad faded willow cloth tie; straight-to-gently-wavy long back tail kept behind shoulders. No top bun, tiny braids or long hair in front of the collar.",
+      "cloth": "Tea-tan physician cross robe with a moss/sage sleeveless ancient outer vest, pale unbleached low inner V collar and warm brown soft binding. One small wood ring fastening at the shoulder, quiet broad folds and one tiny herb stitch. No scarf, tools or bag held; neck stays exposed.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 18,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    },
+    {
+      "id": "girl-tiangong-02",
+      "gender": "girl",
+      "name": "绛火",
+      "sect": "天工阁",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Lofty dark warm-brown long crown with a broad diagonal soft arched curtain flowing toward VIEWER-RIGHT, opposite left forehead open, one right tapered cheek wisp and quiet left root. Few long rounded clumps, not short choppy spikes.",
+      "rear": "A loose HIGH OVAL woven coil on viewer-left, held with one short plain copper pin and a rust cloth wrap, with several quiet long posterior ends behind the shoulders. No low right spiral bun, crown gears or goggles.",
+      "cloth": "Faded madder-red craft robe with ink-gray plain lapels over an ivory low relaxed V, muted bronze narrow binding and one simple square array clasp on the outer shoulder. A soft dark apron-like panel starts LOW on the chest; no crossing strap above collarbones, no steampunk hardware or metal breastplate."
+    },
+    {
+      "id": "boy-tiangong-02",
+      "gender": "boy",
+      "name": "砺青",
+      "sect": "天工阁",
+      "eye": 1,
+      "mouth": 1,
+      "front": "Traditional full-length black hair with a deep VIEWER-LEFT part and one long soft broad arched curtain flowing to VIEWER-RIGHT; opposite forehead open. Lofty raised main crown, complete slim ear-side roots and tapered temple wisps; no squared short fringe, central M pair or modern shag.",
+      "rear": "A small rectangular FOLDED rear knot secured with a flat matte copper bar, long straight rear hair softly gathered into two broad lower sections behind the shoulders. Quiet practical old-style knot, not a spiky topknot or long face-side braid.",
+      "cloth": "Smoke-gray low shoulder mantle over a muted bronze-green cross robe, ivory relaxed low inner V and one flat dark-brown leather patch at the outer shoulder. Sparse straight geometric seams and tiny matte copper fastening only; no neck guard, high collar, zipper or gears.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 25,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    },
+    {
+      "id": "girl-lingshou-02",
+      "gender": "girl",
+      "name": "山雀",
+      "sect": "灵兽山",
+      "eye": 1,
+      "mouth": 2,
+      "front": "Long dark chestnut hair lifted in soft root arches off a mostly open forehead, one loose narrow curved forehead wisp and TWO long flowing temple wisps with rounded attached roots. Airy full crown, not short micro-fringe or pixie hair.",
+      "rear": "A HIGH loosely gathered LONG ponytail on viewer-right, tied with earth-colored rope and a single small wood bead; thick soft tail divides naturally into two long falls behind the shoulder. One small curved carved-wood pin. No shoulder-front braid or giant fur hair ornaments.",
+      "cloth": "Unbleached flax/cream mountain robe with dark ochre woven shoulder edging, moss-green narrow lapels and two small wood toggle fasteners LOW on the upper chest. One low sand-colored woven shoulder flap, no fur pelt. Low ivory V leaves the throat visible, practical light fabric and quiet folds.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 18,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    },
+    {
+      "id": "boy-lingshou-02",
+      "gender": "boy",
+      "name": "松野",
+      "sect": "灵兽山",
+      "eye": 5,
+      "mouth": 1,
+      "front": "Long dark charcoal-brown hair with a slightly off-center OPEN forehead, two thin curved long temple wisps and a substantial buoyant main crown of three or four broad soft lifted waves. Match the successful tall crown proportions of a classic cultivator, no modern layered short side-fan or radiating leaf spikes.",
+      "rear": "A loose LOW half-tied long ponytail behind the occiput, bound by rough moss cloth rope with two short cord ends and one modest curved wood clasp. The long tail falls behind the shoulders, unbraided. No high round knot, horizontal top pin, three short tails or shoulder-front braid.",
+      "cloth": "Deep forest/moss-green travel cross robe with camel-tan low turned lining, an ivory open low inner V and a soft brown SINGLE shoulder leather panel with simple lacing near its OUTER edge. No fur collar, animal skulls, chest harness or throat covering. Broad quiet folds and one small leaf-scale stitch.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 21,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    },
+    {
+      "id": "girl-qingyin-02",
+      "gender": "girl",
+      "name": "听澜",
+      "sect": "清音宫",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Dark cool brown softly parted long hair in two gently falling broad panels, airy high root arches and two narrow tapered temple ends. Mostly open brows, no deep S-curl at the cheek, no huge swept modern bang. Quiet simple line divisions and full soft crown.",
+      "rear": "One elegant HIGH double-petal folded knot at the rear, small and softly rounded, one very thin pale-silver pin and two short pearl ribbon ends; long fine rear fall stays behind the shoulders. No low broad chignon or jade flower braid.",
+      "cloth": "Moon-white and pale water-blue ceremonial hanfu with a low open inner V, a thin translucent-looking blue shoulder stole resting LOW along the shoulders and narrow cool-gray binding. One restrained pale-silver clasp and two sparse curved string-like stitches. No choker, high ruff, music-note symbols or instrument.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 18,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    },
+    {
+      "id": "boy-qingyin-02",
+      "gender": "boy",
+      "name": "寒汀",
+      "sect": "清音宫",
+      "eye": 3,
+      "mouth": 1,
+      "front": "Long blue-black hair in a soft nearly symmetric center part, two long rounded forehead-side arches feeding slender temple locks, open central forehead and full elevated upper crown. Calm broad masses rather than the old deep one-sided S-sweep, no short fringe or slick flat shell.",
+      "rear": "A compact half-up folded tie held by a single small flat pale-jade rectangle and a blue-gray cloth cord, with two wide long straight posterior falls. Modest ancient scholar styling, no cloud-shaped jeweled clasp or elaborate headdress.",
+      "cloth": "Dark crow-blue scholar robe with broad moon-white overlapping lapels, muted pale-teal outer shoulder binding and a soft gray-blue thin shoulder sash sitting well below the neck. Ivory low inner V and tiny silver straight stitching near the outer shoulders only. No high scarf, instrument, lettered motifs or neck jewelry.",
+      "crownCorrection": {
+        "requestedLiftNativePixels": 18,
+        "targetDenseCrownTopNativeY": [
+          5,
+          14
+        ],
+        "preserveForeheadHairline": true
+      }
+    }
+  ],
+  "approvalScope": "V9 Gui Xiu crown height approved; V10 cheek repair is the latest reference for correct occlusion. New designs are not automatically approved.",
+  "outputScope": "Independent asset package; no runtime replacement without an integration request.",
+  "revisionScope": {
+    "changedHair": [
+      "girl-lingshou-02",
+      "girl-qingyin-02",
+      "boy-taixuan-02",
+      "boy-baicao-02",
+      "boy-tiangong-02",
+      "boy-lingshou-02",
+      "boy-qingyin-02"
+    ],
+    "unchangedHair": [
+      "girl-taixuan-02",
+      "girl-baicao-02",
+      "girl-tiangong-02"
+    ],
+    "allTenClothingLayers": "Reused byte-identically from V11; original face/features unchanged.",
+    "requestedMainCrownLiftNativePixels": {
+      "girl-lingshou-02": 18,
+      "girl-qingyin-02": 18,
+      "boy-taixuan-02": 30,
+      "boy-baicao-02": 18,
+      "boy-tiangong-02": 25,
+      "boy-lingshou-02": 21,
+      "boy-qingyin-02": 18
+    },
+    "geometryReference": "V9 Gui Xiu user-approved main crown height; original V11 hairline and temples fixed."
+  }
+}

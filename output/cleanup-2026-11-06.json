@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-06",
+  "status": "completed_reversible_move_outside_project",
+  "scope": "Redundant artifacts from lineage and fox-ear integration; keep final sources, historical design packages, production assets and current release ZIP",
+  "targets": [
+    {
+      "path": "output/character-lineages-2026-11-02/qa/package-all-species-states.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-lineages-2026-11-02/qa/source-all-species-states.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 310979
+    },
+    {
+      "path": "output/character-lineages-2026-11-02/qa/package-demonic-detail.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-lineages-2026-11-02/qa/source-demonic-detail.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 216096
+    },
+    {
+      "path": "output/character-lineages-2026-11-02/qa/package-editor-320.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-lineages-2026-11-02/qa/source-editor-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 80820
+    },
+    {
+      "path": "output/character-lineages-2026-11-02/qa/package-editor-390.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-lineages-2026-11-02/qa/source-editor-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 99629
+    },
+    {
+      "path": "output/character-lineages-2026-11-02/qa/package-purified-detail.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-lineages-2026-11-02/qa/source-purified-detail.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 215684
+    },
+    {
+      "path": "output/character-lineages-2026-11-02/qa/package-species-search-mobile.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-lineages-2026-11-02/qa/source-species-search-mobile.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 80027
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/package-all-species-states.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-fox-ears-2026-11-06/qa/source-all-species-states.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 284219
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/package-demonic-detail.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-fox-ears-2026-11-06/qa/source-demonic-detail.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 215251
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/package-editor-320.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-fox-ears-2026-11-06/qa/source-editor-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 80820
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/package-editor-390.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-fox-ears-2026-11-06/qa/source-editor-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 99629
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/package-purified-detail.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-fox-ears-2026-11-06/qa/source-purified-detail.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 214923
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/package-species-search-mobile.png",
+      "reason": "Byte-identical duplicate of retained source screenshot",
+      "retained": "output/character-fox-ears-2026-11-06/qa/source-species-search-mobile.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 79612
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/before-g-hairstyles.png",
+      "reason": "Intermediate full-page comparison; final before/after and final hairstyle sheets retained",
+      "kind": "file",
+      "files": 1,
+      "bytes": 645122
+    },
+    {
+      "path": "output/character-fox-ears-2026-11-06/qa/before-b-hairstyles.png",
+      "reason": "Intermediate full-page comparison; final before/after and final hairstyle sheets retained",
+      "kind": "file",
+      "files": 1,
+      "bytes": 538418
+    },
+    {
+      "path": "scripts/__pycache__",
+      "reason": "Regenerable Python bytecode cache",
+      "kind": "directory",
+      "files": 1,
+      "bytes": 11407
+    },
+    {
+      "path": "dist/h5/xiuxian-idle-h5",
+      "reason": "Regenerable unpacked release; latest ZIP retained",
+      "kind": "directory",
+      "files": 691,
+      "bytes": 22950238
+    }
+  ],
+  "totals": {
+    "paths": 16,
+    "files": 706,
+    "bytes": 26122874
+  },
+  "permanentlyDeleted": false,
+  "archiveLocation": "C:\\Users\\WINDOWS\\AppData\\Local\\Temp\\xiuxian-art-cleanup-2026-11-06",
+  "deletionBlocked": {
+    "action": "Permanent removal of the reviewed redundant-artifact list",
+    "reason": "Automatic approval rejected: blocked by policy"
+  },
+  "protectedBefore": {
+    "files": 819,
+    "bytes": 337303165,
+    "sha256": "0c98b49ad0359d7b8d4eecf31b7a15a89f6fac1f323923e84a470aaf896f8097"
+  },
+  "protectedAfter": {
+    "files": 819,
+    "bytes": 337303165,
+    "sha256": "0c98b49ad0359d7b8d4eecf31b7a15a89f6fac1f323923e84a470aaf896f8097"
+  }
+}

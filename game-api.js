@@ -4,6 +4,7 @@ initializeGameServices();
 
 const queries = Object.freeze({
   app: queryApp,
+  lineages: queryLineages,
   navigation: queryNavigation,
   top: queryTop,
   home: queryHome,
@@ -39,6 +40,9 @@ const queries = Object.freeze({
 const commands = Object.freeze({
   randomizeAppearance: commandRandomizeAppearance,
   stepAppearance: commandStepAppearance,
+  setAppearancePreviewTraits: commandSetAppearancePreviewTraits,
+  seekLineage: commandSeekLineage,
+  setAppearancePreviewGender: commandSetAppearancePreviewGender,
   confirmCreate: commandConfirmCreate,
   saveAppearance: commandSaveAppearance,
   switchNav: commandSwitchNav,
@@ -104,6 +108,7 @@ const commands = Object.freeze({
 const renderApi = Object.freeze({
   drawCharacter,
   drawCharacterAppearance,
+  portraitLayout,
   randomNieParts
 });
 

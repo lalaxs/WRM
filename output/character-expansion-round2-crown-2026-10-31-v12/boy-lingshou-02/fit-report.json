@@ -1,0 +1,177 @@
+{
+  "parts": {
+    "cloth": {
+      "source": "boy-lingshou-02/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.34551995015999215,
+          0.0,
+          -37.99387799615021
+        ],
+        [
+          0.0,
+          0.34551995015999215,
+          5.117006365480108
+        ]
+      ],
+      "rawSource": "boy-lingshou-02/sources/cloth-board.png",
+      "registration": {
+        "goodMatches": 68,
+        "inliers": 15,
+        "scale": 0.7144841485792662,
+        "offset720": [
+          100.22737853579895,
+          186.67376124985398
+        ],
+        "medianResidual720": 1.4112845801934302,
+        "maxResidual720": 3.545877985432686,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          5,
+          5,
+          122,
+          122
+        ],
+        [
+          1131,
+          4,
+          1249,
+          122
+        ],
+        [
+          5,
+          1128,
+          123,
+          1246
+        ],
+        [
+          1131,
+          1128,
+          1249,
+          1246
+        ]
+      ],
+      "skinLikeNativePixels": 7004
+    },
+    "hair_qian": {
+      "source": "boy-lingshou-02/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.29795966952533476,
+          0.0,
+          -11.875079029773573
+        ],
+        [
+          0.0,
+          0.29795966952533476,
+          -54.181194604688905
+        ]
+      ],
+      "rawSource": "boy-lingshou-02/sources/hair_qian-board.png",
+      "registration": {
+        "goodMatches": 117,
+        "inliers": 40,
+        "scale": 0.61844739327676,
+        "offset720": [
+          127.77693951729242,
+          43.77025878073791
+        ],
+        "medianResidual720": 2.1254216160607307,
+        "maxResidual720": 5.061598885689433,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          5,
+          5,
+          122,
+          123
+        ],
+        [
+          1131,
+          5,
+          1248,
+          123
+        ],
+        [
+          5,
+          1129,
+          123,
+          1246
+        ],
+        [
+          1131,
+          1128,
+          1248,
+          1246
+        ]
+      ],
+      "skinLikeNativePixels": 0
+    },
+    "hair_hou": {
+      "source": "boy-lingshou-02/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.46502090395742074,
+          0.0,
+          -112.62850686920716
+        ],
+        [
+          0.0,
+          0.46502090395742074,
+          -117.73051590126997
+        ]
+      ],
+      "rawSource": "boy-lingshou-02/sources/hair_hou-board.png",
+      "registration": {
+        "goodMatches": 102,
+        "inliers": 68,
+        "scale": 0.9654593720973759,
+        "offset720": [
+          10.844167699707095,
+          0.6981264154067535
+        ],
+        "medianResidual720": 1.5210088729915614,
+        "maxResidual720": 4.979578152966943,
+        "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          5,
+          5,
+          123,
+          123
+        ],
+        [
+          1131,
+          5,
+          1249,
+          123
+        ],
+        [
+          5,
+          1129,
+          123,
+          1247
+        ],
+        [
+          1131,
+          1129,
+          1249,
+          1247
+        ]
+      ],
+      "skinLikeNativePixels": 18
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 63,
+    "skinWidth": {
+      "300": 78,
+      "310": 68,
+      "320": 56
+    }
+  }
+}

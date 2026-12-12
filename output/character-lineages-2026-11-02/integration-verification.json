@@ -1,0 +1,56 @@
+{
+  "installedOn": "2026-11-02",
+  "species": [
+    "human",
+    "fox",
+    "merfolk",
+    "dragon",
+    "flora"
+  ],
+  "specialStates": [
+    "demonic"
+  ],
+  "nativeRgbaLayers": 18,
+  "nativeSize": [
+    360,
+    360
+  ],
+  "artBytes": 291193,
+  "generatedWith": "built-in image_gen",
+  "generationAndExtractionCalls": 11,
+  "prompts": [
+    "generation-prompts.json",
+    "fox-root-correction.json"
+  ],
+  "placementMatrices": "asset-index.json",
+  "originalNativeAssetsUnchanged": 83,
+  "previousAddedNativeLayersUnchanged": 60,
+  "previousExpandedLayersUnchanged": 40,
+  "browserSourcePackagePortraitsIdentical": 20,
+  "realUiEncountersPerBuild": 6,
+  "purificationThroughParallelSocialAndReload": true,
+  "mobileViewports": [
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "fullSelftestPassed": true,
+  "selftestLog": "selftest.log",
+  "browserVerification": "qa/browser-verification.json",
+  "package": "dist/h5/xiuxian-idle-h5.zip",
+  "packageSha256": "fe906fb6e618a690bbfae2b09caac94721dd7e6e96490c7c6751f0b75f0245cc",
+  "visualReview": [
+    "qa/source-all-species-states.png",
+    "qa/source-demonic-detail.png",
+    "qa/source-purified-detail.png",
+    "qa/source-species-search-mobile.png",
+    "qa/source-editor-390.png"
+  ],
+  "previewOnly": "Editor species/state selectors never write player identity or demonic status.",
+  "existingSaves": "NPCs with missing fields normalize to human and normal; new species can be encountered without starting a new save."
+}

@@ -1,0 +1,392 @@
+{
+  "sets": 20,
+  "nativeLayers": 60,
+  "expandedHairLayers": 40,
+  "originalFilesUnchanged": {
+    "NIE/boy/hair_hou (1).png": "b441a4642440bf1d259f95ff60a76f76b446c27a9d8942a18d32727f5fb7f729",
+    "NIE/boy/hair_hou (2).png": "d02d7bb6344e5530356bb5f637b7ba9304c5de37899bf04181cf923b4f5e545a",
+    "NIE/boy/hair_hou (3).png": "cbf509e9c45952a3e651a99551a93a7db4733d31c9b0b64ace091f542f405431",
+    "NIE/boy/hair_hou (4).png": "ad196740b2aa79c5a7a10d373c262a42a8147be29144f52322441a0e9b83c2e9",
+    "NIE/boy/cloth (1).png": "0ea3cf405086b7f4f4542579b4ee6e487bf17126927cab04b3215afc5167bfd0",
+    "NIE/boy/cloth (2).png": "231aeabd14e89cd30ca760e0c8cfb95010e66bcfe556cc0307d93ee22e6f9f93",
+    "NIE/boy/cloth (3).png": "b9dae2b2a0ab6e93a77083b75b77dd05c28d2925e03cb6997e73027278c87abb",
+    "NIE/boy/cloth (4).png": "7ea4824cfc77bda588e7e6b9b1692bb5f821d5d92842a66248f64b908eb85d6b",
+    "NIE/boy/cloth (5).png": "33777570a959815028339f149323bd3b2fdbe11101519101628e007edaf4a33f",
+    "NIE/boy/cloth (6).png": "2909f14a807907f46d0fbf34f272de494301ea83ef63456a5aa99ac2701216bb",
+    "NIE/boy/cloth (7).png": "6a1f9ac8253f76f5b5525063ed6af052dfb8004fee8e1a557a3b445e6c3a314c",
+    "NIE/boy/cloth (8).png": "84c8bf8b0ab05a5c2a2951004690c71fe98e84b53173c1da3aa69b501f30994e",
+    "NIE/boy/cloth (9).png": "191b9a2c4122a0a38861daf3c34c33203462ad6e49be6d67bcd720f2add60c87",
+    "NIE/boy/cloth (10).png": "5e438a622a8a92545250b7610640ca7e280361355efd38a5fde37a32d5b1a5f5",
+    "NIE/boy/cloth_baicao (1).png": "6e3cc25ebae2c56a3f1974b9ff75023d53c0ec704a1bc4ec3868bd73ca29d892",
+    "NIE/boy/cloth_baicao (2).png": "7db7a2e8d0544958aa51b24af7f381c0a7c9cb60b2fb6cc7f859dba0726e949f",
+    "NIE/boy/cloth_baicao (3).png": "59808ce6059fe2d370e03e3242eba71f0fa32991c0ee2ae40d4f1ae018f661e5",
+    "NIE/boy/cloth_lingshou (1).png": "6cc9e04dabbd69cf42e9098161b354ef075cc34caf490408c76d99b256def06e",
+    "NIE/boy/cloth_lingshou (2).png": "db064335f84c8a275e8696c564ba91960743871c5e4cd2f121ffdd0728b00a56",
+    "NIE/boy/cloth_lingshou (3).png": "968470c877f5a8433c0039836e74f50cfa054a12e7d1ea43a231cb120c232341",
+    "NIE/boy/cloth_qinggong (1).png": "f1a05bc460f291507ad3287548e0090957075bf7368d186b06efc0397b303c6c",
+    "NIE/boy/cloth_qinggong (2).png": "f2f52c8b2fc35babe87e21befd589b92fecc8990cdc1231ee0b95f20fafd7274",
+    "NIE/boy/cloth_qinggong (3).png": "2b9ae172b669b4f4f1c399d3ea2c3c7f2e459cb7d5f494fb8c23f4dcdb308f20",
+    "NIE/boy/cloth_taixuan (1).png": "81acd1d59b3c7781fdf5e03c52f56e547d5083f89dc868a0407413b4897403f6",
+    "NIE/boy/cloth_taixuan (2).png": "9dfc114a2f714d97666ee9d84db5cc333c0c3bd9ba3294c5f609a712a424cf5e",
+    "NIE/boy/cloth_taixuan (3).png": "0bcbf6979203b63afa648fd4eea5eace79a90eea2c3a2b99dd616c9a55ff767e",
+    "NIE/boy/cloth_tiangong (1).png": "7cac5382b9cd10f934040c1582a319d533fd42e7adbb43eb00369f04847e8818",
+    "NIE/boy/cloth_tiangong (2).png": "117158eee42a005e40380b815f84efa0e9a5cdb17971e6e409203b0e92efd671",
+    "NIE/boy/cloth_tiangong (3).png": "73be1e0a5479097af98f420303405a2f94695954fe582e365081a8c4ef6e91df",
+    "NIE/boy/girl_face.png": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+    "NIE/boy/mouse (1).png": "9aa69fc29b48059a917f8523be2b9a67c89da5a8045085ddf21eab29464ca91b",
+    "NIE/boy/nose (1).png": "922be892174341fdc3652330a78628b435565971ee39a84f98b7f0e90d49971e",
+    "NIE/boy/nose (2).png": "d68ca4430100818d2c927b1c71133ab9e75e2a16d5676906f4b517497df865ab",
+    "NIE/boy/eye (1).png": "be9a878c3bc41373290a6757ab7811946abc5f33b043b419d361367d9aa26788",
+    "NIE/boy/eye (2).png": "63a73efb87fcc5229d2f4e77523d32b5a7c94c84c78d1cf10f6ac99382f75cbd",
+    "NIE/boy/eye (3).png": "cf158e84ccfcb826019bb4588cce84a79e3efbaec3eb20aa4876cab65a8b7aab",
+    "NIE/boy/eye (4).png": "921213860715d8531a741996b39c078c8a38cfd8cfb32a95f4f032a1a85704cd",
+    "NIE/boy/eye (5).png": "9e1758a651aad79aa19cfc6ddd4d49ebfdd1b940dd86665d45cb926d1d733ad9",
+    "NIE/boy/hair_qian (1).png": "4d5471cc43642b615b12e824b001dd6614ef9e9ae4069f2037073fb35d9471d6",
+    "NIE/boy/hair_qian (2).png": "ad8141ec029db16c677c0fe01caba0238ea3c94ba3ddf10908488f2e3596750b",
+    "NIE/boy/hair_qian (3).png": "02cbc2d5e85848ed657d77debd9b5fbce75980c3a333379447dbed38beaa06cb",
+    "NIE/boy/hair_qian (4).png": "727ab864e1fd86e5f9d2d32cff99f435c7640ef378ac1be4e4e597dd37cf138c",
+    "NIE/boy/hair_qian (5).png": "fe25df8c573efa8ce0ff7146e295ef39123605bc201615d8187551c3377bf0d2",
+    "NIE/girl/hair_hou (1).png": "28279cc9fc79fcbd8dc723306b8d455d49cf22a064d6973a434d4268f969d17e",
+    "NIE/girl/hair_hou (2).png": "5a5006dbc7ed4b243711b18d12087bacb92d4aa6c6750e076d06dd5da7b5a2d8",
+    "NIE/girl/hair_hou (3).png": "9c6368d07deb69f878a840d045ea73af615c3176a4f53e57271e19c8d56f6931",
+    "NIE/girl/hair_hou (4).png": "086c3cdff0f0e591d5ef0824dc8dbc539bc96486731731bc96a7de87e0714d90",
+    "NIE/girl/hair_hou (5).png": "55e47377868fde6b47f087cb60192092cde6f5d35b348740ae13798766d90095",
+    "NIE/girl/hair_hou (6).png": "00b04f662c808ffdfe00b2975c8760f60fb9f07225dd838594994f99dc6d385c",
+    "NIE/girl/cloth (1).png": "4e1ffc1d33329e215f153d3bbe45e4b3deaa39ab960762766a120ffd3f12d190",
+    "NIE/girl/cloth (2).png": "25d7d1a71caa5d10f8ad6cf52e4e0d9a56e59a168c30aebbd87e67e111492c5b",
+    "NIE/girl/cloth (3).png": "44127d552f58fbf0da2559495796bfc4e305d610c62f27fbf14e6c93d6503827",
+    "NIE/girl/cloth (4).png": "9c0d7547d134686f7d9cbc8eeb2d602274b74056c516b3dcb8ac6b04e22c4903",
+    "NIE/girl/cloth_baicao (1).png": "26d2e61e4dd56548a2cd190c089f92fb8b8ac49c5ac6eb4e9f86d124e965ddfe",
+    "NIE/girl/cloth_baicao (2).png": "e439174e7aa7a172446b22db6dbcb0a44b8905509e2497a9e977863e704af3b7",
+    "NIE/girl/cloth_baicao (3).png": "672e9d4bf51bd9f020c8ce17f5983619d41808705d46c734caa08f12de94e191",
+    "NIE/girl/cloth_lingshou (1).png": "d87073ff885c4dd77f156604e03d9e2e8a007eca4dc273dc1af8e9ed896fe6a6",
+    "NIE/girl/cloth_lingshou (2).png": "f2bbab12fee560b13bcadefb8343aac54cb85ed61c11099e782d57c1fd37342c",
+    "NIE/girl/cloth_lingshou (3).png": "e6f2777761a82078db715761cf3f753d2aae6c7715db2192e038411e0a27bc19",
+    "NIE/girl/cloth_qingyin (1).png": "e8f40169d69384dfde480c84c062954a6a352dd727ec4b219a344ee1ee500c8b",
+    "NIE/girl/cloth_qingyin (2).png": "caea77d2028cd4065ab4fc5dc60a3a8b2b7c725a6ca0564343b4bd6ec2fef6bb",
+    "NIE/girl/cloth_qingyin (3).png": "e9c4fc7451b1ec7a4ff92b6a093a8d2df78e712071badd436f4a2044d54ecb9d",
+    "NIE/girl/cloth_taixuan (1).png": "6fc480ee48fa499bf29fff5ad8cb7afe8796967a25baccd953b607c8a5566ffd",
+    "NIE/girl/cloth_taixuan (2).png": "8a462c2ffb30f35c2b3fa725e901bd35b239c49fa24da6ae4a0d5e17bf660ba5",
+    "NIE/girl/cloth_taixuan (3).png": "91d8edf73ea7a964ec39316ff05d460d4d6e61aaaac0cfb56a0962241104f649",
+    "NIE/girl/cloth_tiangong (1).png": "51556f7ec11828efe9e313e2b49d38916e2847efcf3b3aadd8f2bbca00848380",
+    "NIE/girl/cloth_tiangong (2).png": "ac9ff89d9c08b557c4fdd62588c5e38c5554481094216f3aa2d647aea1372c4a",
+    "NIE/girl/cloth_tiangong (3).png": "b14108ea430c2259caac189211fd9c94e83c04494f4662cfa363cfcfe7113983",
+    "NIE/girl/girl_face.png": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+    "NIE/girl/mouse (1).png": "e06852256fb3d4f75c7eeb8bee1f858ceb26853f0a6dd24aaad371900b821a35",
+    "NIE/girl/mouse (2).png": "32cb5b5c2b033bb668f4cdcbe447a3b159d56156766b201ffdb63f870f04e3d2",
+    "NIE/girl/nose (1).png": "e9196bd7ff18ebf86d62a647c5e51393d260e700823f21f94acd32b77bae9c42",
+    "NIE/girl/nose (2).png": "200a93aee27f05d90f86428d63b42f7c38f1adbed63885396ee555a3dfec64cf",
+    "NIE/girl/eye (1).png": "9ed21d3a984e6c1bb280716948a7e39b89f5d401d680c8593687928ed1a88e87",
+    "NIE/girl/eye (2).png": "ac9f4e0148929937e5e9b472f044341f5c74fe2e088aba7c1a1535e9b7b0582a",
+    "NIE/girl/hair_qian (1).png": "b40bdd4f045e56cb7717e7fe198fc13d2e8a93d8c948f19c2cb61e835399987a",
+    "NIE/girl/hair_qian (2).png": "b1904c58c9db996f0085bfe47f36fb38ab4efb4ac51400c31e153844c26ac39d",
+    "NIE/girl/hair_qian (3).png": "f674f5504e666e351941b7ea1954c3461cdc5a73afb10ac2728691dc54e28bca",
+    "NIE/girl/hair_qian (4).png": "ada1ceb2158e720c81887276180a952cd8114d78af3b9ed2a036f936401c925c",
+    "NIE/girl/hair_qian (5).png": "faa479e6a2c52e35064f149b3cf6922d6d2eb02964ec9a57cae9923c205d2839",
+    "NIE/girl/hair_qian (6).png": "ed753f1219b80485a88df9fc32908f5500da4f545b58b2dd7e8063dcd938ed51",
+    "NIE/girl/deco (1).png": "45e09322ce5bc32adbd9da47f1707ff0e05cd5c61f78bc1df44b7d54dc52444c",
+    "NIE/girl/deco (2).png": "22429ceae5386f52f6ab3c22c344ebee224611e5022cd9580aecf67fe3d2e960"
+  },
+  "checks": [
+    {
+      "id": "girl-taixuan",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-taixuan",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-taixuan",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-baicao",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-baicao",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-baicao",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-baicao",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-baicao",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-baicao",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "hair_hou",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "cloth",
+      "nativeByteIdentical": true
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "hair_qian",
+      "nativeByteIdentical": true
+    }
+  ]
+}

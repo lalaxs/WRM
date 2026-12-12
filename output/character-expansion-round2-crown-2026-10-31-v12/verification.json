@@ -1,0 +1,221 @@
+{
+  "sets": 10,
+  "runtimeLayers": 30,
+  "allReexportsPixelExact": true,
+  "allUniformTransforms": true,
+  "allOriginalFacesAtOriginScale1": true,
+  "checks": [
+    {
+      "id": "girl-taixuan-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "23436363cb93d11d3d83fd3b7b2145b3c2b4c27c071632cd56108cd64a9305e0"
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "9fd803af7fd3b90d013532ddb4a06c934d6b2a2b8a0b375eb6c4fe1eb0324a18"
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "dbd48921dbe9f538a7100c8d9b09d09205763c7f886fe73ad8b6390cf7a78851"
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "240800be547053226504f2c22c0d016ea7c8dcfaca9f5aece52c5c9bed65cbe2"
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "96652f271ba889d60a44add943c86a5a4cd5367cb830c374bb7b69d713328e4d"
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "81d1b50751f4b2572095e9fbc9b474254d8ade5048868dfae7e5303fa17a1dfc"
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "677b393a7b164b03b2557bd3d0ba11491586f88dbdab4348ba8d40e566cbf6eb"
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "2b02ac70a6041b228bb30e887116ac4b0592d799e86971424ec05399e0d7878d"
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "da98ddc801442b3d6d7db10829af7093c1411cec57954b526951c3986a197747"
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "28cc6c53405c82afdf1cc6f3b6ab99fa4b081fab5bc8dd869107771426408a0d"
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "ffbcf254e7f261616a5ee9725b878b8ea6f321eab6da7857488de5acd1126869"
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "04b4a62f0a5154e44aca0169bdaae6df5d86652750e34e9c30faedc76b91f603"
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "69db292a595ef6ce54a032b3eaebbd82d4bf3d8dafbd5efe788d24f772adb8fe"
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "30d7bbf2dd8eac35ffb337af1fe0348cb3e9db9967aa308504b9e337ce84037a"
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "072b3e67fe051b6f63b0f8b0c738cb9c566899a9c4b25cf259e9f29a8b553565"
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "566d09aed56b316c970acc9611b0ae31b4d84a080f2690ebfff21234dac3cac1"
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "3876cd4d13d13230580b2b7122192dc86659608091437c1b375907bf98143662"
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "7f35a81c7380de7b6246b95ab6ade07e7406fa99e389c9471f4e4d862454b6ff"
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "2fa4463146d5a58692c991c8c28f8c163a6e0e03773989b1e48fdd487009263a"
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "31cb0514e70859f9da761a73372d787421cfc5f715b3e929a3b2139a2f1a8bb1"
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "570365ba863770a72d607eb0d7888c54f2226d6d97071da8f10a251b210c9a57"
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "95399fdd3419050bcd0ce5943f2c996ee0fca42af2c94128ce773da4a92246d9"
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "d4f5066bd001e1801b10becb713a53db23a7090148dd4ceed258224d666cc235"
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "289b42b0b1e9ed222b67edec20a89e0b0b53feb13dfd5f546eeb129cd483bf4d"
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "0445b072e3c78fb61345dd0044d1fc2802a650a582fbe97458f8c1d0571ab78d"
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "84aa6d2d01eb56cdac088b4ec050c054177d41ae4b3bbafa0bc6370b98e08162"
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "d75e78efe640f284984d8ff98aa285ce80325a08d89c67924b95323a8ebc3409"
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "be3c954a87b762835d14ac29cb5d4415b07803584a69056330e3dc217f0ebb5e"
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "09abd5a8eb4cfc33e61daeb460aebb3dfbe07541094bfb434585a10e55ff109b"
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "a6686185560070b1eecc88e8f0245424042f8714626e1dda3994437577b206c8"
+    }
+  ],
+  "placementFallbacksRequiringVisualReview": [],
+  "note": "Technical checks and agent review are not user aesthetic acceptance."
+}

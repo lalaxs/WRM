@@ -1,0 +1,159 @@
+[
+  {
+    "key": "boy-taixuan-02/hair_qian",
+    "id": "boy-taixuan-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Traditional long hair softly swept BACK off a fully OPEN forehead in three large root-lift arches, no descending central M forelocks. Full raised dark ash-black main crown with one long quiet viewer-left temple lock and a shorter right wisp; no modern cropped fringe or radiating spikes.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-df267a36-4455-47b6-b5b2-3d5ada30bad5.png",
+    "status": "superseded",
+    "sourcePackagePath": "boy-taixuan-02/references/hair_qian-before-layer-cleanup.png"
+  },
+  {
+    "key": "boy-taixuan-02/hair_hou",
+    "id": "boy-taixuan-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-taixuan-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A compact high gathered long ponytail held by a modest flat dark-iron rectangular hair clasp, loosely curved rather than a slick tight tie; long tail divides into two broad flowing ends behind the viewer-left shoulder. No braid and no elaborate jeweled crown.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-7b251b37-b43c-4345-9442-1c5abf1b6236.png",
+    "status": "superseded",
+    "sourcePackagePath": "boy-taixuan-02/references/hair_hou-before-layer-cleanup.png"
+  },
+  {
+    "key": "boy-baicao-02/hair_qian",
+    "id": "boy-baicao-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long soft dark brown hair in a relaxed nearly center part, broad lofty upper crown waves and two slender long falling temple locks. Open brows and normal forehead height. Main hair lifts well away from scalp but falls gently, no short curly haircut or dense tiny coils.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-45fedd0d-398f-4360-9f80-0c5aa306db7d.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-baicao-02/hair_hou",
+    "id": "boy-baicao-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-baicao-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A loose LOW looped ponytail at the nape with a simple bamboo pin and broad faded willow cloth tie; straight-to-gently-wavy long back tail kept behind shoulders. No top bun, tiny braids or long hair in front of the collar.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-38db833f-cd84-4875-b321-7f950b030858.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-tiangong-02/hair_qian",
+    "id": "boy-tiangong-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Traditional full-length black hair with a deep VIEWER-LEFT part and one long soft broad arched curtain flowing to VIEWER-RIGHT; opposite forehead open. Lofty raised main crown, complete slim ear-side roots and tapered temple wisps; no squared short fringe, central M pair or modern shag.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-b0287862-ed71-4f58-8847-921bf6b0f1e8.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-tiangong-02/hair_hou",
+    "id": "boy-tiangong-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-tiangong-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A small rectangular FOLDED rear knot secured with a flat matte copper bar, long straight rear hair softly gathered into two broad lower sections behind the shoulders. Quiet practical old-style knot, not a spiky topknot or long face-side braid.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-e4e64f5c-f5d0-4e23-bf00-57909425308e.png",
+    "status": "selected"
+  },
+  {
+    "key": "girl-lingshou-02/hair_qian",
+    "id": "girl-lingshou-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\girl-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long dark chestnut hair lifted in soft root arches off a mostly open forehead, one loose narrow curved forehead wisp and TWO long flowing temple wisps with rounded attached roots. Airy full crown, not short micro-fringe or pixie hair.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-5fe1b95b-20ee-4f86-91b4-d9ac17c7b94d.png",
+    "status": "selected"
+  },
+  {
+    "key": "girl-lingshou-02/hair_hou",
+    "id": "girl-lingshou-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\girl-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A HIGH loosely gathered LONG ponytail on viewer-right, tied with earth-colored rope and a single small wood bead; thick soft tail divides naturally into two long falls behind the shoulder. One small curved carved-wood pin. No shoulder-front braid or giant fur hair ornaments.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-19984349-773e-442e-8ce4-9033d427bb9e.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-lingshou-02/hair_qian",
+    "id": "boy-lingshou-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long dark charcoal-brown hair with a slightly off-center OPEN forehead, two thin curved long temple wisps and a substantial buoyant main crown of three or four broad soft lifted waves. Match the successful tall crown proportions of a classic cultivator, no modern layered short side-fan or radiating leaf spikes.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-7963ac66-241d-4ebc-ada8-2942357e3596.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-lingshou-02/hair_hou",
+    "id": "boy-lingshou-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-lingshou-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A loose LOW half-tied long ponytail behind the occiput, bound by rough moss cloth rope with two short cord ends and one modest curved wood clasp. The long tail falls behind the shoulders, unbraided. No high round knot, horizontal top pin, three short tails or shoulder-front braid.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-6f4d0724-e4d8-4ed4-bd96-ffd43b187739.png",
+    "status": "selected"
+  },
+  {
+    "key": "girl-qingyin-02/hair_qian",
+    "id": "girl-qingyin-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\girl-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Dark cool brown softly parted long hair in two gently falling broad panels, airy high root arches and two narrow tapered temple ends. Mostly open brows, no deep S-curl at the cheek, no huge swept modern bang. Quiet simple line divisions and full soft crown.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-d6194158-3c99-4a20-8e70-fda5a556ba4e.png",
+    "status": "superseded",
+    "sourcePackagePath": "girl-qingyin-02/references/hair_qian-before-layer-cleanup.png"
+  },
+  {
+    "key": "girl-qingyin-02/hair_hou",
+    "id": "girl-qingyin-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\girl-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. One elegant HIGH double-petal folded knot at the rear, small and softly rounded, one very thin pale-silver pin and two short pearl ribbon ends; long fine rear fall stays behind the shoulders. No low broad chignon or jade flower braid.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-033a82df-5c0e-4d87-82b3-5732c51b8db4.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-qingyin-02/hair_qian",
+    "id": "boy-qingyin-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. FRONT HAIR ONLY: the full raised main front crown, soft root arches, original forehead opening/fringe, and separate COMPLETE narrow curved temple/ear-side wisps. Preserve crown thickness and height exactly. All long face-overlapping wisps must have coherent curved two-sided edges and tapered tips; no dark triangular posterior/upper-braid sheet crossing/slashing the cheek/jaw. Those broad sheets belong behind the skin in rear. Preserve attached ear-side roots, no face/ear/jaw-shaped notches cut from real locks. Remove ALL rear knots/buns/ponytails/braids/pins/clips/ribbons and long BACK curtain. NO BRAID in front. Remove all face/skin/ears/neck/body/clothes. Long blue-black hair in a soft nearly symmetric center part, two long rounded forehead-side arches feeding slender temple locks, open central forehead and full elevated upper crown. Calm broad masses rather than the old deep one-sided S-sweep, no short fringe or slick flat shell.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-2fe59f56-d0c6-4107-a269-4e0c79b674aa.png",
+    "status": "selected"
+  },
+  {
+    "key": "boy-qingyin-02/hair_hou",
+    "id": "boy-qingyin-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\output\\character-expansion-round2-crown-2026-10-31-v12\\boy-qingyin-02\\sources\\master-board.png"
+    ],
+    "prompt": "Use case: background-extraction. Image1 is the complete NEW character master. Extract only the requested ONE layer from this exact image, retaining all source scale, placement, muted2D rendering, colors, shapes and all four technical corner circles. Do not redesign/recenter/enlarge/flatten/stretch. Preserve full transparent source canvas. Real alpha0 unused space; no backing/checkerboard/shadows/haze, extra objects or text. REAR HAIR ONLY: rear knots/buns/tails, pins/clips/ribbons/braids and closed full posterior head mass behind the face. Remove every foreground forehead fringe/part/forelock and face-side thin temple wisp; do not copy recognizable front bangs into the closed back cap. No face-shaped hole. The upper braid/root and broad posterior sheets are SOLID and stay BEHIND face/ears. All tails/braids stay behind the shoulder clothes. Preserve the exact source ornaments and visible posterior contour, and the original FLAT portrait-bottom cutoff: do not invent longer rounded hair tails below the complete master's lower garment line. Remove all skin/face/ears/neck/clothes. A compact half-up folded tie held by a single small flat pale-jade rectangle and a blue-gray cloth cord, with two wide long straight posterior falls. Modest ancient scholar styling, no cloud-shaped jeweled clasp or elaborate headdress.\nCRITICAL: This master is the newly corrected RAISED-CROWN version. Its exact full upper crown height, broad convex root-lift arches and lower forehead hairline are authoritative. Do not return to the lower V11 cap, normalize the crown to a generic head, grow the face opening or reduce crown thickness during extraction. Full source canvas and the four corner markers stay fixed. All unused pixels must have alpha=0.",
+    "path": "C:\\Users\\WINDOWS\\.codex\\generated_images\\01a18751-5e32-7ca3-9c0e-9bb1a718cbf5\\exec-3a4c64f2-444d-485f-a449-dd1b33e0de41.png",
+    "status": "selected"
+  }
+]

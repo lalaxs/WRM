@@ -44,6 +44,64 @@ const persisted = JSON.parse(store.get('cloud_save_v1'));
 assert.deepStrictEqual(persisted, JSON.parse(JSON.stringify(expected)),
   'runtime save projection equals the full external snapshot boundary');
 
+// Hot progress fields may use the fast path. Edits to identity or nested data must
+// still match the full external acceptance boundary, for either storage adapter.
+for (const jsonTextStorage of [true, false]) {
+  const run = createHarness({ jsonTextStorage });
+  assert(run.harness.persist(run.clock.now));
+  const person = Object.values(run.harness.state.systems.npcs.records)[0];
+  person.name += '甲';
+  person.preferences.loveItemIds.push('test-item', 'another-item', 'overflow');
+  person.ageRemainderSeconds += 2;
+  person.cultivation += 3;
+  const candidate = run.sandbox.StateModel.captureRuntime(run.harness.state, run.clock.now);
+  const canonical = run.sandbox.SaveSystem.createSnapshot(candidate, run.clock.now);
+  assert(run.harness.persist(run.clock.now));
+  assert.deepStrictEqual(JSON.parse(run.store.get('cloud_save_v1')), JSON.parse(JSON.stringify(canonical)));
+}
+
+const exploration = createHarness();
+const action = exploration.api.queries.gatherPage('采药').explore;
+assert(exploration.api.commands.startAction({ key: action.actionKey }).ok);
+const commandWrites = exploration.controls.primaryWrites;
+const until = exploration.clock.now + action.durationSeconds * 1000;
+while (exploration.clock.now < until) {
+  exploration.clock.now = Math.min(until, exploration.clock.now + 500);
+  assert(exploration.harness.__test.runRuntimeFrame(exploration.clock.now));
+}
+assert(exploration.api.queries.gatherPage('采药').resources.length > 0);
+const credited = exploration.api.queries.top().xiwei;
+assert(credited > 0);
+assert.strictEqual(exploration.controls.primaryWrites, commandWrites, 'mid-run discovery waits for its checkpoint');
+assert(exploration.harness.__test.handleVisibilityChange(true, exploration.clock.now));
+assert(exploration.controls.primaryWrites > commandWrites);
+const onDisk = JSON.parse(exploration.store.get('cloud_save_v1'));
+assert.strictEqual(onDisk.player.breakthrough.cultivation, credited);
+assert.strictEqual(onDisk.processedThroughMs, exploration.clock.now);
+exploration.clock.now += 1000;
+exploration.harness.__test.advanceHidden(exploration.clock.now);
+const hiddenWrites = exploration.controls.primaryWrites;
+assert(exploration.harness.__test.flushLifecycle(exploration.clock.now));
+assert.strictEqual(JSON.parse(exploration.store.get('cloud_save_v1')).processedThroughMs, exploration.clock.now);
+assert(exploration.harness.__test.flushLifecycle(exploration.clock.now));
+assert.strictEqual(exploration.controls.primaryWrites, hiddenWrites + 1, 'pagehide saves new background ticks once');
+
+// The backup may succeed and the primary fail. Retrying must apply the candidate once.
+const torn = createHarness();
+assert(torn.harness.persist(torn.clock.now));
+const persistedBefore = torn.store.get('cloud_save_v1');
+const put = torn.store.set.bind(torn.store);
+torn.store.set = (name, value) => {
+  if (name === 'cloud_save_v1') throw new Error('primary full');
+  return put(name, value);
+};
+assert.strictEqual(torn.api.commands.startAction({ key: action.actionKey }).ok, false);
+assert.strictEqual(torn.store.get('cloud_save_v1'), persistedBefore);
+assert.strictEqual(torn.store.get('cloud_save_v1_backup'), persistedBefore);
+torn.store.set = put;
+assert(torn.harness.commands.retryPersistence());
+assert.strictEqual(JSON.parse(torn.store.get('cloud_save_v1')).current.key, action.actionKey);
+
 const resume = createHarness();
 const start = resume.clock.now;
 assert(resume.harness.__test.handleVisibilityChange(true, start));

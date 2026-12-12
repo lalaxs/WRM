@@ -1,0 +1,355 @@
+{
+  "date": "2026-11-02",
+  "status": "completed_reversible_move_outside_project",
+  "authorization": "User requested removal of unused process artifacts. Selected final art sources/archives and production files are retained.",
+  "totals": {
+    "paths": 42,
+    "files": 2840,
+    "bytes": 1187119539
+  },
+  "preservedFinalRoots": [
+    "output/character-style-2026-10-31-v7",
+    "output/guixiu-cheek-overlap-2026-10-31-v10",
+    "output/character-expansion-round2-crown-2026-10-31-v12"
+  ],
+  "preservedGamePackage": "dist/h5/xiuxian-idle-h5.zip",
+  "protectedBefore": {
+    "files": 1507,
+    "bytes": 339737968,
+    "sha256": "ec872e9cc8ec20a2ad44cca429a8ad93d0ada95b928da9e2d5906863c537e5b2"
+  },
+  "protectedAfterMove": {
+    "files": 1507,
+    "bytes": 339737968,
+    "sha256": "ec872e9cc8ec20a2ad44cca429a8ad93d0ada95b928da9e2d5906863c537e5b2"
+  },
+  "permanentlyDeleted": false,
+  "archiveLocation": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷_清理备份_2026-11-02",
+  "movedOut": [
+    {
+      "path": "output/browser-tools",
+      "kind": "directory",
+      "files": 472,
+      "bytes": 433438638
+    },
+    {
+      "path": "output/character-expansion-2026-10-31-loft-v6",
+      "kind": "directory",
+      "files": 260,
+      "bytes": 130057115
+    },
+    {
+      "path": "output/character-expansion-round2-2026-10-31",
+      "kind": "directory",
+      "files": 258,
+      "bytes": 126369186
+    },
+    {
+      "path": "output/character-expansion-2026-10-30-redraw-v3",
+      "kind": "directory",
+      "files": 171,
+      "bytes": 114657629
+    },
+    {
+      "path": "output/character-expansion-2026-10-30-alignment-v2",
+      "kind": "directory",
+      "files": 132,
+      "bytes": 72647237
+    },
+    {
+      "path": "output/character-expansion-2026-10-30",
+      "kind": "directory",
+      "files": 133,
+      "bytes": 70340585
+    },
+    {
+      "path": "output/character-expansion-2026-10-30-fit-v4",
+      "kind": "directory",
+      "files": 255,
+      "bytes": 69847977
+    },
+    {
+      "path": "output/character-expansion-2026-10-30-volume-v5",
+      "kind": "directory",
+      "files": 231,
+      "bytes": 67270731
+    },
+    {
+      "path": "output/character-art-study",
+      "kind": "directory",
+      "files": 104,
+      "bytes": 42061384
+    },
+    {
+      "path": "output/guixiu-raised-crown-2026-10-31-v9",
+      "kind": "directory",
+      "files": 52,
+      "bytes": 12782095
+    },
+    {
+      "path": "output/guixiu-traditional-hair-2026-10-31-v8",
+      "kind": "directory",
+      "files": 42,
+      "bytes": 9670438
+    },
+    {
+      "path": "output/hair-loft-study-2026-10-30",
+      "kind": "directory",
+      "files": 26,
+      "bytes": 8622517
+    },
+    {
+      "path": "dist/h5/xiuxian-idle-h5",
+      "kind": "directory",
+      "files": 673,
+      "bytes": 22674049
+    },
+    {
+      "path": "output/character-style-2026-10-31-v7/__pycache__",
+      "kind": "directory",
+      "files": 2,
+      "bytes": 17720
+    },
+    {
+      "path": "output/guixiu-cheek-overlap-2026-10-31-v10/__pycache__",
+      "kind": "directory",
+      "files": 1,
+      "bytes": 2149
+    },
+    {
+      "path": "output/character-expansion-round2-crown-2026-10-31-v12/__pycache__",
+      "kind": "directory",
+      "files": 2,
+      "bytes": 22450
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/package-all20-in-game.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 888984
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/package-creator-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 86268
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/package-creator-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 111386
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/package-creator-desktop.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 151960
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/package-npc-mobile.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 93634
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/source-all20-in-game.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 888984
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/source-creator-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 86278
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/source-creator-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 111386
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/source-creator-desktop.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 151960
+    },
+    {
+      "path": "output/character-art-integration-2026-11-01/source-npc-mobile.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 93634
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/package-all20-in-game.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 888984
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/package-creator-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 77986
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/package-creator-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 97904
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/package-creator-desktop.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 134293
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/package-npc-mobile.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 91238
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/source-all20-in-game.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 888984
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/source-creator-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 77986
+    },
+    {
+      "path": "output/character-art-framing-2026-11-01/source-creator-desktop.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 134293
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-all20-in-game.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 888984
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-creator-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 77986
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-creator-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 97904
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-creator-desktop.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 134293
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-male-editor-1440.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 126589
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-male-editor-320.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 72938
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-male-editor-390.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 91565
+    },
+    {
+      "path": "output/character-male-preview-2026-11-01/package-npc-mobile.png",
+      "kind": "file",
+      "files": 1,
+      "bytes": 91238
+    }
+  ],
+  "intentionalReferenceCorrections": [
+    {
+      "id": "girl-taixuan",
+      "from": "output/character-style-2026-10-31-v7/girl-taixuan/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/girl-taixuan/full-preview.png"
+    },
+    {
+      "id": "girl-baicao",
+      "from": "output/character-style-2026-10-31-v7/girl-baicao/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/girl-baicao/full-preview.png"
+    },
+    {
+      "id": "girl-tiangong",
+      "from": "output/character-style-2026-10-31-v7/girl-tiangong/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/girl-tiangong/full-preview.png"
+    },
+    {
+      "id": "girl-lingshou",
+      "from": "output/character-style-2026-10-31-v7/girl-lingshou/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/girl-lingshou/full-preview.png"
+    },
+    {
+      "id": "girl-qingyin",
+      "from": "output/character-style-2026-10-31-v7/girl-qingyin/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/girl-qingyin/full-preview.png"
+    },
+    {
+      "id": "boy-taixuan",
+      "from": "output/character-style-2026-10-31-v7/boy-taixuan/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/boy-taixuan/full-preview.png"
+    },
+    {
+      "id": "boy-baicao",
+      "from": "output/character-style-2026-10-31-v7/boy-baicao/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/boy-baicao/full-preview.png"
+    },
+    {
+      "id": "boy-tiangong",
+      "from": "output/character-style-2026-10-31-v7/boy-tiangong/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/boy-tiangong/full-preview.png"
+    },
+    {
+      "id": "boy-qingyin",
+      "from": "output/character-style-2026-10-31-v7/boy-qingyin/full-crown-preview.png",
+      "to": "output/character-style-2026-10-31-v7/boy-qingyin/full-preview.png"
+    }
+  ],
+  "storageSpaceFreed": false,
+  "verification": {
+    "protectedFilesUnchangedByMove": true,
+    "selectedSourceFilesExistAndMatchHashes": 60,
+    "nativeLayersMatchHashes": 60,
+    "expandedHairLayersMatchHashes": 40,
+    "originalNativeImagesUnchanged": 83,
+    "installedReferenceCompositesExist": 20,
+    "selectedAssetIndicesRemainSelfContained": true,
+    "v12ArchiveSha256MatchesBaseline": true,
+    "latestGameZipCrcPassed": true,
+    "latestGameZipCatalogMatchesSource": true,
+    "selftestsPassed": [
+      "selftest_character_art",
+      "selftest_appearance_preview",
+      "selftest_npc_appearance",
+      "selftest_runtime_modules"
+    ]
+  },
+  "intentionalPostCleanupChanges": [
+    "NIE/character-sets.json: corrected nine pre-existing V7 preview filename references",
+    "scripts/install-character-art.py: preserve the corrected V7 preview filename on reinstall",
+    "dist/h5/xiuxian-idle-h5.zip: rebuilt outside the project to include the corrected catalog"
+  ],
+  "latestGamePackageSha256": "e878c92bba722f11f306d86195f922a7d36908e6b0df0539b616075000f3637e",
+  "previousGamePackageArchive": "dist/h5/previous-xiuxian-idle-h5.zip"
+}

@@ -560,6 +560,7 @@ function combatActiveView(model) {
 }
 
 function combatPendingLootView(model) {
+  if (!model.systems || !model.systems.combat || !model.systems.combat.pendingLoot) return null;
   try {
     const pending = stage3Bootstrap.CombatRewards.queryPending(model);
     if (!pending) return null;
@@ -780,8 +781,22 @@ function queryCombat(input) {
   const model = stage2QueryModel();
   const active = combatActiveView(model);
   const status = combatStatusView(model);
+  // The region and dungeon rules inspect a detached model. Only these branches
+  // participate in eligibility, enemy counts, and the current encounter.
+  const player = model.player;
+  const progressModel = {
+    current: model.current,
+    rngState: model.rngState,
+    player: player && {
+      combat: player.combat && { injury: player.combat.injury },
+      combatProgress: player.combatProgress,
+      breakthrough: player.breakthrough,
+      inventory: player.inventory && { stacks: player.inventory.stacks }
+    },
+    systems: { combat: model.systems && model.systems.combat }
+  };
   if (fields.tab === 'regions') {
-    const view = stage3Bootstrap.CombatProgress.queryRegions(model);
+    const view = stage3Bootstrap.CombatProgress.queryRegions(progressModel);
     return readonlyQuery({
       tab: 'regions',
       regions: combatRegionViewRows(view.regions),
@@ -791,7 +806,7 @@ function queryCombat(input) {
     });
   }
   if (fields.tab === 'dungeons') {
-    const view = stage3Bootstrap.CombatProgress.queryDungeons(model);
+    const view = stage3Bootstrap.CombatProgress.queryDungeons(progressModel);
     return readonlyQuery({
       tab: 'dungeons',
       dungeons: combatDungeonViewRows(view.dungeons),

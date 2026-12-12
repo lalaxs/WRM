@@ -1,0 +1,199 @@
+{
+  "results": [
+    {
+      "label": "source",
+      "portraits": [
+        {
+          "id": "girl-taixuan",
+          "sha256": "d6d201402581950e928c146bd920f539b506bae7eb169437707f75398a27277f"
+        },
+        {
+          "id": "girl-baicao",
+          "sha256": "933ecb4b4828dbb7d97c5c7383e832bdea1f50bddd85f261f01963ee17db1153"
+        },
+        {
+          "id": "girl-tiangong",
+          "sha256": "90f5df908f25196cc7c34a2329517769a054afac7fc7fe7e32da85a52a05d1f8"
+        },
+        {
+          "id": "girl-lingshou",
+          "sha256": "731f2fbd5fe5486de9221f1502e14c1b04975cdcb9aba8b38766e70d5f7c332e"
+        },
+        {
+          "id": "girl-qingyin",
+          "sha256": "2321a99e182a7d0e6182637c6178168c15475082e75725f004702473152519a2"
+        },
+        {
+          "id": "girl-taixuan-02",
+          "sha256": "f2ae6904256fb95f1ce9c99b2902e9bebabbe2cb2369065a25637c437ae8d6cc"
+        },
+        {
+          "id": "girl-baicao-02",
+          "sha256": "0136be3d73e432e49857b39a0bcbe94e21bdee4ddf097edf17ee6e5e9eb64946"
+        },
+        {
+          "id": "girl-tiangong-02",
+          "sha256": "d210d2de64465f499f02ad9f4c1b3cd1703e83a54078cf71e3343b48e3430ed3"
+        },
+        {
+          "id": "girl-lingshou-02",
+          "sha256": "1463e66b9cef54a92196177c5296dfdcd57519524cde002b477dbbcce134507f"
+        },
+        {
+          "id": "girl-qingyin-02",
+          "sha256": "8061cab4c65d263aec362555bb975855d13c9574c313b3d3a9783d927763a13f"
+        },
+        {
+          "id": "boy-taixuan",
+          "sha256": "382a7897ff3ee3951629bb23ebdb5f3795eda8044bb34d8d685dad88fa515259"
+        },
+        {
+          "id": "boy-baicao",
+          "sha256": "600a6b4a39e108efe03e7c83917218c977ec78fb255db6ffe0280beed7199074"
+        },
+        {
+          "id": "boy-tiangong",
+          "sha256": "39643852fcc8645aa1a8192e9e66c89973b7124d71ac1457509e40c179c9c864"
+        },
+        {
+          "id": "boy-lingshou",
+          "sha256": "cc7111ba8048c84d7f1259c8e9322aa1cacd95b1fd54041579cf097df6dd1464"
+        },
+        {
+          "id": "boy-qingyin",
+          "sha256": "993246919c192fd1a22acf6ca75a8f16d0f1d48aa7dfe8af657d9673044df89b"
+        },
+        {
+          "id": "boy-taixuan-02",
+          "sha256": "6ca94b0f80d825e07599ae6a6035f9e33eab9cc5deba73651b46d4f3ae520913"
+        },
+        {
+          "id": "boy-baicao-02",
+          "sha256": "24bebddd11731e9d7458bdbb00003a7928f3cbc9a6acb2189d88de8d49367b0e"
+        },
+        {
+          "id": "boy-tiangong-02",
+          "sha256": "6f58e96d66e9ce29b6cd406747c337f2e12e1c92722aa11ff96354379d0a7608"
+        },
+        {
+          "id": "boy-lingshou-02",
+          "sha256": "f084955dbb94419d3e00b43140a2a7b0426566dce5fc9612ea5548678ebab3c4"
+        },
+        {
+          "id": "boy-qingyin-02",
+          "sha256": "5dcdd41cbd4dd0bf99884ddacaad97297df45b79b0e28054fd16cbcc990dfc19"
+        }
+      ],
+      "fixedEditorFrame": {
+        "width": 180,
+        "height": 180,
+        "cardHeight": 809
+      },
+      "independentFrontRearControls": true,
+      "mixedHairSaveReload": true,
+      "femaleCreatorSelections": 10,
+      "maleNpcPortraits": 10,
+      "saveReload": true,
+      "errors": [],
+      "missing": []
+    },
+    {
+      "label": "package",
+      "portraits": [
+        {
+          "id": "girl-taixuan",
+          "sha256": "d6d201402581950e928c146bd920f539b506bae7eb169437707f75398a27277f"
+        },
+        {
+          "id": "girl-baicao",
+          "sha256": "933ecb4b4828dbb7d97c5c7383e832bdea1f50bddd85f261f01963ee17db1153"
+        },
+        {
+          "id": "girl-tiangong",
+          "sha256": "90f5df908f25196cc7c34a2329517769a054afac7fc7fe7e32da85a52a05d1f8"
+        },
+        {
+          "id": "girl-lingshou",
+          "sha256": "731f2fbd5fe5486de9221f1502e14c1b04975cdcb9aba8b38766e70d5f7c332e"
+        },
+        {
+          "id": "girl-qingyin",
+          "sha256": "2321a99e182a7d0e6182637c6178168c15475082e75725f004702473152519a2"
+        },
+        {
+          "id": "girl-taixuan-02",
+          "sha256": "f2ae6904256fb95f1ce9c99b2902e9bebabbe2cb2369065a25637c437ae8d6cc"
+        },
+        {
+          "id": "girl-baicao-02",
+          "sha256": "0136be3d73e432e49857b39a0bcbe94e21bdee4ddf097edf17ee6e5e9eb64946"
+        },
+        {
+          "id": "girl-tiangong-02",
+          "sha256": "d210d2de64465f499f02ad9f4c1b3cd1703e83a54078cf71e3343b48e3430ed3"
+        },
+        {
+          "id": "girl-lingshou-02",
+          "sha256": "1463e66b9cef54a92196177c5296dfdcd57519524cde002b477dbbcce134507f"
+        },
+        {
+          "id": "girl-qingyin-02",
+          "sha256": "8061cab4c65d263aec362555bb975855d13c9574c313b3d3a9783d927763a13f"
+        },
+        {
+          "id": "boy-taixuan",
+          "sha256": "382a7897ff3ee3951629bb23ebdb5f3795eda8044bb34d8d685dad88fa515259"
+        },
+        {
+          "id": "boy-baicao",
+          "sha256": "600a6b4a39e108efe03e7c83917218c977ec78fb255db6ffe0280beed7199074"
+        },
+        {
+          "id": "boy-tiangong",
+          "sha256": "39643852fcc8645aa1a8192e9e66c89973b7124d71ac1457509e40c179c9c864"
+        },
+        {
+          "id": "boy-lingshou",
+          "sha256": "cc7111ba8048c84d7f1259c8e9322aa1cacd95b1fd54041579cf097df6dd1464"
+        },
+        {
+          "id": "boy-qingyin",
+          "sha256": "993246919c192fd1a22acf6ca75a8f16d0f1d48aa7dfe8af657d9673044df89b"
+        },
+        {
+          "id": "boy-taixuan-02",
+          "sha256": "6ca94b0f80d825e07599ae6a6035f9e33eab9cc5deba73651b46d4f3ae520913"
+        },
+        {
+          "id": "boy-baicao-02",
+          "sha256": "24bebddd11731e9d7458bdbb00003a7928f3cbc9a6acb2189d88de8d49367b0e"
+        },
+        {
+          "id": "boy-tiangong-02",
+          "sha256": "6f58e96d66e9ce29b6cd406747c337f2e12e1c92722aa11ff96354379d0a7608"
+        },
+        {
+          "id": "boy-lingshou-02",
+          "sha256": "f084955dbb94419d3e00b43140a2a7b0426566dce5fc9612ea5548678ebab3c4"
+        },
+        {
+          "id": "boy-qingyin-02",
+          "sha256": "5dcdd41cbd4dd0bf99884ddacaad97297df45b79b0e28054fd16cbcc990dfc19"
+        }
+      ],
+      "fixedEditorFrame": {
+        "width": 180,
+        "height": 180,
+        "cardHeight": 809
+      },
+      "independentFrontRearControls": true,
+      "mixedHairSaveReload": true,
+      "femaleCreatorSelections": 10,
+      "maleNpcPortraits": 10,
+      "saveReload": true,
+      "errors": [],
+      "missing": []
+    }
+  ],
+  "release": "C:\\Users\\WINDOWS\\Desktop\\我在修仙界万人迷\\dist\\h5\\xiuxian-idle-h5.zip"
+}

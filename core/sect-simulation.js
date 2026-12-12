@@ -58,8 +58,8 @@
       : [];
   }
 
-  function onFirstActionCompleted(model, helpers) {
-    const state = clone(model);
+  function onFirstActionCompleted(model, helpers, options) {
+    const state = options && options.inPlace ? model : clone(model);
     const player = state.player || {};
     const sectPlayer = state.systems && state.systems.sects &&
       state.systems.sects.player;

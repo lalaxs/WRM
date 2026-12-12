@@ -5,12 +5,21 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 
+  function create(catalog) {
+
   function qianIndices(set) {
     return Array.isArray(set.qian) ? set.qian.slice() : [set.qian];
   }
 
   // 仅列出「强制互配」的发型。未列入的前发/后发可自由混搭。
-  // 例：男角色白发前后发只能彼此搭配。
+  // 新增设计的配对只用于随机生成；手动选择前后发时允许独立混搭。
+  function addedSets(gender) {
+    const sets = catalog && catalog[gender] && catalog[gender].hairSets;
+    return (Array.isArray(sets) ? sets : []).map(function (set) {
+      return Object.freeze({ id: set.id, label: set.label, hou: set.hou, qian: set.qian, deco: set.deco });
+    });
+  }
+  const DESIGNS = Object.freeze({ b: addedSets('b'), g: addedSets('g') });
   const EXCLUSIVE = Object.freeze({
     b: Object.freeze([
       Object.freeze({ id: 'white', label: '白发', hou: 0, qian: 0 })
@@ -139,6 +148,16 @@
     return parts;
   }
 
+  function withStyleDefaults(gender, parts) {
+    const sets = DESIGNS[genderKey(gender)];
+    const set = sets.find(function (item) { return item.hou === parts.hair_hou; }) ||
+      sets.find(function (item) { return qianIndices(item).indexOf(parts.hair_qian) >= 0; });
+    if (set && Number.isInteger(set.deco) && set.deco >= 0) {
+      return Object.assign({}, parts, { deco: set.deco });
+    }
+    return parts;
+  }
+
   function stepHairPart(gender, parts, part, delta, listLength) {
     const count = Math.max(0, Number(listLength) || 0);
     if (count <= 0 || !Number.isFinite(delta) || delta === 0) return parts;
@@ -148,7 +167,7 @@
     if (next < 0) next += count;
     const updated = Object.assign({}, parts);
     updated[part] = next;
-    return reconcileAfterChange(gender, updated, part);
+    return withStyleDefaults(gender, reconcileAfterChange(gender, updated, part));
   }
 
   function randomHairParts(gender, parts, houCount, qianCount, rngValue) {
@@ -158,13 +177,25 @@
     const houMax = Math.max(1, Number(houCount) || 1);
     const qianMax = Math.max(1, Number(qianCount) || 1);
     cursor = (Math.imul(cursor, 1664525) + 1013904223) >>> 0;
-    const hou = cursor % houMax;
+    const hou = Math.floor(cursor / 4294967296 * houMax);
     cursor = (Math.imul(cursor, 1664525) + 1013904223) >>> 0;
-    const qian = cursor % qianMax;
-    return normalizeHairParts(gender, Object.assign({}, parts, {
+    // Use high bits too: modulo16 makes consecutive LCG rolls correlate and
+    // can exclude old styles once paired additions bring a catalog to16.
+    const qian = Math.floor(cursor / 4294967296 * qianMax);
+    const rolled = Object.assign({}, parts, {
       hair_hou: hou,
       hair_qian: qian
-    }));
+    });
+    const designs = DESIGNS[genderKey(gender)];
+    const set = designs.find(function (item) { return item.hou === hou; }) ||
+      designs.find(function (item) { return qianIndices(item).indexOf(qian) >= 0; });
+    // Preserve matching complete designs for NPC/random generation without
+    // imposing that pairing on the editor or on a saved manual combination.
+    if (!lookupFor(gender).houToSet[hou] && set) {
+      rolled.hair_hou = set.hou;
+      rolled.hair_qian = qianIndices(set)[0];
+    }
+    return withStyleDefaults(gender, normalizeHairParts(gender, rolled));
   }
 
   return Object.freeze({
@@ -174,4 +205,7 @@
     stepHairPart: stepHairPart,
     randomHairParts: randomHairParts
   });
+  }
+
+  return Object.freeze(Object.assign({ create: create }, create(null)));
 });

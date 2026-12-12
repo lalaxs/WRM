@@ -1,0 +1,2605 @@
+[
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (1).png",
+    "chinY": 296,
+    "skinCenterLastY": 344,
+    "skinBelowChinCenterPx": 48,
+    "skinBelowChinArea": 2857,
+    "skinWidths": {
+      "300": 82,
+      "310": 70,
+      "320": 57,
+      "330": 43
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        349
+      ],
+      [
+        90,
+        331
+      ],
+      [
+        270,
+        331
+      ],
+      [
+        300,
+        347
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (10).png",
+    "chinY": 296,
+    "skinCenterLastY": 307,
+    "skinBelowChinCenterPx": 11,
+    "skinBelowChinArea": 731,
+    "skinWidths": {
+      "300": 81,
+      "310": 0,
+      "320": 0,
+      "330": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        357
+      ],
+      [
+        30,
+        344
+      ],
+      [
+        60,
+        331
+      ],
+      [
+        90,
+        313
+      ],
+      [
+        270,
+        321
+      ],
+      [
+        300,
+        337
+      ],
+      [
+        330,
+        341
+      ],
+      [
+        359,
+        359
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (2).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4713,
+    "skinWidths": {
+      "300": 88,
+      "310": 89,
+      "320": 84,
+      "330": 76
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        354
+      ],
+      [
+        90,
+        332
+      ],
+      [
+        270,
+        330
+      ],
+      [
+        300,
+        349
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (3).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3614,
+    "skinWidths": {
+      "300": 87,
+      "310": 79,
+      "320": 69,
+      "330": 56
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        356
+      ],
+      [
+        60,
+        341
+      ],
+      [
+        90,
+        325
+      ],
+      [
+        270,
+        330
+      ],
+      [
+        300,
+        345
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (4).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4748,
+    "skinWidths": {
+      "300": 88,
+      "310": 91,
+      "320": 87,
+      "330": 77
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        358
+      ],
+      [
+        60,
+        342
+      ],
+      [
+        90,
+        329
+      ],
+      [
+        270,
+        336
+      ],
+      [
+        300,
+        349
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (5).png",
+    "chinY": 296,
+    "skinCenterLastY": 355,
+    "skinBelowChinCenterPx": 59,
+    "skinBelowChinArea": 2558,
+    "skinWidths": {
+      "300": 79,
+      "310": 72,
+      "320": 57,
+      "330": 35
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        314
+      ],
+      [
+        30,
+        302
+      ],
+      [
+        60,
+        292
+      ],
+      [
+        90,
+        283
+      ],
+      [
+        270,
+        289
+      ],
+      [
+        300,
+        307
+      ],
+      [
+        330,
+        327
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (6).png",
+    "skinSeedMissing": true
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (7).png",
+    "chinY": 296,
+    "skinCenterLastY": 311,
+    "skinBelowChinCenterPx": 15,
+    "skinBelowChinArea": 721,
+    "skinWidths": {
+      "300": 66,
+      "310": 17,
+      "320": 0,
+      "330": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        350
+      ],
+      [
+        90,
+        339
+      ],
+      [
+        270,
+        343
+      ],
+      [
+        300,
+        356
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (8).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4115,
+    "skinWidths": {
+      "300": 89,
+      "310": 86,
+      "320": 76,
+      "330": 65
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        350
+      ],
+      [
+        90,
+        330
+      ],
+      [
+        270,
+        329
+      ],
+      [
+        300,
+        350
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth (9).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4704,
+    "skinWidths": {
+      "300": 88,
+      "310": 89,
+      "320": 87,
+      "330": 77
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        347
+      ],
+      [
+        90,
+        325
+      ],
+      [
+        270,
+        327
+      ],
+      [
+        300,
+        349
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_baicao (1).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4540,
+    "skinWidths": {
+      "300": 91,
+      "310": 91,
+      "320": 81,
+      "330": 72
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        356
+      ],
+      [
+        60,
+        339
+      ],
+      [
+        90,
+        320
+      ],
+      [
+        270,
+        322
+      ],
+      [
+        300,
+        342
+      ],
+      [
+        330,
+        358
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_baicao (2).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3794,
+    "skinWidths": {
+      "300": 82,
+      "310": 76,
+      "320": 68,
+      "330": 63
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        358
+      ],
+      [
+        90,
+        336
+      ],
+      [
+        270,
+        338
+      ],
+      [
+        300,
+        359
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_baicao (3).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3881,
+    "skinWidths": {
+      "300": 83,
+      "310": 82,
+      "320": 73,
+      "330": 62
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        356
+      ],
+      [
+        30,
+        354
+      ],
+      [
+        60,
+        351
+      ],
+      [
+        90,
+        331
+      ],
+      [
+        270,
+        332
+      ],
+      [
+        300,
+        353
+      ],
+      [
+        330,
+        358
+      ],
+      [
+        359,
+        358
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_lingshou (1).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3044,
+    "skinWidths": {
+      "300": 77,
+      "310": 67,
+      "320": 43,
+      "330": 38
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        359
+      ],
+      [
+        60,
+        342
+      ],
+      [
+        90,
+        319
+      ],
+      [
+        270,
+        323
+      ],
+      [
+        300,
+        347
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_lingshou (2).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3372,
+    "skinWidths": {
+      "300": 90,
+      "310": 80,
+      "320": 66,
+      "330": 51
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        359
+      ],
+      [
+        60,
+        286
+      ],
+      [
+        90,
+        274
+      ],
+      [
+        270,
+        278
+      ],
+      [
+        300,
+        352
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_lingshou (3).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 2516,
+    "skinWidths": {
+      "300": 77,
+      "310": 65,
+      "320": 51,
+      "330": 36
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        331
+      ],
+      [
+        30,
+        296
+      ],
+      [
+        60,
+        286
+      ],
+      [
+        90,
+        280
+      ],
+      [
+        270,
+        283
+      ],
+      [
+        300,
+        290
+      ],
+      [
+        330,
+        299
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_qinggong (1).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3468,
+    "skinWidths": {
+      "300": 84,
+      "310": 75,
+      "320": 64,
+      "330": 54
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        348
+      ],
+      [
+        90,
+        326
+      ],
+      [
+        270,
+        326
+      ],
+      [
+        300,
+        350
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_qinggong (2).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4118,
+    "skinWidths": {
+      "300": 88,
+      "310": 86,
+      "320": 77,
+      "330": 66
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        347
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        326
+      ],
+      [
+        300,
+        351
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        336
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_qinggong (3).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3630,
+    "skinWidths": {
+      "300": 82,
+      "310": 80,
+      "320": 70,
+      "330": 58
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        352
+      ],
+      [
+        90,
+        313
+      ],
+      [
+        270,
+        314
+      ],
+      [
+        300,
+        359
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_taixuan (1).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 4149,
+    "skinWidths": {
+      "300": 89,
+      "310": 88,
+      "320": 76,
+      "330": 65
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        351
+      ],
+      [
+        90,
+        330
+      ],
+      [
+        270,
+        340
+      ],
+      [
+        300,
+        355
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_taixuan (2).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3666,
+    "skinWidths": {
+      "300": 87,
+      "310": 79,
+      "320": 69,
+      "330": 56
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        348
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        334
+      ],
+      [
+        300,
+        355
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_taixuan (3).png",
+    "chinY": 296,
+    "skinCenterLastY": 358,
+    "skinBelowChinCenterPx": 62,
+    "skinBelowChinArea": 3226,
+    "skinWidths": {
+      "300": 82,
+      "310": 78,
+      "320": 66,
+      "330": 51
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        346
+      ],
+      [
+        90,
+        326
+      ],
+      [
+        270,
+        334
+      ],
+      [
+        300,
+        353
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_tiangong (1).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3793,
+    "skinWidths": {
+      "300": 92,
+      "310": 85,
+      "320": 74,
+      "330": 59
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        343
+      ],
+      [
+        90,
+        319
+      ],
+      [
+        270,
+        322
+      ],
+      [
+        300,
+        346
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_tiangong (2).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3739,
+    "skinWidths": {
+      "300": 88,
+      "310": 82,
+      "320": 70,
+      "330": 60
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        344
+      ],
+      [
+        90,
+        322
+      ],
+      [
+        270,
+        326
+      ],
+      [
+        300,
+        346
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "original",
+    "name": "cloth_tiangong (3).png",
+    "chinY": 296,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3925,
+    "skinWidths": {
+      "300": 89,
+      "310": 81,
+      "320": 72,
+      "330": 62
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        347
+      ],
+      [
+        90,
+        328
+      ],
+      [
+        270,
+        326
+      ],
+      [
+        300,
+        348
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "generated",
+    "name": "boy-taixuan",
+    "chinY": 296,
+    "skinCenterLastY": 320,
+    "skinBelowChinCenterPx": 24,
+    "skinBelowChinArea": 631,
+    "skinWidths": {
+      "300": 42,
+      "310": 23,
+      "320": 5,
+      "330": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        336
+      ],
+      [
+        30,
+        326
+      ],
+      [
+        60,
+        313
+      ],
+      [
+        90,
+        296
+      ],
+      [
+        270,
+        295
+      ],
+      [
+        300,
+        310
+      ],
+      [
+        330,
+        322
+      ],
+      [
+        359,
+        334
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "generated",
+    "name": "boy-baicao",
+    "chinY": 296,
+    "skinCenterLastY": 324,
+    "skinBelowChinCenterPx": 28,
+    "skinBelowChinArea": 787,
+    "skinWidths": {
+      "300": 44,
+      "310": 29,
+      "320": 12,
+      "330": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        337
+      ],
+      [
+        30,
+        324
+      ],
+      [
+        60,
+        310
+      ],
+      [
+        90,
+        293
+      ],
+      [
+        270,
+        293
+      ],
+      [
+        300,
+        310
+      ],
+      [
+        330,
+        322
+      ],
+      [
+        359,
+        334
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "generated",
+    "name": "boy-tiangong",
+    "chinY": 296,
+    "skinCenterLastY": 313,
+    "skinBelowChinCenterPx": 17,
+    "skinBelowChinArea": 221,
+    "skinWidths": {
+      "300": 16,
+      "310": 8,
+      "320": 0,
+      "330": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        329
+      ],
+      [
+        30,
+        316
+      ],
+      [
+        60,
+        304
+      ],
+      [
+        90,
+        287
+      ],
+      [
+        270,
+        288
+      ],
+      [
+        300,
+        303
+      ],
+      [
+        330,
+        316
+      ],
+      [
+        359,
+        329
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "generated",
+    "name": "boy-lingshou",
+    "chinY": 296,
+    "skinCenterLastY": 316,
+    "skinBelowChinCenterPx": 20,
+    "skinBelowChinArea": 425,
+    "skinWidths": {
+      "300": 32,
+      "310": 16,
+      "320": 0,
+      "330": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        353
+      ],
+      [
+        30,
+        313
+      ],
+      [
+        60,
+        297
+      ],
+      [
+        90,
+        280
+      ],
+      [
+        270,
+        298
+      ],
+      [
+        300,
+        312
+      ],
+      [
+        330,
+        325
+      ],
+      [
+        359,
+        356
+      ]
+    ]
+  },
+  {
+    "gender": "boy",
+    "origin": "generated",
+    "name": "boy-qingyin",
+    "chinY": 296,
+    "skinCenterLastY": 330,
+    "skinBelowChinCenterPx": 34,
+    "skinBelowChinArea": 1139,
+    "skinWidths": {
+      "300": 54,
+      "310": 38,
+      "320": 23,
+      "330": 8
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        349
+      ],
+      [
+        30,
+        338
+      ],
+      [
+        60,
+        326
+      ],
+      [
+        90,
+        307
+      ],
+      [
+        270,
+        306
+      ],
+      [
+        300,
+        324
+      ],
+      [
+        330,
+        337
+      ],
+      [
+        359,
+        349
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth (1).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 7209,
+    "skinWidths": {
+      "280": 72,
+      "290": 74,
+      "300": 76,
+      "310": 88
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        348
+      ],
+      [
+        60,
+        339
+      ],
+      [
+        90,
+        330
+      ],
+      [
+        270,
+        327
+      ],
+      [
+        300,
+        339
+      ],
+      [
+        330,
+        348
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth (2).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 7524,
+    "skinWidths": {
+      "280": 69,
+      "290": 68,
+      "300": 71,
+      "310": 84
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        350
+      ],
+      [
+        60,
+        339
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        328
+      ],
+      [
+        300,
+        339
+      ],
+      [
+        330,
+        350
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth (3).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 7300,
+    "skinWidths": {
+      "280": 72,
+      "290": 73,
+      "300": 77,
+      "310": 84
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        347
+      ],
+      [
+        60,
+        339
+      ],
+      [
+        90,
+        330
+      ],
+      [
+        270,
+        331
+      ],
+      [
+        300,
+        341
+      ],
+      [
+        330,
+        351
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth (4).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 7956,
+    "skinWidths": {
+      "280": 74,
+      "290": 73,
+      "300": 78,
+      "310": 86
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        342
+      ],
+      [
+        60,
+        336
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        326
+      ],
+      [
+        300,
+        337
+      ],
+      [
+        330,
+        343
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_baicao (1).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 4918,
+    "skinWidths": {
+      "280": 72,
+      "290": 72,
+      "300": 72,
+      "310": 77
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        351
+      ],
+      [
+        90,
+        340
+      ],
+      [
+        270,
+        340
+      ],
+      [
+        300,
+        348
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_baicao (2).png",
+    "chinY": 274,
+    "skinCenterLastY": 343,
+    "skinBelowChinCenterPx": 69,
+    "skinBelowChinArea": 4022,
+    "skinWidths": {
+      "280": 78,
+      "290": 77,
+      "300": 75,
+      "310": 60
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        351
+      ],
+      [
+        90,
+        339
+      ],
+      [
+        270,
+        327
+      ],
+      [
+        300,
+        347
+      ],
+      [
+        330,
+        358
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_baicao (3).png",
+    "chinY": 274,
+    "skinCenterLastY": 334,
+    "skinBelowChinCenterPx": 60,
+    "skinBelowChinArea": 2892,
+    "skinWidths": {
+      "280": 76,
+      "290": 76,
+      "300": 60,
+      "310": 39
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        354
+      ],
+      [
+        60,
+        344
+      ],
+      [
+        90,
+        334
+      ],
+      [
+        270,
+        333
+      ],
+      [
+        300,
+        344
+      ],
+      [
+        330,
+        354
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_lingshou (1).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 6018,
+    "skinWidths": {
+      "280": 71,
+      "290": 72,
+      "300": 74,
+      "310": 83
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        353
+      ],
+      [
+        60,
+        343
+      ],
+      [
+        90,
+        330
+      ],
+      [
+        270,
+        325
+      ],
+      [
+        300,
+        336
+      ],
+      [
+        330,
+        348
+      ],
+      [
+        359,
+        359
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_lingshou (2).png",
+    "chinY": 274,
+    "skinCenterLastY": 337,
+    "skinBelowChinCenterPx": 63,
+    "skinBelowChinArea": 3570,
+    "skinWidths": {
+      "280": 75,
+      "290": 76,
+      "300": 82,
+      "310": 63
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        316
+      ],
+      [
+        60,
+        340
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        323
+      ],
+      [
+        300,
+        334
+      ],
+      [
+        330,
+        320
+      ],
+      [
+        359,
+        349
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_lingshou (3).png",
+    "chinY": 274,
+    "skinCenterLastY": 347,
+    "skinBelowChinCenterPx": 73,
+    "skinBelowChinArea": 5584,
+    "skinWidths": {
+      "280": 73,
+      "290": 75,
+      "300": 80,
+      "310": 90
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        335
+      ],
+      [
+        30,
+        335
+      ],
+      [
+        60,
+        313
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        326
+      ],
+      [
+        300,
+        319
+      ],
+      [
+        330,
+        304
+      ],
+      [
+        359,
+        309
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_qingyin (1).png",
+    "chinY": 274,
+    "skinCenterLastY": 350,
+    "skinBelowChinCenterPx": 76,
+    "skinBelowChinArea": 3489,
+    "skinWidths": {
+      "280": 72,
+      "290": 71,
+      "300": 62,
+      "310": 51
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        347
+      ],
+      [
+        30,
+        341
+      ],
+      [
+        60,
+        333
+      ],
+      [
+        90,
+        322
+      ],
+      [
+        270,
+        321
+      ],
+      [
+        300,
+        330
+      ],
+      [
+        330,
+        339
+      ],
+      [
+        359,
+        345
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_qingyin (2).png",
+    "chinY": 274,
+    "skinCenterLastY": 346,
+    "skinBelowChinCenterPx": 72,
+    "skinBelowChinArea": 3120,
+    "skinWidths": {
+      "280": 70,
+      "290": 72,
+      "300": 59,
+      "310": 45
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        359
+      ],
+      [
+        30,
+        355
+      ],
+      [
+        60,
+        346
+      ],
+      [
+        90,
+        335
+      ],
+      [
+        270,
+        330
+      ],
+      [
+        300,
+        342
+      ],
+      [
+        330,
+        353
+      ],
+      [
+        359,
+        358
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_qingyin (3).png",
+    "chinY": 274,
+    "skinCenterLastY": 342,
+    "skinBelowChinCenterPx": 68,
+    "skinBelowChinArea": 2451,
+    "skinWidths": {
+      "280": 74,
+      "290": 66,
+      "300": 43,
+      "310": 28
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        358
+      ],
+      [
+        60,
+        351
+      ],
+      [
+        90,
+        333
+      ],
+      [
+        270,
+        331
+      ],
+      [
+        300,
+        349
+      ],
+      [
+        330,
+        358
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_taixuan (1).png",
+    "chinY": 274,
+    "skinCenterLastY": 314,
+    "skinBelowChinCenterPx": 40,
+    "skinBelowChinArea": 1884,
+    "skinWidths": {
+      "280": 75,
+      "290": 61,
+      "300": 30,
+      "310": 13
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        350
+      ],
+      [
+        90,
+        338
+      ],
+      [
+        270,
+        335
+      ],
+      [
+        300,
+        344
+      ],
+      [
+        330,
+        354
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_taixuan (2).png",
+    "chinY": 274,
+    "skinCenterLastY": 327,
+    "skinBelowChinCenterPx": 53,
+    "skinBelowChinArea": 2191,
+    "skinWidths": {
+      "280": 78,
+      "290": 68,
+      "300": 40,
+      "310": 21
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        357
+      ],
+      [
+        60,
+        345
+      ],
+      [
+        90,
+        346
+      ],
+      [
+        270,
+        345
+      ],
+      [
+        300,
+        344
+      ],
+      [
+        330,
+        354
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_taixuan (3).png",
+    "chinY": 274,
+    "skinCenterLastY": 289,
+    "skinBelowChinCenterPx": 15,
+    "skinBelowChinArea": 158,
+    "skinWidths": {
+      "280": 13,
+      "290": 0,
+      "300": 0,
+      "310": 0
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        358
+      ],
+      [
+        30,
+        351
+      ],
+      [
+        60,
+        345
+      ],
+      [
+        90,
+        327
+      ],
+      [
+        270,
+        328
+      ],
+      [
+        300,
+        344
+      ],
+      [
+        330,
+        351
+      ],
+      [
+        359,
+        358
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_tiangong (1).png",
+    "chinY": 274,
+    "skinCenterLastY": 359,
+    "skinBelowChinCenterPx": 85,
+    "skinBelowChinArea": 6106,
+    "skinWidths": {
+      "280": 79,
+      "290": 77,
+      "300": 80,
+      "310": 82
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        357
+      ],
+      [
+        60,
+        347
+      ],
+      [
+        90,
+        337
+      ],
+      [
+        270,
+        334
+      ],
+      [
+        300,
+        345
+      ],
+      [
+        330,
+        356
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_tiangong (2).png",
+    "chinY": 274,
+    "skinCenterLastY": 347,
+    "skinBelowChinCenterPx": 73,
+    "skinBelowChinArea": 3711,
+    "skinWidths": {
+      "280": 77,
+      "290": 79,
+      "300": 72,
+      "310": 57
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        359
+      ],
+      [
+        60,
+        349
+      ],
+      [
+        90,
+        334
+      ],
+      [
+        270,
+        334
+      ],
+      [
+        300,
+        349
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "original",
+    "name": "cloth_tiangong (3).png",
+    "chinY": 274,
+    "skinCenterLastY": 346,
+    "skinBelowChinCenterPx": 72,
+    "skinBelowChinArea": 3670,
+    "skinWidths": {
+      "280": 79,
+      "290": 77,
+      "300": 67,
+      "310": 55
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        null
+      ],
+      [
+        60,
+        354
+      ],
+      [
+        90,
+        341
+      ],
+      [
+        270,
+        341
+      ],
+      [
+        300,
+        353
+      ],
+      [
+        330,
+        null
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "generated",
+    "name": "girl-taixuan",
+    "chinY": 274,
+    "skinCenterLastY": 320,
+    "skinBelowChinCenterPx": 46,
+    "skinBelowChinArea": 1845,
+    "skinWidths": {
+      "280": 66,
+      "290": 51,
+      "300": 37,
+      "310": 21
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        347
+      ],
+      [
+        30,
+        319
+      ],
+      [
+        60,
+        309
+      ],
+      [
+        90,
+        302
+      ],
+      [
+        270,
+        302
+      ],
+      [
+        300,
+        310
+      ],
+      [
+        330,
+        319
+      ],
+      [
+        359,
+        347
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "generated",
+    "name": "girl-baicao",
+    "chinY": 274,
+    "skinCenterLastY": 330,
+    "skinBelowChinCenterPx": 56,
+    "skinBelowChinArea": 2652,
+    "skinWidths": {
+      "280": 79,
+      "290": 67,
+      "300": 53,
+      "310": 29
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        348
+      ],
+      [
+        30,
+        320
+      ],
+      [
+        60,
+        309
+      ],
+      [
+        90,
+        299
+      ],
+      [
+        270,
+        299
+      ],
+      [
+        300,
+        310
+      ],
+      [
+        330,
+        319
+      ],
+      [
+        359,
+        348
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "generated",
+    "name": "girl-tiangong",
+    "chinY": 274,
+    "skinCenterLastY": 319,
+    "skinBelowChinCenterPx": 45,
+    "skinBelowChinArea": 2243,
+    "skinWidths": {
+      "280": 79,
+      "290": 64,
+      "300": 46,
+      "310": 27
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        null
+      ],
+      [
+        30,
+        323
+      ],
+      [
+        60,
+        315
+      ],
+      [
+        90,
+        303
+      ],
+      [
+        270,
+        300
+      ],
+      [
+        300,
+        313
+      ],
+      [
+        330,
+        323
+      ],
+      [
+        359,
+        null
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "generated",
+    "name": "girl-lingshou",
+    "chinY": 274,
+    "skinCenterLastY": 332,
+    "skinBelowChinCenterPx": 58,
+    "skinBelowChinArea": 3192,
+    "skinWidths": {
+      "280": 89,
+      "290": 78,
+      "300": 57,
+      "310": 51
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        338
+      ],
+      [
+        30,
+        306
+      ],
+      [
+        60,
+        296
+      ],
+      [
+        90,
+        285
+      ],
+      [
+        270,
+        275
+      ],
+      [
+        300,
+        284
+      ],
+      [
+        330,
+        296
+      ],
+      [
+        359,
+        348
+      ]
+    ]
+  },
+  {
+    "gender": "girl",
+    "origin": "generated",
+    "name": "girl-qingyin",
+    "chinY": 274,
+    "skinCenterLastY": 322,
+    "skinBelowChinCenterPx": 48,
+    "skinBelowChinArea": 2601,
+    "skinWidths": {
+      "280": 75,
+      "290": 49,
+      "300": 44,
+      "310": 49
+    },
+    "alphaShoulderTopByX": [
+      [
+        0,
+        347
+      ],
+      [
+        30,
+        328
+      ],
+      [
+        60,
+        321
+      ],
+      [
+        90,
+        310
+      ],
+      [
+        270,
+        310
+      ],
+      [
+        300,
+        321
+      ],
+      [
+        330,
+        329
+      ],
+      [
+        359,
+        348
+      ]
+    ]
+  }
+]

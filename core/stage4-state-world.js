@@ -154,11 +154,7 @@
       );
     });
     world.calendar = {
-      year: (function () {
-        const rawYear = finiteInteger(dataValue(rawCalendar, 'year'), 1, 1);
-        // 纠正早期占位默认年 342，统一从第 1 年计。
-        return rawYear === 342 ? 1 : rawYear;
-      })(),
+      year: finiteInteger(dataValue(rawCalendar, 'year'), 1, 1),
       month: finiteInteger(dataValue(rawCalendar, 'month'), 1, 1, 12),
       monthAccumulator: finiteNumber(
         dataValue(rawCalendar, 'monthAccumulator'),

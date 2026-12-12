@@ -10,7 +10,7 @@
 
   const MONTH_REAL_SECONDS = 180;
   const MONTHS_PER_YEAR = 12;
-  // 离线全量推演社交见闻的月数上限。超额只推日历/年龄（nudgeSkippedMonths），
+  // 离线全量推演社交见闻的月数上限。超额只推进日历，年龄统一由 NPC 生命周期结算，
   // 避免长离线进游戏时同步跑数百次 advanceOneMonth 造成白屏卡死。
   // 48 月 ≈ 2.4 真实小时的见闻保真；与主行动离线上限（12h/48h）解耦。
   const OFFLINE_MONTH_CAP = 48;
@@ -59,10 +59,7 @@
       };
     }
     const cal = world.calendar;
-    let year = clampInt(cal.year, 1, 99999);
-    // 纠正早期占位默认年 342。
-    if (year === 342) year = 1;
-    cal.year = year;
+    cal.year = clampInt(cal.year, 1, 99999);
     cal.month = clampInt(cal.month, 1, 12);
     cal.monthAccumulator = Math.max(0, finite(cal.monthAccumulator, 0));
     cal.yearEventBudget = clampInt(

@@ -7,12 +7,12 @@
     } catch (error) {
       proxyDetector = null;
     }
-    module.exports = factory(proxyDetector);
+    module.exports = factory(proxyDetector, require('./player-cultivation.js'));
   } else if (root) {
-    root.Production = factory(null);
+    root.Production = factory(null, root.PlayerCultivation);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
-  proxyDetector
+  proxyDetector, PlayerCultivation
 ) {
   'use strict';
 
@@ -548,7 +548,7 @@
     const skillMastery = ownDataValue(mastery, recipe.skillId);
     const storageId = masteryStorageId(recipe);
     const masteryProgress = ownDataValue(skillMastery, storageId);
-    const cultivation = ownDataValue(candidate, 'xiwei');
+    const cultivation = PlayerCultivation.read(candidate);
     if (!isPlainRecord(skills) ||
         !isPlainRecord(mastery) ||
         !isPlainRecord(inventory) ||
@@ -604,7 +604,7 @@
     if (!isPlainRecord(player)) {
       return { ok: true, current: null, next: null, deferred: true };
     }
-    const raw = ownDataValue(player, 'xiwei');
+    const raw = PlayerCultivation.read(player);
     const current = raw === undefined ? 0 : raw;
     if (!Number.isSafeInteger(current) || current < 0) {
       return { ok: false, current, next: null };
@@ -931,13 +931,16 @@
       if (!parts.ok || parts.skill.level < recipe.unlockLevel) {
         return Infinity;
       }
+      return durationAtLevels(recipeId, parts.skill.level, parts.masteryProgress.level, bonuses);
+    }
+
+    function durationAtLevels(recipeId, skillLevel, masteryLevel, bonuses) {
+      const recipe = typeof recipeId === 'string' && own(recipes, recipeId) ? recipes[recipeId] : null;
+      if (!recipe || !Number.isSafeInteger(skillLevel) || skillLevel < recipe.unlockLevel ||
+          !Number.isSafeInteger(masteryLevel) || masteryLevel < 1) return Infinity;
       let duration;
       try {
-        duration = effectiveDuration(
-          recipe.baseSeconds,
-          parts.skill.level,
-          parts.masteryProgress.level
-        );
+        duration = effectiveDuration(recipe.baseSeconds, skillLevel, masteryLevel);
       } catch (error) {
         return Infinity;
       }
@@ -1239,11 +1242,7 @@
         nextMastery.value
       );
       define(parts.player, 'inventory', nextInventory.value);
-      define(
-        parts.player,
-        'xiwei',
-        cultivation.next
-      );
+      PlayerCultivation.write(parts.player, cultivation.next);
 
       const itemGains = {};
       const skillGains = {};
@@ -1277,7 +1276,8 @@
 
     return Object.freeze({
       complete,
-      getDuration
+      getDuration,
+      durationAtLevels
     });
   }
 

@@ -35,7 +35,7 @@
     const tools = Ui.el('div', 'relationship-tools', c);
     refs.relationshipSearch = Ui.el('input', 'relationship-search', tools);
     refs.relationshipSearch.type = 'search';
-    refs.relationshipSearch.placeholder = '搜索姓名、地区或宗门';
+    refs.relationshipSearch.placeholder = '搜索姓名、种族或状态';
     refs.relationshipSearch.value = Ui.relationshipUiState.search;
     refs.relationshipSearch.addEventListener('input', function (event) {
       Ui.relationshipUiState.search = event.target.value;
@@ -59,6 +59,34 @@
       refs.relationshipListCache = null;
       Ui.renderRelationshipWorld();
     });
+    if (Ui.api().queries.lineages) {
+      const visit = Ui.el('button', 'small-btn lineage-visit-toggle', tools, '寻访同道');
+      visit.type = 'button'; visit.setAttribute('aria-expanded', 'false');
+      const choices = Ui.el('div', 'lineage-visits', c);
+      choices.style.display = 'none';
+      visit.addEventListener('click', function () {
+        const open = choices.style.display === 'none';
+        choices.style.display = open ? 'grid' : 'none';
+        visit.setAttribute('aria-expanded', String(open));
+        if (!open) return;
+        choices.innerHTML = '';
+        const query = Ui.api().queries.lineages();
+        query.choices.forEach(function (choice) {
+          const button = Ui.el('button', 'small-btn lineage-visit-choice', choices,
+            choice.label + ' · ' + query.cost + '灵石');
+          button.type = 'button'; button.disabled = !choice.available;
+          button.title = choice.reason || (choice.summary + ' 每类每月可寻访一次。');
+          if (choice.reason) Ui.el('span', 'lineage-visit-reason', button, choice.reason);
+          button.addEventListener('click', function () {
+            const result = Ui.invokeCommand('seekLineage', { speciesId: choice.id });
+            if (result && result.ok) {
+              choices.style.display = 'none'; visit.setAttribute('aria-expanded', 'false');
+              Ui.openPersonDetailModal(result.data.npcId);
+            }
+          });
+        });
+      });
+    }
     refs.relationshipHost = Ui.el('div', 'relationship-layout', c);
     refs.relationshipListHost = Ui.el(
       'div',
@@ -455,6 +483,11 @@
     const status = detail && detail.activityStatus
       ? detail.activityStatus
       : 'normal';
+    if (detail.lineage && detail.lineage.demonic &&
+        ['imprisoned','missing','tribulation','exploring','travel'].indexOf(status) < 0) {
+      return name + '魔气未散，正竭力守住灵台。' +
+        (detail.sameRegion ? '你可近前为其护持心神。' : '相隔异地，暂难相助。');
+    }
     if (status === 'seclusion') {
       return name + '正在闭关修炼，外界难以打扰。';
     }
@@ -791,6 +824,15 @@
 
   function renderPersonPortraitTags(parent, detail) {
     const tags = Ui.el('div', 'person-meta-row person-portrait-tags', parent);
+    if (detail.lineage) {
+      Ui.el('span', 'person-meta-pill person-species-pill', tags, detail.lineage.speciesName);
+      if (detail.lineage.demonic) {
+        const state = Ui.el('button', 'person-meta-pill person-demonic-pill', tags, '入魔');
+        state.type = 'button';
+        state.setAttribute('aria-label', '入魔：' + detail.lineage.stateSummary);
+        state.addEventListener('click', function () { Ui.showToast(detail.lineage.stateSummary); });
+      }
+    }
     Ui.el(
       'span',
       'person-meta-pill',
@@ -877,7 +919,7 @@
         (person.affiliationLabel || person.sectName) + '\t' +
         person.topRelationId + '\t' + person.topRelationValue + '\t' +
         person.bondStage + '\t' + person.recentAt + '\t' +
-        person.gender;
+        person.gender + '\t' + JSON.stringify(person.lineage || {});
     }
     return out;
   }
@@ -932,6 +974,7 @@
     return [
       detail.npcId,
       detail.name,
+      JSON.stringify(detail.lineage || {}),
       detail.realm,
       detail.bond && detail.bond.stage,
       detail.sect && detail.sect.id,
@@ -973,14 +1016,17 @@
       return false;
     }
     const seed = personPortraitSeed(person);
-    const key = seed + '\0' + String(person.gender || '');
+    const appearance = render.randomNieParts(seed, person.gender);
+    appearance.speciesId = person.lineage ? person.lineage.speciesId : 'human';
+    appearance.demonic = !!(person.lineage && person.lineage.demonic);
+    const paintOpts = options ? Object.assign({}, options) : {};
+    const key = [seed, person.gender || '', appearance.speciesId, appearance.demonic,
+      paintOpts.cssWidth || 76, paintOpts.cssHeight || 76].join('\0');
     if (canvas.getAttribute('data-portrait-key') === key &&
         canvas.getAttribute('data-portrait-ok') === '1') {
       return true;
     }
     // 按捏脸特征种子绘制，保证列表/弹窗/事件点名同一形象。
-    const appearance = render.randomNieParts(seed, person.gender);
-    const paintOpts = options ? Object.assign({}, options) : {};
     // 列表卡固定 76×76，避免读 clientWidth 触发布局。
     if (!Number.isFinite(paintOpts.cssWidth) || paintOpts.cssWidth <= 0) {
       paintOpts.cssWidth = 76;
@@ -1002,15 +1048,16 @@
     // 未完成时由外层 scheduleRelationshipPortraits 统一补绘，避免与内层 rAF 双重重试。
     if (painted === true) {
       canvas.removeAttribute('data-portrait-retry');
-    } else if (!(options && options.skipRetry) && options && options.allowSelfRetry &&
-        typeof requestAnimationFrame === 'function') {
+    } else if (options && options.allowSelfRetry) {
       const retries = Number(canvas.getAttribute('data-portrait-retry') || 0);
-      if (retries < 8) {
+      if (retries < 100) {
         canvas.setAttribute('data-portrait-retry', String(retries + 1));
-        requestAnimationFrame(function () {
-          paintPersonPortrait(canvas, person, options);
-        });
-      }
+        setTimeout(function () {
+          if (canvas.isConnected && !document.hidden && Ui.modals.personDetail.npcId === person.npcId) {
+            paintPersonPortrait(canvas, person, options);
+          }
+        }, 150);
+      } else Ui.modals.personDetail.waitingForArt = true;
     }
     return painted === true;
   }
@@ -1027,7 +1074,9 @@
     const nameNode = card.querySelector('.person-card-name');
     if (nameNode) nameNode.textContent = personCardNameText(person);
     const metaNode = card.querySelector('.person-card-meta');
-    if (metaNode) metaNode.textContent = person.realm || '未知境界';
+    if (metaNode) metaNode.textContent = (person.lineage ? person.lineage.speciesName + ' · ' : '') + (person.realm || '未知境界');
+    const stateBadge = card.querySelector('.person-state-badge');
+    if (stateBadge) stateBadge.style.display = person.lineage && person.lineage.demonic ? '' : 'none';
     const stats = card.querySelector('.person-card-stats');
     if (stats) {
       stats.innerHTML = '';
@@ -1054,8 +1103,11 @@
     card.setAttribute('data-npc-id', person.npcId);
     const portrait = Ui.el('div', 'person-card-portrait', card);
     Ui.el('canvas', 'person-card-canvas', portrait);
+    const badge = Ui.el('span', 'person-state-badge', portrait, '入魔');
+    badge.style.display = person.lineage && person.lineage.demonic ? '' : 'none';
     Ui.el('div', 'person-card-name', card, personCardNameText(person));
-    Ui.el('div', 'person-card-meta', card, person.realm || '未知境界');
+    Ui.el('div', 'person-card-meta', card,
+      (person.lineage ? person.lineage.speciesName + ' · ' : '') + (person.realm || '未知境界'));
     const stats = Ui.el('div', 'person-card-stats', card);
     appendRelationHeart(
       stats,
@@ -1079,68 +1131,65 @@
   var PERSON_CARD_OVERSCAN_ROWS = 3;
   var PERSON_CARD_POOL_CAP = 48;
 
-  function scheduleRelationshipPortraits(pending, generation) {
+  function cancelPortraitBatch(refs) {
+    if (!refs.relationshipPortraitTimer) return;
+    clearTimeout(refs.relationshipPortraitTimer);
+    refs.relationshipPortraitTimer = null;
+  }
+
+  function pausePersonList(refs) {
+    if (Ui.modals.personDetail) Ui.modals.personDetail.signature = null;
+    if (!refs || !refs.personListVirtualHosts) return;
+    cancelPortraitBatch(refs);
+    refs.relationshipListSignature = refs.worldLiveSignature = null;
+  }
+
+  function wakePendingPortraits() {
     const refs = Ui.contentState.refs;
-    if (refs.relationshipPortraitTimer) {
-      clearTimeout(refs.relationshipPortraitTimer);
-      refs.relationshipPortraitTimer = null;
+    if (refs.waitingForArt) {
+      refs.waitingForArt = false;
+      refs.relationshipListSignature = refs.worldLiveSignature = null;
     }
-    if (!pending.length) return;
-    let cursor = 0;
-    function paintBatch() {
-      refs.relationshipPortraitTimer = null;
-      if (refs.relationshipPortraitGen !== generation) return;
-      const end = Math.min(cursor + 3, pending.length);
-      const retryLater = [];
-      for (; cursor < end; cursor++) {
-        const entry = pending[cursor];
-        if (entry.canvas &&
-            entry.person &&
-            entry.canvas.isConnected) {
-          const ok = paintPersonPortrait(entry.canvas, entry.person, {
-            skipRetry: true
-          });
-          if (!ok) {
-            const retries = Number(
-              entry.canvas.getAttribute('data-portrait-retry') || 0
-            );
-            if (retries < 8) {
-              entry.canvas.setAttribute(
-                'data-portrait-retry',
-                String(retries + 1)
-              );
-              retryLater.push(entry);
-            }
-          }
-        }
-      }
-      if (retryLater.length) {
-        pending.push.apply(pending, retryLater);
-      }
-      if (cursor < pending.length) {
-        if (typeof requestAnimationFrame === 'function') {
-          refs.relationshipPortraitTimer = requestAnimationFrame(paintBatch);
-        } else {
-          refs.relationshipPortraitTimer = setTimeout(paintBatch, 16);
-        }
-      }
-    }
-    if (typeof requestAnimationFrame === 'function') {
-      refs.relationshipPortraitTimer = requestAnimationFrame(paintBatch);
-    } else {
-      refs.relationshipPortraitTimer = setTimeout(paintBatch, 0);
+    const modal = Ui.modals.personDetail;
+    if (modal.waitingForArt) {
+      modal.waitingForArt = false;
+      modal.signature = null;
     }
   }
 
-  function ensurePersonListScrollBinding() {
+  function scheduleRelationshipPortraits(pending, generation) {
     const refs = Ui.contentState.refs;
-    if (refs.personListScrollBound) return;
+    cancelPortraitBatch(refs);
+    if (!pending.length) return;
+    let cursor = 0;
+    let batch = [];
+    let started = 0;
+    function paintBatch() {
+      refs.relationshipPortraitTimer = null;
+      if (refs.relationshipPortraitGen !== generation || refs !== Ui.contentState.refs || document.hidden) return;
+      if (!batch.length) {
+        batch = pending.slice(cursor, cursor + 3);
+        cursor += batch.length;
+        started = Date.now();
+      }
+      batch = batch.filter(entry => entry.canvas.isConnected && !paintPersonPortrait(entry.canvas, entry.person));
+      if (batch.length && Date.now() - started >= 15000) {
+        refs.waitingForArt = true;
+        batch = [];
+      }
+      if (batch.length || cursor < pending.length) {
+        refs.relationshipPortraitTimer = setTimeout(paintBatch, batch.length ? 100 : 16);
+      }
+    }
+    refs.relationshipPortraitTimer = setTimeout(paintBatch, 0);
+  }
+
+  function ensurePersonListScrollBinding() {
     const root = Ui.shell && Ui.shell.content;
-    if (!root || !root.addEventListener) return;
-    refs.personListScrollBound = true;
-    if (!refs.personListVirtualHosts) refs.personListVirtualHosts = [];
+    if (!root || !root.addEventListener || root._personListScrollBound) return;
+    root._personListScrollBound = true;
     root.addEventListener('scroll', function () {
-      const hosts = refs.personListVirtualHosts || [];
+      const hosts = Ui.contentState.refs.personListVirtualHosts || [];
       let write = 0;
       for (let i = 0; i < hosts.length; i++) {
         const host = hosts[i];
@@ -1155,7 +1204,7 @@
   function registerPersonListVirtualHost(listHost) {
     const refs = Ui.contentState.refs;
     ensurePersonListScrollBinding();
-    if (!refs.personListVirtualHosts) refs.personListVirtualHosts = [];
+    refs.personListVirtualHosts = (refs.personListVirtualHosts || []).filter(host => host.isConnected);
     if (refs.personListVirtualHosts.indexOf(listHost) < 0) {
       refs.personListVirtualHosts.push(listHost);
     }
@@ -1311,13 +1360,7 @@
     listHost._virtAppliedDataSig = dataSig;
     grid.style.transform = 'translateY(' + range.offsetY + 'px)';
 
-    if (refs.relationshipPortraitTimer) {
-      if (typeof cancelAnimationFrame === 'function') {
-        cancelAnimationFrame(refs.relationshipPortraitTimer);
-      }
-      clearTimeout(refs.relationshipPortraitTimer);
-      refs.relationshipPortraitTimer = null;
-    }
+    cancelPortraitBatch(refs);
 
     const pool = listHost._virtCardPool ||
       (listHost._virtCardPool = Object.create(null));
@@ -1354,7 +1397,7 @@
       // 好感/境界刷新不改形象；已绘成的跳过，避免反复排队合成。
       if (canvas.getAttribute('data-portrait-ok') === '1') continue;
       // 可视区前几张同步；其余分帧，滚动时不卡死。
-      if (index < range.start + 8) {
+      if (index < range.start + 3) {
         if (!paintPersonPortrait(canvas, person)) {
           pending.push({ canvas: canvas, person: person, index: index });
         }
@@ -1385,9 +1428,10 @@
   function schedulePersonListWindow(listHost) {
     if (!listHost || !listHost._virtReady) return;
     if (listHost._virtWindowRaf) return;
+    const refs = Ui.contentState.refs;
     const run = function () {
       listHost._virtWindowRaf = 0;
-      if (!listHost.isConnected) return;
+      if (!listHost.isConnected || refs !== Ui.contentState.refs || document.hidden) return;
       syncPersonListWindow(listHost);
     };
     if (typeof requestAnimationFrame === 'function') {
@@ -1399,13 +1443,7 @@
 
   function renderRelationshipList(listHost, list) {
     const refs = Ui.contentState.refs;
-    if (refs.relationshipPortraitTimer) {
-      if (typeof cancelAnimationFrame === 'function') {
-        cancelAnimationFrame(refs.relationshipPortraitTimer);
-      }
-      clearTimeout(refs.relationshipPortraitTimer);
-      refs.relationshipPortraitTimer = null;
-    }
+    cancelPortraitBatch(refs);
     if (!list || !list.people || !list.people.length) {
       resetPersonListVirtualHost(listHost);
       listHost.className = listHost.classList.contains('world-people')
@@ -1606,7 +1644,7 @@
     const portraitCol = Ui.el('div', 'person-modal-portrait-col', head);
     const portrait = Ui.el('div', 'person-modal-portrait', portraitCol);
     const canvas = Ui.el('canvas', 'person-modal-canvas', portrait);
-    // 立绘放到下一帧，等 layout 后再按容器实际正方形尺寸绘制，避免比例被硬编码压扁。
+    // 新旧发型共用固定的头像窗口，保持原有尺寸和脸部尺度。
     if (typeof requestAnimationFrame === 'function') {
       requestAnimationFrame(function () {
         if (!canvas.isConnected) return;
@@ -2101,10 +2139,7 @@
   }
 
   function buildPlaceholder(navName, c) {
-    const tips = {
-      '商城': '商城筹建中 · 敬请期待'
-    };
-    Ui.el('div', 'placeholder', c, tips[navName] || '（该功能暂未开放）');
+    Ui.el('div', 'placeholder', c, '（该功能暂未开放）');
   }
 
   function goToNavigation(label) {
@@ -3463,6 +3498,8 @@
   Ui.updatePersonCardContent = updatePersonCardContent;
   Ui.createPersonCard = createPersonCard;
   Ui.scheduleRelationshipPortraits = scheduleRelationshipPortraits;
+  Ui.pausePersonList = pausePersonList;
+  Ui.wakePendingPortraits = wakePendingPortraits;
   Ui.renderRelationshipList = renderRelationshipList;
   Ui.socialDetailSignature = socialDetailSignature;
   Ui.buildSocialDetailModal = buildSocialDetailModal;

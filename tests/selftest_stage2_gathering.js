@@ -1043,6 +1043,7 @@ for (const file of [
   'content/gathering.js',
   'core/inventory.js',
   'core/skill-progression.js',
+  'core/player-cultivation.js',
   'core/random.js',
   'core/gathering.js'
 ]) {
@@ -1062,6 +1063,7 @@ exact(Object.keys(browserSandbox).sort(), [
   'ItemContent',
   'LifeSkillContent',
   'MaterialContent',
+  'PlayerCultivation',
   'SkillProgression',
   'globalThis'
 ], 'browser UMD does not leak gathering implementation helpers');

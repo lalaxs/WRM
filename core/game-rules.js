@@ -1,12 +1,12 @@
 (function (root, factory) {
   'use strict';
   if (typeof module === 'object' && module.exports) {
-    module.exports = factory(require('./random.js'));
+    module.exports = factory(require('./random.js'), require('./player-cultivation.js'));
   } else if (root) {
-    root.GameRules = factory(root.GameRandom);
+    root.GameRules = factory(root.GameRandom, root.PlayerCultivation);
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
-  GameRandom
+  GameRandom, PlayerCultivation
 ) {
   'use strict';
 
@@ -475,7 +475,7 @@
       if (amount !== 0) addStack(stacks, key, amount);
     });
     const cultivation = readNumber(source.cultivation, 0);
-    player.xiwei = Math.max(0, readNumber(player.xiwei, 0) + cultivation);
+    PlayerCultivation.write(player, Math.max(0, readNumber(PlayerCultivation.read(player), 0) + cultivation));
     const jingqi = readNumber(source.jingqi, 0);
     player.jingqi = Math.max(0, readNumber(player.jingqi, 0) + jingqi);
   }

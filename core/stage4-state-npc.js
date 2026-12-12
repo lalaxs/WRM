@@ -2,6 +2,7 @@
   'use strict';
   const api = typeof module === 'object' && module.exports
     ? factory(
+      require('./lineages.js'),
       require('./stage4-state-util.js'),
       require('./equipment.js'),
       require('../content/equipment.js'),
@@ -10,6 +11,7 @@
       require('../content/regions.js')
     )
     : factory(
+      root && root.Lineages,
       root && root.Stage4StateUtil,
       root && root.Equipment,
       root && root.EquipmentContent,
@@ -20,6 +22,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else if (root) root.Stage4StateNpc = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  Lineages,
   Util,
   Equipment,
   EquipmentContent,
@@ -378,8 +381,10 @@
     const daoHeartTraits = generationIds('DAO_HEART_TRAITS', 'loyal');
     return {
       id: recordId,
+      demonic: Lineages.normalizeDemonic(dataValue(source, 'demonic')),
       identity: {
         name: cleanString(dataValue(rawIdentity, 'name'), recordId),
+        speciesId: Lineages.speciesId(dataValue(rawIdentity, 'speciesId')),
         gender: validId(
           dataValue(rawIdentity, 'gender'),
           genders,
@@ -707,17 +712,37 @@
     return match ? finiteInteger(match[1], 0, 0) : 0;
   }
 
-  function normalizeNpcSystem(value) {
+  // Cache only the serialized canonical fields, never references to a live person.
+  // These three numeric fields change each tick; exp/exps are derived runtime aliases.
+  function stableNpcFields(person) {
+    const { ageRemainderSeconds, cultivation, exp1, exp, exps, ...stable } = person;
+    return JSON.stringify(stable);
+  }
+
+  function normalizeRuntimeNpc(person, id, cache) {
+    if (person && cache.has(id) && stableNpcFields(person) === cache.get(id) &&
+        Number.isFinite(person.ageRemainderSeconds) && person.ageRemainderSeconds >= 0 &&
+        Number.isFinite(person.cultivation) && person.cultivation >= 0 &&
+        Number.isFinite(person.exp1) && person.exp1 >= 0) {
+      const { exp, exps, ...canonical } = person;
+      return canonical;
+    }
+    const clean = normalizeNpc(person, id);
+    cache.set(id, stableNpcFields(clean));
+    return clean;
+  }
+
+  function normalizeNpcSystem(value, cache) {
     const source = isRecord(value) ? value : {};
     const rawRecords = dataValue(source, 'records');
     const records = {};
     let highestId = 0;
     dataKeys(rawRecords).sort().forEach(function (recordId) {
       if (recordId.length === 0) return;
-      define(records, recordId, normalizeNpc(
-        dataValue(rawRecords, recordId),
-        recordId
-      ));
+      const raw = dataValue(rawRecords, recordId);
+      define(records, recordId, cache
+        ? normalizeRuntimeNpc(raw, recordId, cache)
+        : normalizeNpc(raw, recordId));
       highestId = Math.max(highestId, npcNumber(recordId));
     });
     const living = Object.keys(records).filter(function (id) {
@@ -739,7 +764,7 @@
         if (typeof id !== 'string' ||
             assigned.has(id) ||
             !own(records, id) ||
-            records[id].status !== 'living') {
+            records[id].status !== 'living' || records[id].lifeStage === 'child') {
           return;
         }
         if (target === activeIds && activeIds.length >= activeTarget) {

@@ -2,6 +2,7 @@
   'use strict';
   const api = typeof module === 'object' && module.exports
     ? factory(
+      require('./lineages.js'),
       require('../content/regions.js'),
       require('../content/original-event-bindings.js'),
       require('../content/npc-generation.js'),
@@ -17,6 +18,7 @@
       require('./npc-simulation.js')
     )
     : factory(
+      root && root.Lineages,
       root && root.RegionContent,
       root && root.OriginalEventBindings,
       root && root.NpcGenerationContent,
@@ -34,6 +36,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else if (root) root.WorldEventGen = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  Lineages,
   RegionContent,
   OriginalEventBindings,
   NpcGenerationContent,
@@ -1339,6 +1342,26 @@
       ? resolvePerson(state, pick.thirdPartyId)
       : null;
     if (!a) return null;
+    if (pick.kind === 'lineage' &&
+        (pick.action === 'lineage_corruption' || pick.action === 'lineage_lore')) {
+      if (a.status !== 'living' || !PersonGraph.cans(state, pick.aId)) return null;
+      if (pick.action === 'lineage_corruption' && Lineages.view(a).demonic) return null;
+      const event = appendWorldEvent(state, {
+        type: pick.action, participants: [pick.aId], location: a.regionId,
+        narrative: Lineages.narrative(a, pick.action), source: 'world',
+        category: 'cultivation', tags: [Lineages.view(a).speciesId, pick.action]
+      });
+      if (!event) return null;
+      if (pick.action === 'lineage_corruption') {
+        Lineages.change(a, true, absoluteMonth(cal), '修行急进，运气失衡，心魔乘隙而入。', event.id);
+      }
+      PersonGraph.markActed(state, pick.aId);
+      appendPersonHistory(a, event, null, absoluteMonth(cal));
+      markAppear(cal, pick.aId);
+      cal.monthEventsCreated += 1;
+      cal.yearEventsCreated += 1;
+      return event;
+    }
     if (!Number.isFinite(pick.eventId)) return null;
     if (isAscendEventId(pick.eventId) &&
         !personCanAscendByRealm(a)) {

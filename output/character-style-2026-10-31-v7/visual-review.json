@@ -1,0 +1,275 @@
+{
+  "date": "2026-10-31",
+  "status": "Agent-reviewed native-style revision; not user aesthetic acceptance.",
+  "userFeedback": "现在这个发型大致是对的，除了男性的3、4号还有点奇怪，但现在虽然比例对了，但是画风不对",
+  "geometryBasis": "V6 broad hair proportions and volume, now acknowledged by user; male #3/#4 flagged for limited cleanup.",
+  "styleBasis": "Actual original NIE hair references, packaged in references/native-style-sheet.jpg. V6 rendering is not a style target.",
+  "diagnosis": [
+    "V6 used many separately highlighted and shaded bevel-like locks, dense internal contour strokes and a light rose-brown palette.",
+    "Native references use darker low-saturation masses, thin contours, fewer surface strokes and sparse broken highlights.",
+    "Male #3/#4 repeated pointed clumps made the fringe/crown and bun transitions feel overly segmented."
+  ],
+  "changes": [
+    "All 20 front/rear hair layers repainted with built-in image_gen. No code filter or code-drawn replacement was used.",
+    "Reduced surface line/shadow detail and replaced light bevel stripes with restrained native-like broken highlights.",
+    "Male #3/#4 received limited soft-clump consolidation; whole head proportions, ear roots and accessories retained.",
+    "Posterior layers retain closed mass without face-shaped holes or added front bangs. Front layers exclude rear ornaments.",
+    "All native face/feature pixels and V6 low-neck clothing retained at original coordinates and scale."
+  ],
+  "viewed": [
+    "All 20 generated hair layers",
+    "Ten native-face full-crown/shoulder composites",
+    "Female and male dark-background transparency audits",
+    "Female and male independent front/rear sheets",
+    "Three rows of actual native style / V6 / V7 comparison, including male #3 and #4"
+  ],
+  "technicalLimits": [
+    "Image generation moved/scaled some central artworks despite fixed corner markers. Registration uses the accepted V6 whole-layer alpha template with one positive uniform scale and translation; no per-axis stretching.",
+    "Shape overlap is a technical aid, not proof of aesthetic quality. All composites were also inspected.",
+    "Runtime sprites remain 360x360, so raised tufts crossing that canvas are cropped by the current game drawing method. Native-360 overview preserves this behavior.",
+    "Full previews add 120 pixels of margin and retain source overscan. Presentation sheets end at the native garment baseline.",
+    "Independent asset package; no NIE originals or runtime asset bindings replaced."
+  ],
+  "uniformRegistration": [
+    {
+      "id": "girl-taixuan",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.8840053275214917,
+      "alignedIoU": 0.8840053275214917,
+      "scale": 1.0,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "girl-taixuan",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.8992622278896074,
+      "alignedIoU": 0.9232126276694522,
+      "scale": 0.9951000000000004,
+      "offset600": [
+        0.45,
+        1.2
+      ]
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.3255075531607813,
+      "alignedIoU": 0.9139958125301981,
+      "scale": 0.8715000000000002,
+      "offset600": [
+        36.0,
+        -43.5
+      ]
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.9531314464889843,
+      "alignedIoU": 0.9531314464889843,
+      "scale": 1.0,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "girl-baicao",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.951319497822188,
+      "alignedIoU": 0.951319497822188,
+      "scale": 1.0,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "girl-baicao",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.9617053590800607,
+      "alignedIoU": 0.9617053590800607,
+      "scale": 1.0,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "boy-baicao",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.43503816793893124,
+      "alignedIoU": 0.9363130320890635,
+      "scale": 0.6777000000000002,
+      "offset600": [
+        96.65,
+        32.2
+      ]
+    },
+    {
+      "id": "boy-baicao",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.941621803499327,
+      "alignedIoU": 0.941621803499327,
+      "scale": 1.0,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.6690371479367456,
+      "alignedIoU": 0.8572267920094007,
+      "scale": 0.8930000000000003,
+      "offset600": [
+        30.0,
+        6.95
+      ]
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.9154169166166767,
+      "alignedIoU": 0.9284483632309719,
+      "scale": 0.9929000000000002,
+      "offset600": [
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.7591328783621035,
+      "alignedIoU": 0.8995492594977463,
+      "scale": 0.9064000000000003,
+      "offset600": [
+        26.8,
+        12.5
+      ]
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.4493366660257643,
+      "alignedIoU": 0.9201419698314108,
+      "scale": 0.7100000000000002,
+      "offset600": [
+        82.3,
+        15.0
+      ]
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.4770664704439539,
+      "alignedIoU": 0.8646412779917273,
+      "scale": 0.7560000000000002,
+      "offset600": [
+        70.75,
+        8.25
+      ]
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.6919431279620853,
+      "alignedIoU": 0.919773519163763,
+      "scale": 0.8676000000000004,
+      "offset600": [
+        26.7,
+        29.3
+      ]
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.5074556213017751,
+      "alignedIoU": 0.8828474576271187,
+      "scale": 0.7565000000000003,
+      "offset600": [
+        63.0,
+        16.25
+      ]
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.9634088010204082,
+      "alignedIoU": 0.9634088010204082,
+      "scale": 1.0,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.7052534183201398,
+      "alignedIoU": 0.9013149655604258,
+      "scale": 0.9206000000000004,
+      "offset600": [
+        22.2,
+        5.2
+      ]
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.7013664413752572,
+      "alignedIoU": 0.947144651657165,
+      "scale": 0.8794000000000002,
+      "offset600": [
+        31.25,
+        22.8
+      ]
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "hair_qian",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.6257003433941803,
+      "alignedIoU": 0.8787231368606259,
+      "scale": 0.8450000000000002,
+      "offset600": [
+        41.25,
+        -1.25
+      ]
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "hair_hou",
+      "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+      "initialIoU": 0.9614431444873495,
+      "alignedIoU": 0.9647862851847562,
+      "scale": 0.9975,
+      "offset600": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

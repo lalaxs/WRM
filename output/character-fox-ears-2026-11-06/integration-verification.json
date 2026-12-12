@@ -1,0 +1,42 @@
+{
+  "updatedOn": "2026-11-06",
+  "generatedWith": "built-in image_gen",
+  "changedRuntimePngs": [
+    "NIE/lineages/g/fox.png",
+    "NIE/lineages/b/fox.png"
+  ],
+  "nativeSize": [
+    360,
+    360
+  ],
+  "stage": "face: below foreground hair",
+  "newAndLegacyHairstylesReviewed": 31,
+  "unchangedFaceScaleAndSquareCrop": true,
+  "assetHashesVerified": 18,
+  "sourcePackagePortraitsIdentical": 20,
+  "realUiEncountersPurificationAndReload": true,
+  "mobileViewports": [
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "testsPassed": [
+    "tests/selftest_character_art.js",
+    "tests/selftest_appearance_preview.js",
+    "tests/selftest_lineages.js"
+  ],
+  "package": "dist/h5/xiuxian-idle-h5.zip",
+  "packageSha256": "28730cc753e4449c29a999e6b183b230cbf202eb2c9bb9db476617c835870b71",
+  "visualReview": [
+    "qa/fox-ear-before-after.png",
+    "qa/after-g-hairstyles.png",
+    "qa/after-b-hairstyles.png",
+    "qa/source-all-species-states.png"
+  ],
+  "supersedes": "2026-11-02 long-root fox overlay only; V12 base face, hairstyles and garments preserved."
+}

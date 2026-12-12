@@ -1388,36 +1388,36 @@
     }
 
     const stage2Rules = Object.freeze({
-      start(state, key, nowMs) {
-        const cloned = cloneJson(state);
+      start(state, key, nowMs, options) {
+        const candidate = options && options.inPlace === true ? state : cloneJson(state);
         const descriptor = parse(key);
         if (!descriptor) {
           return {
             ok: false,
             code: STOP.INVALID_ACTION,
-            state: cloned
+            state: candidate
           };
         }
-        if (!startRequirements(cloned, descriptor)) {
+        if (!startRequirements(candidate, descriptor)) {
           return {
             ok: false,
             code: STOP.REQUIREMENTS_INVALID,
-            state: cloned
+            state: candidate
           };
         }
-        const previous = cloned.current;
+        const previous = candidate.current;
         if (previous &&
             previous.key === descriptor.key &&
             previous.mode === (descriptor.finite ? 'finite' : 'repeat')) {
-          return { ok: true, code: 'no_change', state: cloned };
+          return { ok: true, code: 'no_change', state: candidate };
         }
         if (previous) {
-          cloned.lastActionStop = {
+          candidate.lastActionStop = {
             key: previous.key,
             reason: 'switched',
             atMs: Number.isFinite(nowMs) && nowMs >= 0 ? nowMs : 0
           };
-          const systems = dataValue(cloned, 'systems');
+          const systems = dataValue(candidate, 'systems');
           const combat = dataValue(systems, 'combat');
           const session = dataValue(combat, 'session');
           if (typeof dataValue(previous, 'key') === 'string' &&
@@ -1428,8 +1428,8 @@
             combat.session = null;
           }
         }
-        cloned.current = canonicalAction(descriptor.key, descriptor.finite);
-        return { ok: true, code: 'ok', state: cloned };
+        candidate.current = canonicalAction(descriptor.key, descriptor.finite);
+        return { ok: true, code: 'ok', state: candidate };
       },
       getAction(state) {
         const current = state && state.current;

@@ -4161,6 +4161,11 @@ button.world-region-card:focus-visible {
     grid-template-columns: 1fr;
   }
   .person-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .person-card { display: flex; flex-direction: column; gap: 4px; text-align: center; }
+  .person-card-portrait { flex: none; }
+  .person-card-name, .person-card-meta { width: 100%; }
+  .person-card-meta { min-height: 2.7em; }
+  .person-card-stats { justify-content: center; }
   .person-list { max-height: 240px; }
   .region-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .event-option, .social-action { grid-template-columns: 1fr; }
@@ -4217,3 +4222,12 @@ button.world-region-card:focus-visible {
   }
   .toast { opacity: 1; }
 }
+
+/* 种族与入魔：沿用原来的头像窗口。 */
+.lineage-visits { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 10px 0; }
+.lineage-visit-choice { min-width: 0; padding: 10px 6px; white-space: normal; }
+.lineage-visit-reason { display: block; margin-top: 3px; font-size: 11px; color: var(--text-sub); }
+.person-card-portrait { position: relative; }
+.person-state-badge { position: absolute; right: 1px; bottom: 1px; border-radius: 5px; padding: 1px 4px; font-size: 10px; color: #fff; background: #854958; }
+.person-demonic-pill { border: none; background: #f1dfe6; color: #853f55; cursor: pointer; font: inherit; font-size: 11px; }
+.person-species-pill { background: #e8eee6; color: #55764f; }

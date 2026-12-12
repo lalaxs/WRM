@@ -28,6 +28,7 @@
   }
 
   function replace(target, source) {
+    if (target === source) return;
     Object.keys(target).forEach(function (key) { delete target[key]; });
     Object.keys(source).forEach(function (key) { target[key] = source[key]; });
   }
@@ -43,7 +44,7 @@
       : [];
   }
 
-  function childBoundary(state) {
+  function childBoundary(state, pendingSeconds) {
     const lineage = state && state.systems && state.systems.lineage;
     const records = state && state.systems && state.systems.npcs &&
       state.systems.npcs.records;
@@ -62,7 +63,7 @@
       const seconds = Math.max(
         0,
         remainingYears * LifecycleContent.WORLD_YEAR_SECONDS -
-          finite(person.ageRemainderSeconds, 0)
+          finite(person.ageRemainderSeconds, 0) - pendingSeconds
       );
       if (seconds < next) next = seconds;
     });
@@ -78,8 +79,10 @@
     const base = Stage4Rules.create(deps);
     const lineageLane = Object.freeze({
       id: 'stage5-lineage',
-      nextBoundary: function (state) {
-        let next = childBoundary(state);
+      nextBoundary: function (state, helpers) {
+        const pending = helpers && helpers.source === 'offline'
+          ? finite(state.systems.world.npcProgressPendingSeconds, 0) : 0;
+        let next = childBoundary(state, pending);
         ritualJobs(state).forEach(function (job) {
           next = Math.min(
             next,
@@ -97,6 +100,10 @@
         });
       },
       resolve: function (state, helpers) {
+        // Count elapsed time before adding a newborn or promoting a child.
+        if (helpers.source === 'offline' && typeof base.flushOfflineNpcProgress === 'function') {
+          base.flushOfflineNpcProgress(state, helpers);
+        }
         const due = ritualJobs(state).filter(function (job) {
           return finite(job.remainingSeconds, 0) <= 0;
         }).sort(function (left, right) {
@@ -136,10 +143,7 @@
             helpers.report.lifecycle.adulthood,
             matured.value
           );
-          const balanced = NpcRoster.rebalance(state, {
-            target: state.systems.npcs.activeTarget
-          });
-          if (balanced) replace(state, balanced);
+          NpcRoster.rebalanceInPlace(state, { target: state.systems.npcs.activeTarget });
         }
       }
     });

@@ -1,0 +1,206 @@
+{
+  "parts": {
+    "cloth": {
+      "registration": {
+        "goodMatches": 197,
+        "inliers": 122,
+        "scale": 0.8768430685129898,
+        "offset720": [
+          40.57499036990582,
+          100.49968483246704
+        ],
+        "medianResidual720": 1.8112536907127699,
+        "maxResidual720": 7.481328713188799,
+        "method": "shared visible art features versus full master; uniform scale and translation",
+        "nativeNecklineTranslationY": 7
+      },
+      "source": "boy-baicao/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.33666888813616774,
+          0.0,
+          -32.97214534408603
+        ],
+        [
+          0.0,
+          0.33666888813616774,
+          57.14180260169203
+        ]
+      ],
+      "rawSource": "boy-baicao/sources/cloth-board.png",
+      "fixedCanvasCropSourceBox": [
+        0,
+        158,
+        1254,
+        1096
+      ],
+      "reusedFrom": "V5 low-neck cloth, byte-identical"
+    },
+    "hair_qian": {
+      "source": "boy-baicao/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.3242814022130018,
+          0.0,
+          -23.388911583594616
+        ],
+        [
+          0.0,
+          0.3242814022130018,
+          -87.63831983110164
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.43503816793893124,
+        "alignedIoU": 0.9363130320890635,
+        "scale": 0.6777000000000002,
+        "offset600": [
+          96.65,
+          32.2
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.61072261072261,
+            62.43799533799534
+          ],
+          [
+            1191.464852071006,
+            62.504852071005914
+          ],
+          [
+            62.472054197919185,
+            1190.565932736511
+          ],
+          [
+            1191.7542372881355,
+            1190.3187936191425
+          ]
+        ],
+        "residual600": [
+          0.1513498094676545,
+          0.1598175964492801,
+          0.1795181121527167,
+          0.27648005694388145
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          3,
+          122,
+          121
+        ],
+        [
+          1132,
+          3,
+          1250,
+          122
+        ],
+        [
+          3,
+          1132,
+          121,
+          1250
+        ],
+        [
+          1133,
+          1131,
+          1251,
+          1249
+        ]
+      ],
+      "rawSource": "boy-baicao/sources/hair_qian-generated.png"
+    },
+    "hair_hou": {
+      "source": "boy-baicao/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4786951525785241,
+          0.0,
+          -120.06221599139685
+        ],
+        [
+          0.0,
+          0.4786951525785241,
+          -119.91623066498707
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.941621803499327,
+        "alignedIoU": 0.941621803499327,
+        "scale": 1.0,
+        "offset600": [
+          0.0,
+          0.0
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.267571234735414,
+            62.99728629579376
+          ],
+          [
+            1191.5151937552273,
+            63.00083635349875
+          ],
+          [
+            62.327554014403844,
+            1190.0970925580154
+          ],
+          [
+            1191.2241662110443,
+            1190.0194095133952
+          ]
+        ],
+        "residual600": [
+          0.35038305066897235,
+          0.3935128391389834,
+          0.3173887180544011,
+          0.31095872700361643
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          3,
+          4,
+          121,
+          122
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          3,
+          1131,
+          121,
+          1249
+        ],
+        [
+          1132,
+          1131,
+          1250,
+          1249
+        ]
+      ],
+      "rawSource": "boy-baicao/sources/hair_hou-generated.png"
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 49,
+    "skinWidth": {
+      "300": 75,
+      "310": 63,
+      "320": 48
+    }
+  }
+}

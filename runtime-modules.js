@@ -29,6 +29,7 @@
         'platform.js',
         'AdManager.js',
         'nie-manifest.js',
+          'nie-thumbnail-manifest.js',
         'nie-hair-rules.js'
       ]),
       mayDependOn: Object.freeze([])
@@ -101,6 +102,7 @@
 
   const BOOT_SCRIPTS = Object.freeze([
     'nie-manifest.js',
+    'nie-thumbnail-manifest.js',
     'nie-hair-rules.js',
     'platform.js',
     'AdManager.js',
@@ -128,10 +130,13 @@
     'content/sect-missions.js',
     'content/sect-pavilion.js',
     'content/world-event-narratives.js',
+    'content/lineages.js',
     'content/npc-generation.js',
     'content/social-interactions.js',
     'content/lifecycle.js',
     'core/random.js',
+    'core/player-cultivation.js',
+    'core/lineages.js',
     'core/equipment.js',
     'core/stage2-state.js',
     'core/stage3-state.js',

@@ -1,0 +1,39 @@
+{
+  "correctedOn": "2026-11-01",
+  "fixedNativeGameplayFraming": true,
+  "creatorCssPixels": [
+    180,
+    180
+  ],
+  "npcDetailDesktopCssPixels": [
+    132,
+    132
+  ],
+  "npcDetailMobileCssPixels": [
+    112,
+    112
+  ],
+  "independentManualFrontRear": true,
+  "mixedHairSaveReload": true,
+  "npcRandomizationUnchanged": {
+    "seededPortraits": 4000,
+    "beforeSha256": "dcb3774f364b1d44358cefd6693845a0c2bdabee3494a1fd06da252dfca87621",
+    "comparisonPassed": true
+  },
+  "sourceAndPackagePortraitsIdentical": true,
+  "browserVerification": "output/character-art-framing-2026-11-01/browser-verification.json",
+  "targetedSelftests": [
+    "selftest_character_art",
+    "selftest_npc_appearance",
+    "selftest_nie_hair",
+    "selftest_ui"
+  ],
+  "targetedSelftestsPassed": true,
+  "manualScreenshotReview": [
+    "source-creator-390.png",
+    "source-npc-mobile.png"
+  ],
+  "package": "dist/h5/xiuxian-idle-h5.zip",
+  "packageSha256": "a8967e6142f4461cab4c462c488ede6de83a6b5a5365b16319d1ab79dfaa0c66",
+  "rasterChangesInThisCorrection": false
+}

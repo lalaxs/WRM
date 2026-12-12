@@ -1,0 +1,205 @@
+{
+  "parts": {
+    "cloth": {
+      "registration": {
+        "goodMatches": 160,
+        "inliers": 133,
+        "scale": 0.9973477625523782,
+        "offset720": [
+          0.662029451217967,
+          2.1923300097880656
+        ],
+        "medianResidual720": 0.7389110395932319,
+        "maxResidual720": 4.789142425350633,
+        "method": "shared visible art features versus full master; uniform scale and translation"
+      },
+      "source": "boy-qingyin/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.38271664884784795,
+          0.0,
+          -60.54028307251737
+        ],
+        [
+          0.0,
+          0.38271664884784795,
+          0.7897768869395776
+        ]
+      ],
+      "rawSource": "boy-qingyin/sources/cloth-board.png",
+      "fixedCanvasCropSourceBox": [
+        0,
+        155,
+        1254,
+        1094
+      ],
+      "reusedFrom": "V5 low-neck cloth, byte-identical"
+    },
+    "hair_qian": {
+      "source": "boy-qingyin/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.40425963648537355,
+          0.0,
+          -78.71595826401173
+        ],
+        [
+          0.0,
+          0.40425963648537355,
+          -121.17395508583814
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.6257003433941803,
+        "alignedIoU": 0.8787231368606259,
+        "scale": 0.8450000000000002,
+        "offset600": [
+          41.25,
+          -1.25
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.92732251948599,
+            62.58563303138825
+          ],
+          [
+            1191.2498362087792,
+            62.40729416903254
+          ],
+          [
+            62.36418948283355,
+            1191.3111690569317
+          ],
+          [
+            1191.4108229988726,
+            1191.2324689966179
+          ]
+        ],
+        "residual600": [
+          0.14902117215961502,
+          0.0728084581897705,
+          0.12733016770275785,
+          0.028762309709329758
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1132,
+          3,
+          1250,
+          121
+        ],
+        [
+          3,
+          1132,
+          121,
+          1250
+        ],
+        [
+          1132,
+          1132,
+          1250,
+          1250
+        ]
+      ],
+      "rawSource": "boy-qingyin/sources/hair_qian-generated.png"
+    },
+    "hair_hou": {
+      "source": "boy-qingyin/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4771067158845786,
+          0.0,
+          -119.985782501823
+        ],
+        [
+          0.0,
+          0.4771067158845786,
+          -119.90141531434908
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.9614431444873495,
+        "alignedIoU": 0.9647862851847562,
+        "scale": 0.9975,
+        "offset600": [
+          0.0,
+          0.0
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.46872898453262,
+            63.03519390271239
+          ],
+          [
+            1191.9811802973977,
+            62.719795539033456
+          ],
+          [
+            62.19190751445087,
+            1191.4850867052023
+          ],
+          [
+            1192.1116552399608,
+            1190.8060724779627
+          ]
+        ],
+        "residual600": [
+          0.27068091801046873,
+          0.17229139848890224,
+          0.23945224409354027,
+          0.39291306847756763
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          3,
+          4,
+          122,
+          122
+        ],
+        [
+          1133,
+          4,
+          1251,
+          122
+        ],
+        [
+          3,
+          1132,
+          121,
+          1251
+        ],
+        [
+          1133,
+          1132,
+          1251,
+          1250
+        ]
+      ],
+      "rawSource": "boy-qingyin/sources/hair_hou-generated.png"
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 50,
+    "skinWidth": {
+      "300": 75,
+      "310": 67,
+      "320": 52
+    }
+  }
+}

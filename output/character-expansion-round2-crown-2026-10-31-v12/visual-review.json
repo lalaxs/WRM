@@ -1,0 +1,166 @@
+{
+  "revision": "round2-crown-v12",
+  "reviewer": "Codex visual review",
+  "approval": "Agent reviewed; no user aesthetic approval inferred.",
+  "scope": {
+    "changedHair": [
+      "girl-lingshou-02",
+      "girl-qingyin-02",
+      "boy-taixuan-02",
+      "boy-baicao-02",
+      "boy-tiangong-02",
+      "boy-lingshou-02",
+      "boy-qingyin-02"
+    ],
+    "unchangedHair": [
+      "girl-taixuan-02",
+      "girl-baicao-02",
+      "girl-tiangong-02"
+    ],
+    "allTenClothingLayers": "Reused byte-identically from V11; original face/features unchanged.",
+    "requestedMainCrownLiftNativePixels": {
+      "girl-lingshou-02": 18,
+      "girl-qingyin-02": 18,
+      "boy-taixuan-02": 30,
+      "boy-baicao-02": 18,
+      "boy-tiangong-02": 25,
+      "boy-lingshou-02": 21,
+      "boy-qingyin-02": 18
+    },
+    "geometryReference": "V9 Gui Xiu user-approved main crown height; original V11 hairline and temples fixed."
+  },
+  "reviewedActualNativeFaceComposites": [
+    "girl-lingshou-02",
+    "girl-qingyin-02",
+    "boy-taixuan-02",
+    "boy-baicao-02",
+    "boy-tiangong-02",
+    "boy-lingshou-02",
+    "boy-qingyin-02"
+  ],
+  "reviewedArtifacts": [
+    "before-after-focus.jpg",
+    "before-after-girls.jpg",
+    "before-after-boys.jpg",
+    "mix-and-match-preview.jpg",
+    "girl-dark-audit.jpg",
+    "boy-dark-audit.jpg",
+    "girl-hair-layers.jpg",
+    "boy-hair-layers.jpg"
+  ],
+  "findings": [
+    "All seven corrected main foreground crowns are visibly taller in before/after composites at the same face scale. The height metric excludes rear buns and ornaments.",
+    "Native face and facial-feature files are composited unchanged at (0,0), scale1. Measured center opening probes differ by at most5 native pixels from V11; profiles and complete temple roots were visually inspected.",
+    "Ten garment runtime PNGs, high-resolution clean sources and placement matrices are byte-identical to V11; three female hairstyles and their composites are also byte-identical.",
+    "The Taixuan male front extraction initially retained a rear pony root and was rejected. The final front contains the raised main front crown and thin temple locks; the final rear has an opaque posterior head, separate clasp/ponytail and an extended tail that continues below the native lower crop without the earlier horizontal cut at neck height.",
+    "The Qingyin female front initially retained posterior shoulder curtains and was rejected. The selected cleanup keeps the taller main crown and complete narrow curling temple wisps; long curtains remain behind face and shoulders.",
+    "The Baicao male rear initially had a local small-bow feature consensus that misplaced the posterior cap. A stricter complete-source uniform fit supported by broadly distributed visible features was selected and its actual composite inspected.",
+    "Both dark and pale backed composites were checked for obvious temple gaps, head/face overlap and extraction leftovers; original low collars and necks remain visible."
+  ],
+  "actualHeightMeasurements": [
+    {
+      "id": "boy-taixuan-02",
+      "before": {
+        "denseMainCrownTopNativeY": 42,
+        "foregroundApexNativeY": 33,
+        "centralOpeningProbeNativeY": 131.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": 18,
+        "foregroundApexNativeY": 11,
+        "centralOpeningProbeNativeY": 130.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 24
+    },
+    {
+      "id": "boy-baicao-02",
+      "before": {
+        "denseMainCrownTopNativeY": 26,
+        "foregroundApexNativeY": 19,
+        "centralOpeningProbeNativeY": 117.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": -3,
+        "foregroundApexNativeY": -13,
+        "centralOpeningProbeNativeY": 117.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 29
+    },
+    {
+      "id": "boy-tiangong-02",
+      "before": {
+        "denseMainCrownTopNativeY": 33,
+        "foregroundApexNativeY": 27,
+        "centralOpeningProbeNativeY": 117.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": 8,
+        "foregroundApexNativeY": 2,
+        "centralOpeningProbeNativeY": 112.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 25
+    },
+    {
+      "id": "girl-lingshou-02",
+      "before": {
+        "denseMainCrownTopNativeY": 23,
+        "foregroundApexNativeY": 20,
+        "centralOpeningProbeNativeY": 92.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": -17,
+        "foregroundApexNativeY": -20,
+        "centralOpeningProbeNativeY": 94.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 40
+    },
+    {
+      "id": "boy-lingshou-02",
+      "before": {
+        "denseMainCrownTopNativeY": 29,
+        "foregroundApexNativeY": 25,
+        "centralOpeningProbeNativeY": 128.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": 1,
+        "foregroundApexNativeY": -6,
+        "centralOpeningProbeNativeY": 127.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 28
+    },
+    {
+      "id": "girl-qingyin-02",
+      "before": {
+        "denseMainCrownTopNativeY": 23,
+        "foregroundApexNativeY": 19,
+        "centralOpeningProbeNativeY": 97.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": 3,
+        "foregroundApexNativeY": -1,
+        "centralOpeningProbeNativeY": 95.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 20
+    },
+    {
+      "id": "boy-qingyin-02",
+      "before": {
+        "denseMainCrownTopNativeY": 25,
+        "foregroundApexNativeY": 19,
+        "centralOpeningProbeNativeY": 112.0
+      },
+      "after": {
+        "denseMainCrownTopNativeY": 3,
+        "foregroundApexNativeY": -3,
+        "centralOpeningProbeNativeY": 109.0
+      },
+      "actualDenseMainCrownLiftNativePixels": 22
+    }
+  ],
+  "limits": [
+    "No runtime integration or edits to NIE originals.",
+    "The original native360 canvas clips high knots and some upper/outer hair, especially the most voluminous crown. Full-crown previews retain90px top/side margin at native face scale. Complete high-resolution alpha sources and placement matrices are provided for future canvas integration.",
+    "Main crown heights vary by haircut; quantitative checks do not establish user aesthetic acceptance."
+  ],
+  "creativeTool": "Built-in image_gen for all new masters, layer extractions and local repairs. Technical code only handles whole-layer uniform registration, marker removal, compositing and verification."
+}

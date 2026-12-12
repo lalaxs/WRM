@@ -237,6 +237,7 @@
       if (exploring &&
           report &&
           report.action.completed > 0 &&
+          (!deps.state.current || deps.state.current.key !== pendingExplore.key) &&
           !deps.persistSafely(toMs)) {
         if (deps.state.current === null && pendingExplore) {
           pendingExplore.done = Math.max(
@@ -477,11 +478,10 @@
       deps.state._offlineSec = Math.max(0, (now - from) / 1000);
       deps.state._offlineSettleProgress = null;
       if (didPersist) {
-        const savedSnapshot = deps.SaveSystem.load(deps.Platform, now).snapshot;
         return {
           ok: true,
-          snapshot: savedSnapshot,
-          state: deps.StateModel.normalize(savedSnapshot, now),
+          snapshot: candidate,
+          state: deps.StateModel.normalize(candidate, now),
           report,
           newReports
         };
@@ -854,6 +854,13 @@
     }
 
     let hiddenTicker = null;
+    let hiddenSavedThrough = null;
+
+    function checkpointHidden(now) {
+      if (!deps.persistCurrentModel(now)) return false;
+      hiddenSavedThrough = deps.state.processedThroughMs;
+      return true;
+    }
 
     function startHiddenTicker() {
       if (hiddenTicker != null) return;
@@ -882,7 +889,7 @@
       }
       if (now >= deps.state._nextAutosaveAt) {
         deps.state._nextAutosaveAt = now + 30000;
-        deps.persistCurrentModel(now);
+        checkpointHidden(now);
       }
     }
 
@@ -905,7 +912,7 @@
         }
         deps.state._hiddenAt = now;
         deps.state._last = now;
-        if (!deps.persistCurrentModel(now)) return false;
+        if (!checkpointHidden(now)) return false;
         startHiddenTicker();
         return true;
       }
@@ -913,6 +920,7 @@
       // 由后台回到前台：停止后台定时器；若后台定时器被系统杀掉，补算隐藏期间，
       // 再把运行交还给 rAF 主循环（用同一套水位线消毒，避免一次扣光寿元）。
       stopHiddenTicker();
+      hiddenSavedThrough = null;
       deps.state._hiddenAt = null;
       const through = Number.isFinite(deps.state.processedThroughMs)
         ? deps.state.processedThroughMs
@@ -931,8 +939,10 @@
 
     function flushLifecycle(nowMs) {
       if (deps.isPersistenceLocked()) return false;
-      if (deps.state._hiddenAt != null) return true;
       const now = Math.max(0, Math.floor(Number(nowMs) || 0));
+      if (deps.state._hiddenAt != null) {
+        return hiddenSavedThrough === deps.state.processedThroughMs || checkpointHidden(now);
+      }
       if (!advanceVisibleTo(now)) return false;
       return deps.persistCurrentModel(now);
     }

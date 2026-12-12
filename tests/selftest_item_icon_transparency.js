@@ -4,6 +4,8 @@ const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const { alphaBounds, readPngRgba } = require('../scripts/png-rgba.js');
+const ItemContent = require('../content/items.js');
+const EquipmentContent = require('../content/equipment.js');
 
 const ROOT = path.join(__dirname, '..');
 const ICON_DIRS = [
@@ -42,9 +44,28 @@ function centerOffset(image, bounds) {
 }
 
 let checked = 0;
+const items = ItemContent.list();
+const bases = Object.values(EquipmentContent.BASES);
+for (const size of [50, 100]) {
+  const key = 'iconSrc' + size;
+  for (const row of items.concat(bases)) {
+    const source = row[key];
+    assert(source && source.startsWith('assets/item-icons/' + size + '/'),
+      row.id + ' must map to a ' + size + 'px item icon');
+    assert(fs.existsSync(path.join(ROOT, source)), row.id + ' missing ' + source);
+  }
+  for (const catalog of [items, bases]) {
+    assert.strictEqual(new Set(catalog.map(row => row[key])).size, catalog.length,
+      'each item and each equipment base should have a distinct icon within its catalog');
+  }
+}
+
 ICON_DIRS.forEach((directory) => {
   pngFiles(directory).forEach((filePath) => {
     const image = readPngRgba(filePath);
+    const size = Number(path.basename(directory));
+    assert.strictEqual(image.width, size, filePath);
+    assert.strictEqual(image.height, size, filePath);
     const alphas = cornerAlphas(image);
     assert(
       alphas.every((alpha) => alpha <= 8),

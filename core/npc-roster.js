@@ -43,7 +43,7 @@
   function pruneToRecords(npcs, records) {
     const alive = function (id) {
       const person = records && records[id];
-      return !!person && person.status === 'living';
+      return !!person && person.status === 'living' && person.lifeStage !== 'child';
     };
     npcs.activeIds = npcs.activeIds.filter(alive);
     npcs.backgroundIds = npcs.backgroundIds.filter(alive);
@@ -66,7 +66,7 @@
     const inTier = new Set(npcs.activeIds.concat(npcs.backgroundIds));
     Object.keys(records || {}).forEach(function (id) {
       const person = records[id];
-      if (person && person.status === 'living' && !inTier.has(id)) {
+      if (person && person.status === 'living' && person.lifeStage !== 'child' && !inTier.has(id)) {
         npcs.backgroundIds.push(id);
         inTier.add(id);
       }

@@ -442,6 +442,8 @@
     const all = records(model);
     const elapsed = Math.max(0, finite(seconds, 0));
     if (!all || elapsed <= 0) return;
+    const monthSec = Math.max(30, Number(Dns && Dns.MONTH_REAL_SECONDS) || 180);
+    const months = elapsed / monthSec;
     Object.keys(all).forEach(function (npcId) {
       const person = all[npcId];
       if (!person ||
@@ -453,14 +455,7 @@
       if (status === 'imprisoned' || status === 'missing') return;
       syncLevelAliases(person);
       // 每月 Δ = getexps；用真实秒 / MONTH_REAL_SECONDS 折算。
-      const monthSec = Math.max(
-        30,
-        Number(Dns && Dns.MONTH_REAL_SECONDS) || 180
-      );
-      const months = elapsed / monthSec;
-      const exps = Dns && typeof Dns.getexps === 'function'
-        ? Dns.getexps(person)
-        : ensureEfficiency(person);
+      const exps = Number.isFinite(person.exps) ? person.exps : ensureEfficiency(person);
       person.exps = exps;
       let mult = 1;
       if (status === 'seclusion') mult = 1.25;
@@ -477,7 +472,7 @@
         );
       }
       person.cultivationEfficiency = Math.round(exps * 100) / 100;
-      syncLevelAliases(person);
+      person.exp = person.cultivation;
       // 修为满立刻尝试突破；单次推进最多一档（对齐玩家一次渡劫）。
       const stage = Math.max(0, Math.floor(finite(person.realmStage, 0)));
       const need = realmCultivationNeed(stage);
@@ -502,7 +497,8 @@
   function advanceAges(model, seconds) {
     const elapsed = Math.max(0, finite(seconds, 0));
     const all = records(model) || {};
-    Object.keys(all).sort().forEach(function (id) {
+    const expired = [];
+    Object.keys(all).forEach(function (id) {
       const person = all[id];
       if (!person || person.status !== 'living') return;
       const total = Math.max(0, finite(person.ageRemainderSeconds, 0)) +
@@ -511,8 +507,10 @@
       person.ageYears = Math.max(0, Math.floor(finite(person.ageYears, 0))) +
         years;
       person.ageRemainderSeconds = total - years * YEAR_SECONDS;
-      resolveLifespanDeath(model, id);
+      if (person.ageYears >= person.lifespanYears) expired.push(id);
     });
+    // Stable order matters only for simultaneous deaths and their event records.
+    expired.sort().forEach(function (id) { resolveLifespanDeath(model, id); });
     return model;
   }
 

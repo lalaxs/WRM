@@ -1,0 +1,217 @@
+{
+  "sets": 20,
+  "nativePNGFormat": "360x360 RGBA",
+  "nativeLayers": 60,
+  "expandedHairPNGFormat": "540x450 RGBA with native origin90,90",
+  "expandedHairLayers": 40,
+  "originalNativeImagesUnchanged": true,
+  "originalCatalogIndicesPreserved": true,
+  "nativeLayersByteIdenticalToSelectedFinalAssets": true,
+  "expandedHairCentralCropMatchesNativeWithinOne8BitStep": [
+    {
+      "id": "girl-taixuan",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-taixuan",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-baicao",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-baicao",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-tiangong",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-lingshou",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-qingyin",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-taixuan",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-baicao",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-baicao",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-tiangong",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-lingshou",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-qingyin",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-taixuan-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-baicao-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-tiangong-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-lingshou-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "girl-qingyin-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-taixuan-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-baicao-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-tiangong-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-lingshou-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "hair_hou",
+      "expandedCentralCropMaxChannelDifference": 0
+    },
+    {
+      "id": "boy-qingyin-02",
+      "part": "hair_qian",
+      "expandedCentralCropMaxChannelDifference": 0
+    }
+  ],
+  "selftest": "passed; output/character-art-integration-2026-11-01/selftest.log",
+  "browser": "source/package20 portraits pixel-identical; new wardrobe selection, mobile320/390, NPC details and save/reload passed",
+  "package": "dist/h5/xiuxian-idle-h5.zip",
+  "packageSha256": "6947ce5217377e23c66cb0af264202ddcafbed41114411cd7f80db6e076cfe86",
+  "previewUrl": "http://127.0.0.1:5288/"
+}

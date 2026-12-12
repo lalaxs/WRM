@@ -1,0 +1,36 @@
+{
+  "layers": 3,
+  "allReexportsPixelExact": true,
+  "allUniformTransforms": true,
+  "rearAndClothByteIdenticalToV9": true,
+  "crownCheck": {
+    "v9SolidCrownTopNativeY": 14,
+    "v10SolidCrownTopNativeY": 15,
+    "method": "First dense crown row in native x120:240 with >50 pixels alpha>220; full source render, not clipped runtime.",
+    "rearByteIdenticalToV9": true,
+    "clothByteIdenticalToV9": true,
+    "nativeFacePixelsRevealedInCheekROI": 428,
+    "note": "Only occlusion changes; original native skin is never repainted."
+  },
+  "checks": [
+    {
+      "part": "cloth",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "cb868bc01dff3b8f61a5be08b7b93a6189163d17354a22539b6e1d72db8ec525"
+    },
+    {
+      "part": "hair_hou",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "1df5e29e95f8ff203ba34b72c033394fb12e9307a541fa17f936ed20a6baf3d3"
+    },
+    {
+      "part": "hair_qian",
+      "nativeRGBA": true,
+      "reexportPixelExact": true,
+      "sha256": "e08776ef848483441544cf72ac54e4d5304598d9d602c09958f9a85ca814dd7e"
+    }
+  ],
+  "note": "Technical checks do not imply user aesthetic acceptance."
+}

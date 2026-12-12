@@ -322,3 +322,45 @@ function commandMarkEventSectionRead(input) {
     { section, readCount: ids.length }
   );
 }
+
+function commandSeekLineage(input) {
+  const kind = input && input.speciesId;
+  if (kind !== 'corrupted' && !LineageContent.SPECIES.some(function (row) { return row.id === kind; })) {
+    return commandResult(false, 'invalid_argument', false, '未知的寻访对象', null);
+  }
+  const result = commitModel(function (candidate) {
+    if (!candidate.created || !candidate.systems || !candidate.systems.npcs) {
+      return commandResult(false, 'not_created', false, '请先创建角色', null);
+    }
+    const month = WorldMonth.currentAbsoluteMonth(candidate);
+    const events = candidate.systems.world.worldEvents || [];
+    if (events.some(function (event) {
+      return event.type === 'lineage_visit' && event.month === month &&
+        event.participants.indexOf('player') >= 0 && event.tags.indexOf(kind) >= 0;
+    })) return commandResult(false, 'visit_cooldown', false, '本月已寻访过这类同道', null);
+    if (candidate.player.lingshi < LineageContent.VISIT_COST) {
+      return commandResult(false, 'insufficient_lingshi', false, '灵石不足', null);
+    }
+    const regionId = candidate.player.regionId || 'qinglan-town';
+    const speciesId = kind === 'corrupted'
+      ? Lineages.born('encounter:' + candidate.systems.npcs.nextId + ':' + month) : kind;
+    const person = PersonFactory.createFriend(candidate, 'player', {
+      speciesId: speciesId, regionId: regionId, sectId: null, metPlayer: true
+    });
+    if (!person) return commandResult(false, 'invalid_state', false, '暂未寻到同道', null);
+    candidate.player.lingshi -= LineageContent.VISIT_COST;
+    const name = person.identity.name;
+    const label = LineageContent.get(speciesId).name;
+    const event = WorldMonth.appendWorldEvent(candidate, {
+      type: 'lineage_visit', participants: ['player', person.id], location: regionId,
+      source: 'player', category: 'social', tags: [kind, speciesId],
+      narrative: kind === 'corrupted'
+        ? '你循魔气寻到【' + name + '】，得知这位' + label + '同道误入荒祠，为外魔所侵。虽已入魔，尚存神智，恳请你护持心神。'
+        : '你在坊间寻访，结识了' + label + '同道【' + name + '】。' + LineageContent.get(speciesId).summary
+    });
+    if (kind === 'corrupted') Lineages.change(person, true, month, '误入荒祠，为外魔所侵。', event.id);
+    return commandResult(true, 'ok', true, '结识了' + name, { npcId: person.id });
+  }, Date.now(), { kind: 'save', message: '寻访结果保存失败，请重试' });
+  if (result.ok && result.changed) toast(result.message);
+  return result;
+}

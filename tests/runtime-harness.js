@@ -32,6 +32,13 @@ function createHarness(options = {}) {
       if (key === 'ctx') return context;
       if (key === 'view') return { scale: 1, dpr: 1, safeTop: 0,
         offsetX: 0, offsetY: 0, logicalH: 820 };
+      if (key === 'jsonTextStorage') return options.jsonTextStorage !== false;
+      if (key === 'readSaveText') return name => store.get(name) ?? null;
+      if (key === 'writeSaveText') return (name, value) => {
+        if (controls.saveMode !== 'ok') throw new Error('storage unavailable');
+        store.set(name, value);
+        if (name === 'cloud_save_v1') controls.primaryWrites++;
+      };
       if (key === 'load') return name => {
         const raw = store.get(name);
         return raw == null ? null : JSON.parse(raw);
@@ -68,8 +75,8 @@ function createHarness(options = {}) {
   function run(file) {
     let source = fs.readFileSync(path.join(ROOT, file), 'utf8');
     if (file === 'core/stage4-state.js') {
-      source = source.replace('function normalize(model, options) {',
-        'function normalize(model, options) { globalThis.__auditControls.normalizeCalls++;');
+      source = source.replace('function normalizeDetached(source, options, npcCache) {',
+        'function normalizeDetached(source, options, npcCache) { globalThis.__auditControls.normalizeCalls++;');
     }
     vm.runInContext(source, sandbox, { filename: file });
   }

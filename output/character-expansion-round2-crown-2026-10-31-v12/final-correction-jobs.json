@@ -1,0 +1,20 @@
+[
+  {
+    "key": "boy-taixuan-02/hair_qian",
+    "id": "boy-taixuan-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/references/front-registered-before-final-crown.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET: an already registered single hair layer on a TRANSPARENT 600x600 technical plate with fixed four circles centered (30,30),(570,30),(30,570),(570,570). Native360x360 game space is offset(120,120). One pixel of this supplied600 plate equals ONE native game pixel. Keep the plate, technical circles, existing art placement/scale, dark muted 2D rendering, fine contours, color, shadows and every unspecified edge EXACTLY unchanged. No rescale/recenter/stretch. Real alpha0 unused background. Output ONLY this corrected same one hair layer plus the circles; no face/skin/neck/garment/labels/background. The solid main front crown is still too low. Locally RAISE the broad main upper-crown envelope by20 pixels measured on this exact600 input plate (native20): the current dense crown top is at plate y147 / native y27; the new substantial dense top should be at plate y127..132 / native y7..12. Keep the entire lower forehead hairline opening at its present plate y245, open brushed-back forehead root shape, the eyebrow clearance, all temple/ear attachment points, side width at ear level and BOTH lower wisps at their existing exact positions. Only the crown region ABOVE the forehead-root line gains soft full thickness, with taller broad convex root-lift arches and quiet overlap shadows. Do not shift the whole hair upward, raise the hairline, elongate the forehead, increase side width, add fringe/M forelocks, change wisps or add a rear bun/ponytail/root/clasp. This is FRONT crown only, with no separate upper mound or rear loop. Redraw the upper hair mass in coherent soft arches, do not vertically stretch. Keep all real temple roots intact, no face-shaped clipping. Main crown height is the change."
+  },
+  {
+    "key": "boy-taixuan-02/hair_hou",
+    "id": "boy-taixuan-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/references/rear-registered-before-tail-fix.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET: an already registered single hair layer on a TRANSPARENT 600x600 technical plate with fixed four circles centered (30,30),(570,30),(30,570),(570,570). Native360x360 game space is offset(120,120). One pixel of this supplied600 plate equals ONE native game pixel. Keep the plate, technical circles, existing art placement/scale, dark muted 2D rendering, fine contours, color, shadows and every unspecified edge EXACTLY unchanged. No rescale/recenter/stretch. Real alpha0 unused background. Output ONLY this corrected same one hair layer plus the circles; no face/skin/neck/garment/labels/background. Repair ONLY the prematurely truncated long VIEWER-LEFT posterior tail. Its current flat cutoff is at plate y387 (native y267), which exposes a horizontal cut behind the ear/neck in the assembled portrait. Naturally CONTINUE the existing broad long hair fall DOWN behind the shoulder until the correct flat portrait-bottom line at plate y480 (native y360), about93 extra plate pixels. Extend the existing strand flow and soft broad shadow shapes smoothly; the new end must be a horizontal flat crop at y480, with no old horizontal seam left at y387. Let the lower tail continue its leftward flowing fall within the plate; no new braids or ornaments. Keep the ENTIRE upper hair, closed posterior head mass, pony root, rectangular dark-iron clasp and their exact positions and sizes unchanged. Keep the upper closed mass free of foreground fringe/temple wisps and face openings. Do not alter crown height or redraw the rear knot, do not round or shorten the tail tip. Only extending the existing rear hair to the correct lower portrait crop is requested."
+  }
+]

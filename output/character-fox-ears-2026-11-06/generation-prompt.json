@@ -1,0 +1,13 @@
+{
+  "id": "fox-overlay-compact",
+  "date": "2026-11-06",
+  "userRequest": "现在这个狐狸耳朵带了皮毛 导致和头发有些重叠",
+  "prompt": "Use case: precise-object-edit. Asset: transparent fox-ear anatomical overlay for an existing Chinese cultivation 2D paper-doll game. Image 1 is the EDIT TARGET. Edit ONLY the ivory fur extending beneath the TWO ears: remove the long hanging white temple/cheek fur entirely. Each ear must end at a compact shallow attached root, not turn into hair or sideburns. Keep sparse short soft fur confined WITHIN the pointed ear silhouette. On this 1254x1254 source, left ear tip remains near (365,220), right near (884,220), inner upper-root points stay near (555,360) and (700,360); root contours should terminate around y465..485 with a clean natural short edge, NOTHING extending down to y530..710. Do not scale, stretch, or reposition the ears. Preserve the two original tips, pink inner ear shading, muted warm ivory color, thin warm 2D outline, all four magenta registration crosses at exactly their original positions and sizes. True transparent alpha0 everywhere else, including where the long tufts were. Only two compact ears, no added hair, head, human ears, skin, face, body, clothing, labels, background, extra ornament, no white fringe or furry wig. These roots will be naturally occluded by the game's separate front-hair layer.",
+  "mode": "built-in image_gen",
+  "source": "sources/fox-overlay-compact.png",
+  "generatedSource": "C:/Users/WINDOWS/.codex/generated_images/01a18751-5e32-7ca3-9c0e-9bb1a718cbf5/exec-83794314-0f3d-4999-bbd2-aa05e740bc89.png",
+  "referenceImages": [
+    "output/character-lineages-2026-11-02/sources/fox-overlay-roots.png"
+  ],
+  "renderStage": "face: original face/features → fox ears → foreground hair"
+}

@@ -137,7 +137,7 @@ function preparePlayer(expected, level, masteryLevel) {
 
 const rules = Production.create(dependencies());
 ok(Object.isFrozen(rules), 'created production rules are frozen');
-exact(Object.keys(rules), ['complete', 'getDuration'],
+exact(Object.keys(rules), ['complete', 'getDuration', 'durationAtLevels'],
   'created rules expose completion and duration lookup');
 
 // Every canonical recipe has an independently specified valid transaction.

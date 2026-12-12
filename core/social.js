@@ -2,6 +2,8 @@
   'use strict';
   const api = typeof module === 'object' && module.exports
     ? factory(
+      require('./player-cultivation.js'),
+      require('./lineages.js'),
       require('../content/social-interactions.js'),
       require('../content/npc-generation.js'),
       require('./relationships.js'),
@@ -12,6 +14,8 @@
       require('./dns.js')
     )
     : factory(
+      root && root.PlayerCultivation,
+      root && root.Lineages,
       root && root.SocialInteractionContent,
       root && root.NpcGenerationContent,
       root && root.Relationships,
@@ -24,6 +28,8 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else if (root) root.Social = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  PlayerCultivation,
+  Lineages,
   SocialInteractionContent,
   NpcGenerationContent,
   Relationships,
@@ -186,9 +192,9 @@
     const activity = typeof person.activityStatus === 'string'
       ? person.activityStatus
       : 'normal';
-    if (activity === 'seclusion' ||
+    if ((activity === 'seclusion' && interactionId !== 'purifyHeart') ||
         activity === 'imprisoned' ||
-        activity === 'injured' ||
+        (activity === 'injured' && interactionId !== 'purifyHeart') ||
         activity === 'missing' ||
         activity === 'tribulation' ||
         activity === 'exploring') {
@@ -199,6 +205,11 @@
     }
     const found = interaction(interactionId, deps);
     if (!found) return result(false, 'unknown_interaction', model);
+    const lineage = Lineages.view(person);
+    if (found.requiredSpecies && found.requiredSpecies !== lineage.speciesId) {
+      return result(false, 'interaction_locked', model);
+    }
+    if (found.requiresDemonic && !lineage.demonic) return result(false, 'interaction_locked', model);
     if (!sameRegion(model, npcId, deps) &&
         REMOTE_SAFE_INTERACTIONS.indexOf(interactionId) < 0) {
       return result(false, 'interaction_locked', model);
@@ -672,6 +683,12 @@
       }
     }
     const worldMonth = deps && deps.WorldMonth ? deps.WorldMonth : WorldMonth;
+    if (parsed.interactionId === 'purifyHeart' && finishedPerson) {
+      const month = worldMonth && worldMonth.currentAbsoluteMonth
+        ? worldMonth.currentAbsoluteMonth(state) : 0;
+      Lineages.change(finishedPerson, false, month, '经故人护持，气息归正。',
+        'purify:' + parsed.npcId + ':' + month + ':' + Lineages.view(finishedPerson).recoveries);
+    }
     if (worldMonth &&
         typeof worldMonth.appendWorldEvent === 'function' &&
         finishedPerson) {
@@ -710,10 +727,8 @@
         source: 'player'
       });
     }
-    state.player.cultivation =
-      (Number.isFinite(state.player.cultivation)
-        ? state.player.cultivation
-        : 0) + found.rewards.cultivation;
+    const previousCultivation = PlayerCultivation.read(state.player, 'cultivation') || 0;
+    PlayerCultivation.write(state.player, previousCultivation + found.rewards.cultivation, 'cultivation');
     if (!applySkillRewards(state, found.rewards, progression) ||
         !applyBenefits(state, parsed.npcId, found.rewards) ||
         !applyTechniqueUnderstanding(state, found.rewards)) {

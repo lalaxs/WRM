@@ -1,0 +1,205 @@
+{
+  "parts": {
+    "cloth": {
+      "registration": {
+        "goodMatches": 194,
+        "inliers": 128,
+        "scale": 0.917267460368264,
+        "offset720": [
+          29.700022109656516,
+          74.77134611749233
+        ],
+        "medianResidual720": 1.8409565379523545,
+        "maxResidual720": 5.380208036855203,
+        "method": "shared visible art features versus full master; uniform scale and translation"
+      },
+      "source": "girl-tiangong/sources-clean/cloth.png",
+      "sourceToNativeMatrix": [
+        [
+          0.35106710866555674,
+          0.0,
+          -40.29257337793782
+        ],
+        [
+          0.0,
+          0.35106710866555674,
+          37.31674129788934
+        ]
+      ],
+      "rawSource": "girl-tiangong/sources/cloth-board.png",
+      "fixedCanvasCropSourceBox": [
+        0,
+        156,
+        1254,
+        1097
+      ],
+      "reusedFrom": "V5 low-neck cloth, byte-identical"
+    },
+    "hair_qian": {
+      "source": "girl-tiangong/sources-clean/hair_qian.png",
+      "sourceToNativeMatrix": [
+        [
+          0.42691674475476427,
+          0.0,
+          -89.92028496396533
+        ],
+        [
+          0.0,
+          0.42691674475476427,
+          -113.12229475907695
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.6690371479367456,
+        "alignedIoU": 0.8572267920094007,
+        "scale": 0.8930000000000003,
+        "offset600": [
+          30.0,
+          6.95
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            63.457793482528466,
+            63.090694935217904
+          ],
+          [
+            1191.7801272839254,
+            62.497433791829195
+          ],
+          [
+            61.93000194439043,
+            1192.9121135524013
+          ],
+          [
+            1192.1764705882354,
+            1192.2684080625256
+          ]
+        ],
+        "residual600": [
+          0.4341411566986627,
+          0.2559108856276709,
+          0.37212926608378777,
+          0.09870342953840182
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          123,
+          122
+        ],
+        [
+          1133,
+          3,
+          1251,
+          122
+        ],
+        [
+          3,
+          1134,
+          121,
+          1252
+        ],
+        [
+          1133,
+          1133,
+          1251,
+          1251
+        ]
+      ],
+      "rawSource": "girl-tiangong/sources/hair_qian-generated.png"
+    },
+    "hair_hou": {
+      "source": "girl-tiangong/sources-clean/hair_hou.png",
+      "sourceToNativeMatrix": [
+        [
+          0.4752403371969012,
+          0.0,
+          -118.45755550433425
+        ],
+        [
+          0.0,
+          0.4752403371969012,
+          -118.33899190655713
+        ]
+      ],
+      "registration": {
+        "method": "Uniform alignment to user-accepted V6 whole-layer alpha template; no rejected V4/V5 silhouette fitting.",
+        "initialIoU": 0.9154169166166767,
+        "alignedIoU": 0.9284483632309719,
+        "scale": 0.9929000000000002,
+        "offset600": [
+          1.55,
+          1.55
+        ]
+      },
+      "markers": {
+        "centers": [
+          [
+            62.79872058487548,
+            62.80351839159241
+          ],
+          [
+            1191.0704524033931,
+            62.641611687087654
+          ],
+          [
+            62.03281397544853,
+            1190.6605288007554
+          ],
+          [
+            1191.272023233301,
+            1190.0704259438528
+          ]
+        ],
+        "residual600": [
+          0.1791950392615711,
+          0.12694924343906805,
+          0.31640638859840203,
+          0.32891517267515274
+        ],
+        "uniformOnly": true
+      },
+      "technicalMarkerRemovalSourceBoxes": [
+        [
+          4,
+          4,
+          122,
+          122
+        ],
+        [
+          1132,
+          4,
+          1250,
+          122
+        ],
+        [
+          3,
+          1132,
+          121,
+          1250
+        ],
+        [
+          1132,
+          1131,
+          1250,
+          1249
+        ]
+      ],
+      "rawSource": "girl-tiangong/sources/hair_hou-generated.png"
+    }
+  },
+  "neck": {
+    "centerSkinBelowChin": 71,
+    "skinWidth": {
+      "280": 64,
+      "290": 69,
+      "300": 77
+    }
+  }
+}

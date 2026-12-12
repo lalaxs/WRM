@@ -1,0 +1,2124 @@
+{
+  "revision": "round2-crown-v12",
+  "count": 10,
+  "nativeCanvas": [
+    360,
+    360
+  ],
+  "gameDisplay": [
+    300,
+    300
+  ],
+  "scope": "Seven low main crowns corrected; three female hairstyles and all ten garments reused byte-identically from V11. No existing runtime assets replaced. Look names are labels, not new NPCs.",
+  "layerOrder": [
+    "hair_hou",
+    "cloth",
+    "native face",
+    "native mouth/nose/eyes",
+    "hair_qian",
+    "deco"
+  ],
+  "normalization": "Positive uniform scale plus translation, using original facial features and shared features against each NEW complete master. No per-axis stretch, hair-bounds recentering or face-shaped subtraction.",
+  "sets": [
+    {
+      "id": "girl-taixuan-02",
+      "gender": "girl",
+      "name": "霁雪",
+      "sect": "太玄剑宗",
+      "eye": 2,
+      "mouth": 1,
+      "front": "A soft high arched crown with a light, separated shallow slanted forehead curtain ABOVE the brows and two complete tapering temple wisps. Dark charcoal-brown, few broad lifted soft clumps; all long hair gathered, not a short salon bob.",
+      "rear": "One tall but modest narrow DOUBLE-LOOP folded sword-style knot high behind the crown, one slim silver pin, two indigo short ribbon ends and a quiet long loose rear fall BEHIND the shoulders. No fan ponytail, side braid or huge hair crown.",
+      "cloth": "Deep muted indigo training hanfu with a clearly visible ivory low inner V collar; a cloud-gray lightweight shoulder stole sits low OUTSIDE the neck, soft flat diagonal folds, two small silver cloth knots, one extremely sparse straight cloud stitch. No armor plates. Indigo body and pale shoulder stole contrast with the previous light blue/steel outfit.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 64,
+          "290": 67,
+          "300": 71
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-taixuan-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4183456047117466,
+              0.0,
+              -82.44146788707987
+            ],
+            [
+              0.0,
+              0.4183456047117466,
+              -35.16669136065563
+            ]
+          ],
+          "rawSource": "girl-taixuan-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 148,
+            "inliers": 82,
+            "scale": 0.8704400577515282,
+            "offset720": [
+              46.33324231461992,
+              140.32625592081973
+            ],
+            "medianResidual720": 1.6042427795363507,
+            "maxResidual720": 4.882471093544946,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1131,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 7047,
+          "runtime": "girl-taixuan-02/layers/cloth.png",
+          "sha256": "23436363cb93d11d3d83fd3b7b2145b3c2b4c27c071632cd56108cd64a9305e0",
+          "sourceSha256": "00ad98154d9970a846a686c35c6240198b5869b2b82b4d3834a5d3efa44577d4"
+        },
+        "hair_qian": {
+          "source": "girl-taixuan-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3506749796883079,
+              0.0,
+              -42.00339649772292
+            ],
+            [
+              0.0,
+              0.3506749796883079,
+              -64.88321510482713
+            ]
+          ],
+          "rawSource": "girl-taixuan-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 87,
+            "inliers": 37,
+            "scale": 0.7299415711654623,
+            "offset720": [
+              92.7312551111241,
+              47.53698522341472
+            ],
+            "medianResidual720": 2.983845834709482,
+            "maxResidual720": 6.134654197839946,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              4,
+              1133,
+              122,
+              1251
+            ],
+            [
+              1131,
+              1133,
+              1249,
+              1251
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-taixuan-02/layers/hair_qian.png",
+          "sha256": "9fd803af7fd3b90d013532ddb4a06c934d6b2a2b8a0b375eb6c4fe1eb0324a18",
+          "sourceSha256": "72bc027becafd2b7a8d33412420a0a24075879dc2aa89e87af85640fdd0debc9"
+        },
+        "hair_hou": {
+          "source": "girl-taixuan-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47516609088941225,
+              0.0,
+              -118.08492164641537
+            ],
+            [
+              0.0,
+              0.47516609088941225,
+              -120.00847279427137
+            ]
+          ],
+          "rawSource": "girl-taixuan-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 90,
+            "inliers": 52,
+            "scale": 0.9882888065374865,
+            "offset720": [
+              4.028441508750323,
+              -0.15349315447544454
+            ],
+            "medianResidual720": 1.3106885584295025,
+            "maxResidual720": 5.1438733985720955,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              123,
+              123
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-taixuan-02/layers/hair_hou.png",
+          "sha256": "dbd48921dbe9f538a7100c8d9b09d09205763c7f886fe73ad8b6390cf7a78851",
+          "sourceSha256": "f30ba3f93a0c6326738669738cee3955226da57fecf107313f17b1e3f8b621db"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-baicao-02",
+      "gender": "girl",
+      "name": "新芽",
+      "sect": "百草谷",
+      "eye": 1,
+      "mouth": 2,
+      "front": "A rounded but lofty dark chestnut main crown, light gently bowed sparse fringe in five or six broad separated curved locks above brows, complete narrow unbraided side wisps. Raised soft roots, not modern cropped curls or a helmet cap.",
+      "rear": "TWO loose LOW oval looped chignons behind the ears with short sage cloth ends and one small carved wood leaf pin; a quiet short rear curtain behind the neck. The two loops are relaxed adult ancient styling, not spherical child buns. No visible braid crossing the face or clothes.",
+      "cloth": "Apricot-ivory herbalist robe with wide soft bamboo-green turned lapels and a narrow ochre under-edge. The throat remains clearly visible above a low inner ivory V; one small amber round cloth clasp on the outer shoulder and one simple leaf sprig stitch. Cream body, deeper green lapels, no necklace or high wrap.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 67,
+          "290": 72,
+          "300": 82
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-baicao-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.44074799618532995,
+              0.0,
+              -96.00053765385677
+            ],
+            [
+              0.0,
+              0.44074799618532995,
+              -106.04743629372267
+            ]
+          ],
+          "rawSource": "girl-baicao-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 136,
+            "inliers": 126,
+            "scale": 1.0000503506237401,
+            "offset720": [
+              -0.14693491605998943,
+              -0.14280092519705007
+            ],
+            "medianResidual720": 0.272970068826141,
+            "maxResidual720": 4.854449764641199,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              4,
+              1133,
+              123,
+              1251
+            ],
+            [
+              1133,
+              1133,
+              1251,
+              1251
+            ]
+          ],
+          "skinLikeNativePixels": 10493,
+          "runtime": "girl-baicao-02/layers/cloth.png",
+          "sha256": "240800be547053226504f2c22c0d016ea7c8dcfaca9f5aece52c5c9bed65cbe2",
+          "sourceSha256": "a741d1b755cefe4dbbd7cdbb3d953b818bee0d4dbedafddcd14f8dc2d822bb1a"
+        },
+        "hair_qian": {
+          "source": "girl-baicao-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.2555286957688882,
+              0.0,
+              18.20867074507379
+            ],
+            [
+              0.0,
+              0.2555286957688882,
+              -41.1068283699114
+            ]
+          ],
+          "rawSource": "girl-baicao-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 104,
+            "inliers": 33,
+            "scale": 0.5794996073842495,
+            "offset720": [
+              146.67639976418891,
+              39.839750755758764
+            ],
+            "medianResidual720": 1.542135973832184,
+            "maxResidual720": 4.975100705759123,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-baicao-02/layers/hair_qian.png",
+          "sha256": "96652f271ba889d60a44add943c86a5a4cd5367cb830c374bb7b69d713328e4d",
+          "sourceSha256": "6875cd0aacd6929a1c69de09eb6b5038349d79121bdd89e041dca4da4f94d334"
+        },
+        "hair_hou": {
+          "source": "girl-baicao-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3471956252487626,
+              0.0,
+              -40.72353889896708
+            ],
+            [
+              0.0,
+              0.3471956252487626,
+              -67.39457545613952
+            ]
+          ],
+          "rawSource": "girl-baicao-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 88,
+            "inliers": 32,
+            "scale": 0.7881276254585768,
+            "offset720": [
+              68.7327315065742,
+              32.283759279095904
+            ],
+            "medianResidual720": 1.917377841489343,
+            "maxResidual720": 5.8282833361296005,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1134,
+              3,
+              1252,
+              121
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 64,
+          "runtime": "girl-baicao-02/layers/hair_hou.png",
+          "sha256": "81d1b50751f4b2572095e9fbc9b474254d8ade5048868dfae7e5303fa17a1dfc",
+          "sourceSha256": "896a3629044d210fa4a1bc201843be0404aa065b6d01ee40319c83c5edba4329"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-tiangong-02",
+      "gender": "girl",
+      "name": "绛火",
+      "sect": "天工阁",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Lofty dark warm-brown long crown with a broad diagonal soft arched curtain flowing toward VIEWER-RIGHT, opposite left forehead open, one right tapered cheek wisp and quiet left root. Few long rounded clumps, not short choppy spikes.",
+      "rear": "A loose HIGH OVAL woven coil on viewer-left, held with one short plain copper pin and a rust cloth wrap, with several quiet long posterior ends behind the shoulders. No low right spiral bun, crown gears or goggles.",
+      "cloth": "Faded madder-red craft robe with ink-gray plain lapels over an ivory low relaxed V, muted bronze narrow binding and one simple square array clasp on the outer shoulder. A soft dark apron-like panel starts LOW on the chest; no crossing strap above collarbones, no steampunk hardware or metal breastplate.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 62,
+          "290": 68,
+          "300": 77
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-tiangong-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4077337312952528,
+              0.0,
+              -74.8983574050793
+            ],
+            [
+              0.0,
+              0.4077337312952528,
+              -55.573358620613575
+            ]
+          ],
+          "rawSource": "girl-tiangong-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 62,
+            "inliers": 37,
+            "scale": 1.0859322245834266,
+            "offset720": [
+              175.411866257857,
+              213.697938324737
+            ],
+            "medianResidual720": 2.4983167900076926,
+            "maxResidual720": 4.814409926062937,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              1000,
+              1000,
+              1151,
+              1151
+            ],
+            [
+              1115,
+              0,
+              1254,
+              139
+            ],
+            [
+              0,
+              1114,
+              139,
+              1254
+            ],
+            [
+              1116,
+              1114,
+              1254,
+              1254
+            ]
+          ],
+          "skinLikeNativePixels": 7314,
+          "runtime": "girl-tiangong-02/layers/cloth.png",
+          "sha256": "677b393a7b164b03b2557bd3d0ba11491586f88dbdab4348ba8d40e566cbf6eb",
+          "sourceSha256": "c552365c44a8a3d67cb66a3b8e4b970cd7042051e2ef2d07bdf96ba915f919c0"
+        },
+        "hair_qian": {
+          "source": "girl-tiangong-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.27484261662314946,
+              0.0,
+              16.90071312593706
+            ],
+            [
+              0.0,
+              0.27484261662314946,
+              -57.727995262318814
+            ]
+          ],
+          "rawSource": "girl-tiangong-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 91,
+            "inliers": 20,
+            "scale": 0.5707340061492804,
+            "offset720": [
+              172.39388465265833,
+              24.17005169891125
+            ],
+            "medianResidual720": 1.8874107747983069,
+            "maxResidual720": 5.71163244493889,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              123
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-tiangong-02/layers/hair_qian.png",
+          "sha256": "2b02ac70a6041b228bb30e887116ac4b0592d799e86971424ec05399e0d7878d",
+          "sourceSha256": "09674bc226cad5539ddbf486a5bd97aba81f0eaafafaa8af16cf4c1d98821b43"
+        },
+        "hair_hou": {
+          "source": "girl-tiangong-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4498639273151368,
+              0.0,
+              -108.12507560238242
+            ],
+            [
+              0.0,
+              0.4498639273151368,
+              -114.05944469386388
+            ]
+          ],
+          "rawSource": "girl-tiangong-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 99,
+            "inliers": 35,
+            "scale": 0.9342886055710962,
+            "offset720": [
+              11.575741103012016,
+              -0.6092184224407404
+            ],
+            "medianResidual720": 1.3368179978340664,
+            "maxResidual720": 4.771230762600286,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              5,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 31,
+          "runtime": "girl-tiangong-02/layers/hair_hou.png",
+          "sha256": "da98ddc801442b3d6d7db10829af7093c1411cec57954b526951c3986a197747",
+          "sourceSha256": "9911e7f4d3a15659024db8289fe730e5794670e40c1a10976aa42bf1e387421e"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-lingshou-02",
+      "gender": "girl",
+      "name": "山雀",
+      "sect": "灵兽山",
+      "eye": 1,
+      "mouth": 2,
+      "front": "Long dark chestnut hair lifted in soft root arches off a mostly open forehead, one loose narrow curved forehead wisp and TWO long flowing temple wisps with rounded attached roots. Airy full crown, not short micro-fringe or pixie hair.",
+      "rear": "A HIGH loosely gathered LONG ponytail on viewer-right, tied with earth-colored rope and a single small wood bead; thick soft tail divides naturally into two long falls behind the shoulder. One small curved carved-wood pin. No shoulder-front braid or giant fur hair ornaments.",
+      "cloth": "Unbleached flax/cream mountain robe with dark ochre woven shoulder edging, moss-green narrow lapels and two small wood toggle fasteners LOW on the upper chest. One low sand-colored woven shoulder flap, no fur pelt. Low ivory V leaves the throat visible, practical light fabric and quiet folds.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 67,
+          "290": 71,
+          "300": 77
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-lingshou-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4811655763795358,
+              0.0,
+              -121.76972063251293
+            ],
+            [
+              0.0,
+              0.4811655763795358,
+              -121.14728426482985
+            ]
+          ],
+          "rawSource": "girl-lingshou-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 228,
+            "inliers": 192,
+            "scale": 0.9983108170488849,
+            "offset720": [
+              0.8867675665996158,
+              1.0784176352247008
+            ],
+            "medianResidual720": 0.5499652128201838,
+            "maxResidual720": 4.686762736581532,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1131,
+              121,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 10078,
+          "runtime": "girl-lingshou-02/layers/cloth.png",
+          "sha256": "28cc6c53405c82afdf1cc6f3b6ab99fa4b081fab5bc8dd869107771426408a0d",
+          "sourceSha256": "5a07215995b54e26d614969493cd87b570def9ad902c0bf7daec38556ef35720"
+        },
+        "hair_qian": {
+          "source": "girl-lingshou-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.357792081983731,
+              0.0,
+              -40.37134995609943
+            ],
+            [
+              0.0,
+              0.357792081983731,
+              -91.32304350074546
+            ]
+          ],
+          "rawSource": "girl-lingshou-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 89,
+            "inliers": 21,
+            "scale": 0.7434240957646968,
+            "offset720": [
+              100.823717927458,
+              -1.1534918155787253
+            ],
+            "medianResidual720": 2.8223236930750084,
+            "maxResidual720": 5.443057150042361,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-lingshou-02/layers/hair_qian.png",
+          "sha256": "ffbcf254e7f261616a5ee9725b878b8ea6f321eab6da7857488de5acd1126869",
+          "sourceSha256": "83afece7843ca530f998b16ff472943c50fba492b4a12803e29126aedbb2a5f1"
+        },
+        "hair_hou": {
+          "source": "girl-lingshou-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4836051585559506,
+              0.0,
+              -124.25116894074056
+            ],
+            [
+              0.0,
+              0.4836051585559506,
+              -122.1913086475706
+            ]
+          ],
+          "rawSource": "girl-lingshou-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 120,
+            "inliers": 77,
+            "scale": 1.0053186279073576,
+            "offset720": [
+              -3.795477158795615,
+              -0.3115618670162414
+            ],
+            "medianResidual720": 1.1823474442973156,
+            "maxResidual720": 5.3561933081699875,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              3,
+              121,
+              121
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 15,
+          "runtime": "girl-lingshou-02/layers/hair_hou.png",
+          "sha256": "04b4a62f0a5154e44aca0169bdaae6df5d86652750e34e9c30faedc76b91f603",
+          "sourceSha256": "dd370ca8bd56514b0d00f3f2a4b7dd664119b5369f8bc5ad4fc6dd69b359c9fe"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-qingyin-02",
+      "gender": "girl",
+      "name": "听澜",
+      "sect": "清音宫",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Dark cool brown softly parted long hair in two gently falling broad panels, airy high root arches and two narrow tapered temple ends. Mostly open brows, no deep S-curl at the cheek, no huge swept modern bang. Quiet simple line divisions and full soft crown.",
+      "rear": "One elegant HIGH double-petal folded knot at the rear, small and softly rounded, one very thin pale-silver pin and two short pearl ribbon ends; long fine rear fall stays behind the shoulders. No low broad chignon or jade flower braid.",
+      "cloth": "Moon-white and pale water-blue ceremonial hanfu with a low open inner V, a thin translucent-looking blue shoulder stole resting LOW along the shoulders and narrow cool-gray binding. One restrained pale-silver clasp and two sparse curved string-like stitches. No choker, high ruff, music-note symbols or instrument.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 69,
+          "290": 71,
+          "300": 78
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-qingyin-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3930092363962615,
+              0.0,
+              -66.10584316533837
+            ],
+            [
+              0.0,
+              0.3930092363962615,
+              -0.4650850492991623
+            ]
+          ],
+          "rawSource": "girl-qingyin-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 84,
+            "inliers": 47,
+            "scale": 0.8184419764878029,
+            "offset720": [
+              65.83044842500027,
+              196.91063423012534
+            ],
+            "medianResidual720": 1.627516302470111,
+            "maxResidual720": 5.511416074580748,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 7354,
+          "runtime": "girl-qingyin-02/layers/cloth.png",
+          "sha256": "69db292a595ef6ce54a032b3eaebbd82d4bf3d8dafbd5efe788d24f772adb8fe",
+          "sourceSha256": "2f0316268cfb68cea71e9f3e0d1d02c86f066bc312f07399ae0f13f5ec4d7d9a"
+        },
+        "hair_qian": {
+          "source": "girl-qingyin-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4203322794077876,
+              0.0,
+              -87.46026658033679
+            ],
+            [
+              0.0,
+              0.4203322794077876,
+              -79.63050784703707
+            ]
+          ],
+          "rawSource": "girl-qingyin-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 80,
+            "inliers": 36,
+            "scale": 0.8779203462251783,
+            "offset720": [
+              36.49853695337487,
+              51.1437934011621
+            ],
+            "medianResidual720": 2.056118872823914,
+            "maxResidual720": 4.480430238159199,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-qingyin-02/layers/hair_qian.png",
+          "sha256": "30d7bbf2dd8eac35ffb337af1fe0348cb3e9db9967aa308504b9e337ce84037a",
+          "sourceSha256": "e3277237a40322acf1dfdb803e676731455e96ed9f1a109348f7fbd3ea4df1ff"
+        },
+        "hair_hou": {
+          "source": "girl-qingyin-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4780560494012115,
+              0.0,
+              -120.09009593416963
+            ],
+            [
+              0.0,
+              0.4780560494012115,
+              -119.5481929609485
+            ]
+          ],
+          "rawSource": "girl-qingyin-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 102,
+            "inliers": 53,
+            "scale": 0.9990614185365148,
+            "offset720": [
+              0.1602042788076738,
+              0.2693198626639413
+            ],
+            "medianResidual720": 1.1674683244847908,
+            "maxResidual720": 4.412576763410564,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 11,
+          "runtime": "girl-qingyin-02/layers/hair_hou.png",
+          "sha256": "072b3e67fe051b6f63b0f8b0c738cb9c566899a9c4b25cf259e9f29a8b553565",
+          "sourceSha256": "cad99246a6fd49609cde85aac97b30a26a6612208ad2f234bb6d9dad2ac5d4a4"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-taixuan-02",
+      "gender": "boy",
+      "name": "青霄",
+      "sect": "太玄剑宗",
+      "eye": 4,
+      "mouth": 1,
+      "front": "Traditional long hair softly swept BACK off a fully OPEN forehead in three large root-lift arches, no descending central M forelocks. Full raised dark ash-black main crown with one long quiet viewer-left temple lock and a shorter right wisp; no modern cropped fringe or radiating spikes.",
+      "rear": "A compact high gathered long ponytail held by a modest flat dark-iron rectangular hair clasp, loosely curved rather than a slick tight tie; long tail divides into two broad flowing ends behind the viewer-left shoulder. No braid and no elaborate jeweled crown.",
+      "cloth": "Frost-gray crossed training robe with an ivory relaxed low inner V; a SINGLE soft navy half-shoulder drape over viewer-right with narrow silver edge and one flat dark clasp. Mostly gray cloth body, restrained navy asymmetry. No metal shoulder armor, scarf, high neck or ornamental chest plate.",
+      "neck": {
+        "centerSkinBelowChin": 56,
+        "skinWidth": {
+          "300": 74,
+          "310": 63,
+          "320": 50
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-taixuan-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4264056211142553,
+              0.0,
+              -90.292549064117
+            ],
+            [
+              0.0,
+              0.4264056211142553,
+              -79.25607307011296
+            ]
+          ],
+          "rawSource": "boy-taixuan-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 105,
+            "inliers": 55,
+            "scale": 0.873647820111824,
+            "offset720": [
+              40.09314540331971,
+              60.74850380931659
+            ],
+            "medianResidual720": 2.0035758297049577,
+            "maxResidual720": 4.523508059629279,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1249,
+              123
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1131,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 3825,
+          "runtime": "boy-taixuan-02/layers/cloth.png",
+          "sha256": "566d09aed56b316c970acc9611b0ae31b4d84a080f2690ebfff21234dac3cac1",
+          "sourceSha256": "9571553547c0c618659384152c631e01752652553b810a6db0e87c6d73c79ef1"
+        },
+        "hair_qian": {
+          "source": "boy-taixuan-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4786196828585306,
+              0.0,
+              -120.47532879495382
+            ],
+            [
+              0.0,
+              0.4786196828585306,
+              -118.51076527347192
+            ]
+          ],
+          "rawSource": "boy-taixuan-02/sources/hair_qian-board.png",
+          "registration": {
+            "method": "Uniform registration to the already-native edit target, using only unchanged lower foreground roots/wisps or unchanged upper rear clasp/head; final front crown or extended tail excluded from fitting. Original face correction explicitly canceled because the edit target was already in native coordinates.",
+            "reference": "boy-taixuan-02/references/front-registered-before-final-crown.png",
+            "referenceMarkerToNative": [
+              [
+                0.9999770481399332,
+                0.0,
+                -120.0345907879813
+              ],
+              [
+                0.0,
+                0.9999770481399332,
+                -120.06117448538363
+              ]
+            ],
+            "partToNativeReference": [
+              [
+                1.0005694387484037,
+                0.0,
+                -0.494327689887616
+              ],
+              [
+                0.0,
+                1.0005694387484037,
+                1.428946087728682
+              ]
+            ],
+            "fit": {
+              "goodMatches": 100,
+              "inliers": 35,
+              "scale": 1.0005694387484037,
+              "offset720": [
+                -0.988655379775232,
+                2.857892175457364
+              ],
+              "medianResidual720": 2.6250169749983505,
+              "maxResidual720": 6.345070911282691
+            }
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1133,
+              3,
+              1251,
+              121
+            ],
+            [
+              3,
+              1133,
+              121,
+              1251
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-taixuan-02/layers/hair_qian.png",
+          "sha256": "3876cd4d13d13230580b2b7122192dc86659608091437c1b375907bf98143662",
+          "sourceSha256": "e04a58e1d2f1bfc0f6ca6a4823f6981b1a293543c720be07d7d89acbd1f7f28d"
+        },
+        "hair_hou": {
+          "source": "boy-taixuan-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47570915396140856,
+              0.0,
+              -118.76521479891515
+            ],
+            [
+              0.0,
+              0.47570915396140856,
+              -119.07804470757192
+            ]
+          ],
+          "rawSource": "boy-taixuan-02/sources/hair_hou-board.png",
+          "registration": {
+            "method": "Uniform registration to the already-native edit target, using only unchanged lower foreground roots/wisps or unchanged upper rear clasp/head; final front crown or extended tail excluded from fitting. Original face correction explicitly canceled because the edit target was already in native coordinates.",
+            "reference": "boy-taixuan-02/references/rear-registered-before-tail-fix.png",
+            "referenceMarkerToNative": [
+              [
+                0.9999770481399332,
+                0.0,
+                -120.0345907879813
+              ],
+              [
+                0.0,
+                0.9999770481399332,
+                -120.06117448538363
+              ]
+            ],
+            "partToNativeReference": [
+              [
+                0.9950774412085455,
+                0.0,
+                0.06933074513382512
+              ],
+              [
+                0.0,
+                0.9950774412085455,
+                0.21715900633431579
+              ]
+            ],
+            "fit": {
+              "goodMatches": 194,
+              "inliers": 137,
+              "scale": 0.9950774412085455,
+              "offset720": [
+                0.13866149026765023,
+                0.43431801266863157
+              ],
+              "medianResidual720": 1.6868004525328295,
+              "maxResidual720": 5.212992561428227
+            }
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              1,
+              4,
+              119,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1133,
+              121,
+              1251
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 5,
+          "runtime": "boy-taixuan-02/layers/hair_hou.png",
+          "sha256": "7f35a81c7380de7b6246b95ab6ade07e7406fa99e389c9471f4e4d862454b6ff",
+          "sourceSha256": "37cc3f4a188b91cd719eb50d9abe71ad4497c7fe1c1297a5c2efb750e6144c7e"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-baicao-02",
+      "gender": "boy",
+      "name": "问药",
+      "sect": "百草谷",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Long soft dark brown hair in a relaxed nearly center part, broad lofty upper crown waves and two slender long falling temple locks. Open brows and normal forehead height. Main hair lifts well away from scalp but falls gently, no short curly haircut or dense tiny coils.",
+      "rear": "A loose LOW looped ponytail at the nape with a simple bamboo pin and broad faded willow cloth tie; straight-to-gently-wavy long back tail kept behind shoulders. No top bun, tiny braids or long hair in front of the collar.",
+      "cloth": "Tea-tan physician cross robe with a moss/sage sleeveless ancient outer vest, pale unbleached low inner V collar and warm brown soft binding. One small wood ring fastening at the shoulder, quiet broad folds and one tiny herb stitch. No scarf, tools or bag held; neck stays exposed.",
+      "neck": {
+        "centerSkinBelowChin": 63,
+        "skinWidth": {
+          "300": 82,
+          "310": 70,
+          "320": 58
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-baicao-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4705405058438674,
+              0.0,
+              -116.47950759656607
+            ],
+            [
+              0.0,
+              0.4705405058438674,
+              -122.90309545275167
+            ]
+          ],
+          "rawSource": "boy-baicao-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 59,
+            "inliers": 20,
+            "scale": 0.9841361658497771,
+            "offset720": [
+              2.4578128926419183,
+              25.957872428890127
+            ],
+            "medianResidual720": 2.023967910081361,
+            "maxResidual720": 3.6944066494419667,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              121,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              121,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 6773,
+          "runtime": "boy-baicao-02/layers/cloth.png",
+          "sha256": "2fa4463146d5a58692c991c8c28f8c163a6e0e03773989b1e48fdd487009263a",
+          "sourceSha256": "6622ecc802bd3e74b4ca5524edf8db8c326fe9ee5fd657b9b6dca9daa3a13685"
+        },
+        "hair_qian": {
+          "source": "boy-baicao-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3643480274732406,
+              0.0,
+              -50.17736975227337
+            ],
+            [
+              0.0,
+              0.3643480274732406,
+              -65.555031420813
+            ]
+          ],
+          "rawSource": "boy-baicao-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 138,
+            "inliers": 70,
+            "scale": 0.758833168678757,
+            "offset720": [
+              83.8200897964433,
+              89.86155262746101
+            ],
+            "medianResidual720": 1.7140163904467247,
+            "maxResidual720": 4.6633428437648,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1131,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-baicao-02/layers/hair_qian.png",
+          "sha256": "31cb0514e70859f9da761a73372d787421cfc5f715b3e929a3b2139a2f1a8bb1",
+          "sourceSha256": "9eab402d74287d594ee4cf3bea19be8016428954222560e15f37c0584feaba1a"
+        },
+        "hair_hou": {
+          "source": "boy-baicao-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4799289916690739,
+              0.0,
+              -121.01221438670197
+            ],
+            [
+              0.0,
+              0.4799289916690739,
+              -139.61346480052813
+            ]
+          ],
+          "rawSource": "boy-baicao-02/sources/hair_hou-board.png",
+          "registration": {
+            "method": "Strict shared-feature uniform recovery on the complete source canvas against its own corrected master. Wide posterior feature distribution chosen over a looser-match cluster concentrated on the small bow.",
+            "rawLayerToRawMaster": [
+              [
+                0.999512147905318,
+                0.0,
+                0.78961572
+              ],
+              [
+                0.0,
+                0.999512147905318,
+                -0.00716426
+              ]
+            ],
+            "goodMatches": 59,
+            "inliers": 10,
+            "medianResidualSource": 1.1780554936445318,
+            "sourceInlierSpan": [
+              231.10791016,
+              406.42935181
+            ],
+            "ratioTest": 0.75
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 1,
+          "runtime": "boy-baicao-02/layers/hair_hou.png",
+          "sha256": "570365ba863770a72d607eb0d7888c54f2226d6d97071da8f10a251b210c9a57",
+          "sourceSha256": "416c91ff3583927f7b632dc6c2f5f12e466e25bcbf52872324e7327bb5cdb3fc"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-tiangong-02",
+      "gender": "boy",
+      "name": "砺青",
+      "sect": "天工阁",
+      "eye": 1,
+      "mouth": 1,
+      "front": "Traditional full-length black hair with a deep VIEWER-LEFT part and one long soft broad arched curtain flowing to VIEWER-RIGHT; opposite forehead open. Lofty raised main crown, complete slim ear-side roots and tapered temple wisps; no squared short fringe, central M pair or modern shag.",
+      "rear": "A small rectangular FOLDED rear knot secured with a flat matte copper bar, long straight rear hair softly gathered into two broad lower sections behind the shoulders. Quiet practical old-style knot, not a spiky topknot or long face-side braid.",
+      "cloth": "Smoke-gray low shoulder mantle over a muted bronze-green cross robe, ivory relaxed low inner V and one flat dark-brown leather patch at the outer shoulder. Sparse straight geometric seams and tiny matte copper fastening only; no neck guard, high collar, zipper or gears.",
+      "neck": {
+        "seedMissing": true
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-tiangong-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.45862146145815175,
+              0.0,
+              -108.47279401997493
+            ],
+            [
+              0.0,
+              0.45862146145815175,
+              -86.72414216844402
+            ]
+          ],
+          "rawSource": "boy-tiangong-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 122,
+            "inliers": 78,
+            "scale": 0.9473140260510193,
+            "offset720": [
+              17.051605209735143,
+              60.72973157832841
+            ],
+            "medianResidual720": 1.545326867391555,
+            "maxResidual720": 4.668784979731883,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              6,
+              123,
+              123
+            ],
+            [
+              1131,
+              6,
+              1249,
+              123
+            ],
+            [
+              5,
+              1131,
+              123,
+              1249
+            ],
+            [
+              1131,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 5793,
+          "runtime": "boy-tiangong-02/layers/cloth.png",
+          "sha256": "95399fdd3419050bcd0ce5943f2c996ee0fca42af2c94128ce773da4a92246d9",
+          "sourceSha256": "021f64acef7ecb47890bdf15c0bfb292295b37d7593a8d4875329c526e6f42f2"
+        },
+        "hair_qian": {
+          "source": "boy-tiangong-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.2976615338501738,
+              0.0,
+              -10.864128301633102
+            ],
+            [
+              0.0,
+              0.2976615338501738,
+              -52.070350080315265
+            ]
+          ],
+          "rawSource": "boy-tiangong-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 101,
+            "inliers": 32,
+            "scale": 0.6265763378041169,
+            "offset720": [
+              127.8423786937403,
+              34.737772127090494
+            ],
+            "medianResidual720": 2.071013986582267,
+            "maxResidual720": 5.282192187074787,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1249,
+              123
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-tiangong-02/layers/hair_qian.png",
+          "sha256": "d4f5066bd001e1801b10becb713a53db23a7090148dd4ceed258224d666cc235",
+          "sourceSha256": "c1e4826271fa1a2574d1c0302d50446d605d6af04fb6500583fe7321c9272740"
+        },
+        "hair_hou": {
+          "source": "boy-tiangong-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4747107163344183,
+              0.0,
+              -119.05225578295739
+            ],
+            [
+              0.0,
+              0.4747107163344183,
+              -114.1658798857655
+            ]
+          ],
+          "rawSource": "boy-tiangong-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 94,
+            "inliers": 48,
+            "scale": 0.9986867678341377,
+            "offset720": [
+              -0.21457599534581961,
+              -0.09997730145768413
+            ],
+            "medianResidual720": 0.8234203891239757,
+            "maxResidual720": 4.296102502158242,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              6,
+              122,
+              124
+            ],
+            [
+              1132,
+              6,
+              1250,
+              123
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 75,
+          "runtime": "boy-tiangong-02/layers/hair_hou.png",
+          "sha256": "289b42b0b1e9ed222b67edec20a89e0b0b53feb13dfd5f546eeb129cd483bf4d",
+          "sourceSha256": "c4f49acd294746b235f5b28a03cb887b3c6d6c5a9a360c10a8efb0b717d0640d"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-lingshou-02",
+      "gender": "boy",
+      "name": "松野",
+      "sect": "灵兽山",
+      "eye": 5,
+      "mouth": 1,
+      "front": "Long dark charcoal-brown hair with a slightly off-center OPEN forehead, two thin curved long temple wisps and a substantial buoyant main crown of three or four broad soft lifted waves. Match the successful tall crown proportions of a classic cultivator, no modern layered short side-fan or radiating leaf spikes.",
+      "rear": "A loose LOW half-tied long ponytail behind the occiput, bound by rough moss cloth rope with two short cord ends and one modest curved wood clasp. The long tail falls behind the shoulders, unbraided. No high round knot, horizontal top pin, three short tails or shoulder-front braid.",
+      "cloth": "Deep forest/moss-green travel cross robe with camel-tan low turned lining, an ivory open low inner V and a soft brown SINGLE shoulder leather panel with simple lacing near its OUTER edge. No fur collar, animal skulls, chest harness or throat covering. Broad quiet folds and one small leaf-scale stitch.",
+      "neck": {
+        "centerSkinBelowChin": 63,
+        "skinWidth": {
+          "300": 78,
+          "310": 68,
+          "320": 56
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-lingshou-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.34551995015999215,
+              0.0,
+              -37.99387799615021
+            ],
+            [
+              0.0,
+              0.34551995015999215,
+              5.117006365480108
+            ]
+          ],
+          "rawSource": "boy-lingshou-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 68,
+            "inliers": 15,
+            "scale": 0.7144841485792662,
+            "offset720": [
+              100.22737853579895,
+              186.67376124985398
+            ],
+            "medianResidual720": 1.4112845801934302,
+            "maxResidual720": 3.545877985432686,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              122,
+              122
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              5,
+              1128,
+              123,
+              1246
+            ],
+            [
+              1131,
+              1128,
+              1249,
+              1246
+            ]
+          ],
+          "skinLikeNativePixels": 7004,
+          "runtime": "boy-lingshou-02/layers/cloth.png",
+          "sha256": "0445b072e3c78fb61345dd0044d1fc2802a650a582fbe97458f8c1d0571ab78d",
+          "sourceSha256": "f38346d5e21f19add9f4e5ca1143f86b375c153019f173b7c6f36709d6e7c6a3"
+        },
+        "hair_qian": {
+          "source": "boy-lingshou-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.29795966952533476,
+              0.0,
+              -11.875079029773573
+            ],
+            [
+              0.0,
+              0.29795966952533476,
+              -54.181194604688905
+            ]
+          ],
+          "rawSource": "boy-lingshou-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 117,
+            "inliers": 40,
+            "scale": 0.61844739327676,
+            "offset720": [
+              127.77693951729242,
+              43.77025878073791
+            ],
+            "medianResidual720": 2.1254216160607307,
+            "maxResidual720": 5.061598885689433,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              122,
+              123
+            ],
+            [
+              1131,
+              5,
+              1248,
+              123
+            ],
+            [
+              5,
+              1129,
+              123,
+              1246
+            ],
+            [
+              1131,
+              1128,
+              1248,
+              1246
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-lingshou-02/layers/hair_qian.png",
+          "sha256": "84aa6d2d01eb56cdac088b4ec050c054177d41ae4b3bbafa0bc6370b98e08162",
+          "sourceSha256": "6ee96e3f3a9c322d8c63ccfe09b14e3a628097ae73ee0ae32e6f09094a6798c7"
+        },
+        "hair_hou": {
+          "source": "boy-lingshou-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.46502090395742074,
+              0.0,
+              -112.62850686920716
+            ],
+            [
+              0.0,
+              0.46502090395742074,
+              -117.73051590126997
+            ]
+          ],
+          "rawSource": "boy-lingshou-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 102,
+            "inliers": 68,
+            "scale": 0.9654593720973759,
+            "offset720": [
+              10.844167699707095,
+              0.6981264154067535
+            ],
+            "medianResidual720": 1.5210088729915614,
+            "maxResidual720": 4.979578152966943,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              123,
+              123
+            ],
+            [
+              1131,
+              5,
+              1249,
+              123
+            ],
+            [
+              5,
+              1129,
+              123,
+              1247
+            ],
+            [
+              1131,
+              1129,
+              1249,
+              1247
+            ]
+          ],
+          "skinLikeNativePixels": 18,
+          "runtime": "boy-lingshou-02/layers/hair_hou.png",
+          "sha256": "d75e78efe640f284984d8ff98aa285ce80325a08d89c67924b95323a8ebc3409",
+          "sourceSha256": "b3b817053af5389e5031e5d2237a39956283c6c390c465e0967cc91aff5de268"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-qingyin-02",
+      "gender": "boy",
+      "name": "寒汀",
+      "sect": "清音宫",
+      "eye": 3,
+      "mouth": 1,
+      "front": "Long blue-black hair in a soft nearly symmetric center part, two long rounded forehead-side arches feeding slender temple locks, open central forehead and full elevated upper crown. Calm broad masses rather than the old deep one-sided S-sweep, no short fringe or slick flat shell.",
+      "rear": "A compact half-up folded tie held by a single small flat pale-jade rectangle and a blue-gray cloth cord, with two wide long straight posterior falls. Modest ancient scholar styling, no cloud-shaped jeweled clasp or elaborate headdress.",
+      "cloth": "Dark crow-blue scholar robe with broad moon-white overlapping lapels, muted pale-teal outer shoulder binding and a soft gray-blue thin shoulder sash sitting well below the neck. Ivory low inner V and tiny silver straight stitching near the outer shoulders only. No high scarf, instrument, lettered motifs or neck jewelry.",
+      "neck": {
+        "centerSkinBelowChin": 60,
+        "skinWidth": {
+          "300": 79,
+          "310": 71,
+          "320": 57
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-qingyin-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.40311578875603027,
+              0.0,
+              -73.7481320708381
+            ],
+            [
+              0.0,
+              0.40311578875603027,
+              -67.73170862742752
+            ]
+          ],
+          "rawSource": "boy-qingyin-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 51,
+            "inliers": 20,
+            "scale": 0.8450485326772177,
+            "offset720": [
+              53.90945221812261,
+              103.49645617543895
+            ],
+            "medianResidual720": 1.8689744811803624,
+            "maxResidual720": 6.745777603019331,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 3652,
+          "runtime": "boy-qingyin-02/layers/cloth.png",
+          "sha256": "be3c954a87b762835d14ac29cb5d4415b07803584a69056330e3dc217f0ebb5e",
+          "sourceSha256": "7686eb7f8703a875aa735a61b75360c0df7871b95e6b4f41b3f793dd6721ecf2"
+        },
+        "hair_qian": {
+          "source": "boy-qingyin-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.30280514070446674,
+              0.0,
+              -14.46882266437219
+            ],
+            [
+              0.0,
+              0.30280514070446674,
+              -63.64777497170986
+            ]
+          ],
+          "rawSource": "boy-qingyin-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 95,
+            "inliers": 41,
+            "scale": 0.6303000488467213,
+            "offset720": [
+              123.56826889099656,
+              63.14739023772714
+            ],
+            "medianResidual720": 1.8069168487861984,
+            "maxResidual720": 4.561304682782104,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              7,
+              5,
+              124,
+              123
+            ],
+            [
+              1128,
+              5,
+              1246,
+              123
+            ],
+            [
+              7,
+              1131,
+              124,
+              1248
+            ],
+            [
+              1128,
+              1131,
+              1246,
+              1248
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-qingyin-02/layers/hair_qian.png",
+          "sha256": "09abd5a8eb4cfc33e61daeb460aebb3dfbe07541094bfb434585a10e55ff109b",
+          "sourceSha256": "fed424e7092f9061e0a3c5c7c53c9ae42497857fafaebfc0487f1e5b82742ad9"
+        },
+        "hair_hou": {
+          "source": "boy-qingyin-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47159024451761455,
+              0.0,
+              -115.60811384528819
+            ],
+            [
+              0.0,
+              0.47159024451761455,
+              -137.4702756156385
+            ]
+          ],
+          "rawSource": "boy-qingyin-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 104,
+            "inliers": 42,
+            "scale": 0.9850456892055777,
+            "offset720": [
+              5.285605634672751,
+              0.17354591154431503
+            ],
+            "medianResidual720": 0.5516213470928677,
+            "maxResidual720": 4.805342957649139,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              123
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-qingyin-02/layers/hair_hou.png",
+          "sha256": "a6686185560070b1eecc88e8f0245424042f8714626e1dda3994437577b206c8",
+          "sourceSha256": "396990bb45fb693a2c04dba15c110a11be7640096a1e3f1e5f0a1a21a48b7af5"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    }
+  ]
+}

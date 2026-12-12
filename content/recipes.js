@@ -245,13 +245,21 @@
     return includeLegacy(options) || recipe.legacyDesign !== true;
   }
 
+  const publicLists = new Map();
+  const completeLists = new Map();
+
   function list(skillId, options) {
+    const cache = includeLegacy(options) ? completeLists : publicLists;
+    const key = skillId == null ? null : skillId;
+    if (cache.has(key)) return cache.get(key);
     const recipes = Object.values(RECIPES).filter(function (recipe) {
       return visibleRecipe(recipe, options);
     });
-    return Object.freeze(skillId == null
-      ? recipes.slice()
+    const result = Object.freeze(skillId == null
+      ? recipes
       : recipes.filter(function (recipe) { return recipe.skillId === skillId; }));
+    if (result.length) cache.set(key, result);
+    return result;
   }
 
   function eachRecipe(visitor, options) {
@@ -286,6 +294,10 @@
       RECIPES[built.id] = deepFreeze(built);
       added += 1;
     });
+    if (added) {
+      publicLists.clear();
+      completeLists.clear();
+    }
     return { ok: true, added: added };
   }
 

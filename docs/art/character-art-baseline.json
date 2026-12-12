@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "revision": "round2-crown-v12",
+  "status": "user_selected_design_baseline",
+  "selectedOn": "2026-11-01",
+  "confirmation": {
+    "source": "User message in the current art chat",
+    "quote": "我们这个美术的工作流有更新到最新的这个我满意的设计的版本吗",
+    "scope": "用户指认当前最新的满意设计；采用 V12 的角色画风、比例、主发体高度与分层方式作为后续设计基准。",
+    "runtimeIntegrated": true
+  },
+  "workflow": "docs/art/character-art-workflow.md",
+  "assetRoot": "output/character-expansion-round2-crown-2026-10-31-v12",
+  "finalAppearance": {
+    "overview": "ten-new-sets-overview.jpg",
+    "nativeFacePreviewPerLook": "{id}/full-crown-preview.png",
+    "nativeCanvasOverview": "native-360-overview.jpg",
+    "beforeAfter": "before-after-seven.jpg",
+    "mixAndMatch": "mix-and-match-preview.jpg"
+  },
+  "provenance": {
+    "assetIndex": "asset-index.json",
+    "selectedGenerations": "selected-generations.json",
+    "prompts": "used-generation-prompts.json",
+    "actualHeightMeasurements": "crown-height-check.json",
+    "baselineReuseChecks": "baseline-verification.json",
+    "archiveChecks": "archive-verification.json"
+  },
+  "referencePriority": [
+    "Final native-face full-crown composite and the selected layers plus placement matrices",
+    "Selected source files and their recorded edit/registration provenance",
+    "Complete generation master only as historical input when a later layer correction exists"
+  ],
+  "coordinates": {
+    "nativeCanvas": [
+      360,
+      360
+    ],
+    "currentGameDisplay": [
+      300,
+      300
+    ],
+    "referencePlate": [
+      600,
+      600
+    ],
+    "nativeOffsetInPlate": [
+      120,
+      120
+    ],
+    "originalFaceAndFeatures": {
+      "position": [
+        0,
+        0
+      ],
+      "scale": 1
+    },
+    "allowedLayerTransform": "Positive uniform scale and translation only",
+    "layerOrder": [
+      "hair_hou",
+      "cloth_with_complete_neck",
+      "original_face_and_features",
+      "hair_qian",
+      "deco"
+    ]
+  },
+  "designConstraints": [
+    "Retain V12 main-crown loft and soft convex root arches without flattening to the scalp",
+    "Preserve each design's forehead opening and temple/ear attachment logic; do not force one universal crown y-value",
+    "Keep complete temple roots and tapered foreground wisps; no face/ear/jaw-shaped subtraction",
+    "Remove foreground fringe from rear; keep broad posterior masses behind the face and posterior tails behind shoulders",
+    "Keep visible necks and low relaxed collars, especially for male garments",
+    "Use muted native 2D colors, thin warm contours, sparse broad shadows and broken subdued highlights",
+    "Generate the complete design first, then extract layers with built-in image_gen and verify on original faces",
+    "Preserve full transparent sources and padded previews; do not shrink the character or flatten the crown to fit the current native crop"
+  ],
+  "looks": [
+    {
+      "id": "girl-taixuan-02",
+      "name": "霁雪",
+      "hairOrigin": "Unchanged V11 design included in V12"
+    },
+    {
+      "id": "girl-baicao-02",
+      "name": "新芽",
+      "hairOrigin": "Unchanged V11 design included in V12"
+    },
+    {
+      "id": "girl-tiangong-02",
+      "name": "绛火",
+      "hairOrigin": "Unchanged V11 design included in V12"
+    },
+    {
+      "id": "girl-lingshou-02",
+      "name": "山雀",
+      "hairOrigin": "V12 corrected main crown"
+    },
+    {
+      "id": "girl-qingyin-02",
+      "name": "听澜",
+      "hairOrigin": "V12 corrected main crown and front-layer separation"
+    },
+    {
+      "id": "boy-taixuan-02",
+      "name": "青霄",
+      "hairOrigin": "V12 final raised front crown and repaired rear separation/tail"
+    },
+    {
+      "id": "boy-baicao-02",
+      "name": "问药",
+      "hairOrigin": "V12 corrected main crown and rear placement"
+    },
+    {
+      "id": "boy-tiangong-02",
+      "name": "砺青",
+      "hairOrigin": "V12 corrected main crown"
+    },
+    {
+      "id": "boy-lingshou-02",
+      "name": "松野",
+      "hairOrigin": "V12 corrected main crown"
+    },
+    {
+      "id": "boy-qingyin-02",
+      "name": "寒汀",
+      "hairOrigin": "V12 corrected main crown"
+    }
+  ],
+  "clothing": "All ten V11 garments are retained byte-identically in the V12 asset root and are part of this current design reference.",
+  "archive": {
+    "file": "xianxia-round2-crown-v12.zip",
+    "sha256": "6e9dd198070814763263037995c3857827fa2d6baaaaa9870400c0968427c8d8"
+  },
+  "maintenance": "Update this stable baseline pointer when the user selects a newer design. Keep released packages, source images and historical verification records unchanged. Earlier awaiting-feedback labels describe their release-time state and do not override this selection.",
+  "runtimeIntegration": {
+    "status": "integrated_and_verified",
+    "installedOn": "2026-11-01",
+    "userRequest": "现在帮我把最终你改好的所有新加的发型与服装抠图并放到游戏中，参考游戏中已有的素材的样式格式尺寸",
+    "catalog": "NIE/character-sets.json",
+    "sets": 20,
+    "hairstyles": 20,
+    "outfits": 20,
+    "nativeTransparentLayers": 60,
+    "expandedHairLayers": 40,
+    "noDecorationOption": "NIE/girl/deco (3).png",
+    "firstCollection": "Nine selected V7 designs plus Gui Xiu V10; ten sets total.",
+    "secondCollection": "Ten V12 sets, including the three unchanged V11 female hairstyles and all ten V11 garments.",
+    "player": "Existing female protagonist; male styles are available to male NPCs and in the edit-appearance male preview.",
+    "verification": "output/character-art-framing-2026-11-01/browser-verification.json",
+    "gamePackage": "dist/h5/xiuxian-idle-h5.zip",
+    "originalIntegrationVerification": "output/character-art-integration-2026-11-01/browser-verification.json",
+    "displayCorrection": {
+      "updatedOn": "2026-11-01",
+      "userQuote": "头像被截断是没有关系的，显示不全没有问题，并且为什么新的发型没有拆开前后发片",
+      "framing": "Use the original fixed square native crop for all normal gameplay portraits. Preserve face scale, accept crown/tail clipping and never resize the frame by hairstyle.",
+      "creatorCssPixels": [
+        180,
+        180
+      ],
+      "npcDetailDesktopCssPixels": [
+        132,
+        132
+      ],
+      "npcDetailMobileCssPixels": [
+        112,
+        112
+      ],
+      "fullSources": "Keep uncropped transparent sources and padded previews for art review/export only.",
+      "manualHairSelection": "New front/rear layers can be changed independently and mixed combinations survive save/reload. Preserve the original male white-hair exclusivity.",
+      "randomHairSelection": "NPC/random generation prefers matching new-design layers; all 4000 tested NPC appearances remain unchanged by the editor correction.",
+      "imageLayerSeparation": "Independent controls do not replace image-layer separation: rear must exclude fringe/foreground strands and retain a closed posterior cap."
+    },
+    "maleEditorPreview": {
+      "addedOn": "2026-11-01",
+      "scope": "Edit appearance only; independently adjustable male parts retained for this runtime session; female parts restored on switching back. Creation remains female.",
+      "persistence": "Male preview never writes player appearance or consumes gameplay RNG. Returning saves only the female player draft.",
+      "verification": "output/character-male-preview-2026-11-01/browser-verification.json"
+    },
+    "lineageExtension": {
+      "installedOn": "2026-11-02",
+      "status": "implemented_and_tested_visual_review_available",
+      "species": [
+        "human",
+        "fox",
+        "merfolk",
+        "dragon",
+        "flora"
+      ],
+      "states": [
+        "demonic"
+      ],
+      "baseDesignUnchanged": "V12 remains the base hairstyle/garment reference; species/state components are independent overlays.",
+      "artRoot": "output/character-lineages-2026-11-02",
+      "assetIndex": "output/character-lineages-2026-11-02/asset-index.json",
+      "runtimeAssets": "NIE/lineages",
+      "transparentLayers": 18,
+      "nativeSize": [
+        360,
+        360
+      ],
+      "finalAppearance": "output/character-fox-ears-2026-11-06/qa/source-all-species-states.png",
+      "prompts": [
+        "generation-prompts.json",
+        "fox-root-correction.json"
+      ],
+      "rebuildScript": "scripts/install-lineage-art.py",
+      "browserVerification": "output/character-fox-ears-2026-11-06/qa/browser-verification.json",
+      "foxSelection": "output/character-fox-ears-2026-11-06/sources/fox-overlay-compact.png supersedes the long-root overlay; compact ear roots sit beneath foreground hair.",
+      "player": "Existing female protagonist; species/state controls in the appearance editor are previews only. Gameplay species/state belongs to NPC identities and event state.",
+      "foxCorrection": {
+        "updatedOn": "2026-11-06",
+        "userQuote": "现在这个狐狸耳朵带了皮毛 导致和头发有些重叠",
+        "prompt": "output/character-fox-ears-2026-11-06/generation-prompt.json",
+        "hairstyleVerification": "output/character-fox-ears-2026-11-06/qa/hairstyle-verification.json",
+        "status": "implemented_visual_review_available"
+      }
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "boy-baicao-02/hair_hou": {
+    "matrix": [
+      [
+        0.9994301039972745,
+        0.0,
+        0.3359878633794011
+      ],
+      [
+        0.0,
+        0.9994301039972745,
+        0.006173227931839165
+      ]
+    ],
+    "method": "Strict shared-feature uniform recovery on the complete source canvas against its own corrected master. Wide posterior feature distribution chosen over a looser-match cluster concentrated on the small bow.",
+    "rawLayerToRawMaster": [
+      [
+        0.999512147905318,
+        0.0,
+        0.78961572
+      ],
+      [
+        0.0,
+        0.999512147905318,
+        -0.00716426
+      ]
+    ],
+    "goodMatches": 59,
+    "inliers": 10,
+    "medianResidualSource": 1.1780554936445318,
+    "sourceInlierSpan": [
+      231.10791016,
+      406.42935181
+    ],
+    "ratioTest": 0.75
+  },
+  "boy-taixuan-02/hair_qian": {
+    "matrix": [
+      [
+        1.0365628498424448,
+        0.0,
+        -4.2880001117225826
+      ],
+      [
+        0.0,
+        1.0365628498424448,
+        -6.736865031430212
+      ]
+    ],
+    "method": "Uniform registration to the already-native edit target, using only unchanged lower foreground roots/wisps or unchanged upper rear clasp/head; final front crown or extended tail excluded from fitting. Original face correction explicitly canceled because the edit target was already in native coordinates.",
+    "reference": "boy-taixuan-02/references/front-registered-before-final-crown.png",
+    "referenceMarkerToNative": [
+      [
+        0.9999770481399332,
+        0.0,
+        -120.0345907879813
+      ],
+      [
+        0.0,
+        0.9999770481399332,
+        -120.06117448538363
+      ]
+    ],
+    "partToNativeReference": [
+      [
+        1.0005694387484037,
+        0.0,
+        -0.494327689887616
+      ],
+      [
+        0.0,
+        1.0005694387484037,
+        1.428946087728682
+      ]
+    ],
+    "fit": {
+      "goodMatches": 100,
+      "inliers": 35,
+      "scale": 1.0005694387484037,
+      "offset720": [
+        -0.988655379775232,
+        2.857892175457364
+      ],
+      "medianResidual720": 2.6250169749983505,
+      "maxResidual720": 6.345070911282691
+    }
+  },
+  "boy-taixuan-02/hair_hou": {
+    "matrix": [
+      [
+        1.0308732890775627,
+        0.0,
+        -3.704065233125443
+      ],
+      [
+        0.0,
+        1.0308732890775627,
+        -7.992243640698581
+      ]
+    ],
+    "method": "Uniform registration to the already-native edit target, using only unchanged lower foreground roots/wisps or unchanged upper rear clasp/head; final front crown or extended tail excluded from fitting. Original face correction explicitly canceled because the edit target was already in native coordinates.",
+    "reference": "boy-taixuan-02/references/rear-registered-before-tail-fix.png",
+    "referenceMarkerToNative": [
+      [
+        0.9999770481399332,
+        0.0,
+        -120.0345907879813
+      ],
+      [
+        0.0,
+        0.9999770481399332,
+        -120.06117448538363
+      ]
+    ],
+    "partToNativeReference": [
+      [
+        0.9950774412085455,
+        0.0,
+        0.06933074513382512
+      ],
+      [
+        0.0,
+        0.9950774412085455,
+        0.21715900633431579
+      ]
+    ],
+    "fit": {
+      "goodMatches": 194,
+      "inliers": 137,
+      "scale": 0.9950774412085455,
+      "offset720": [
+        0.13866149026765023,
+        0.43431801266863157
+      ],
+      "medianResidual720": 1.6868004525328295,
+      "maxResidual720": 5.212992561428227
+    }
+  }
+}

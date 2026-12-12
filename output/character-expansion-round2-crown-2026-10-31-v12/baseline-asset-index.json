@@ -1,0 +1,3480 @@
+{
+  "revision": "round2-new-sets-v11",
+  "count": 10,
+  "nativeCanvas": [
+    360,
+    360
+  ],
+  "gameDisplay": [
+    300,
+    300
+  ],
+  "scope": "Ten additional hairstyle/garment options; no existing runtime assets replaced. Look names are labels, not new NPCs.",
+  "layerOrder": [
+    "hair_hou",
+    "cloth",
+    "native face",
+    "native mouth/nose/eyes",
+    "hair_qian",
+    "deco"
+  ],
+  "normalization": "Positive uniform scale plus translation, using original facial features and shared features against each NEW complete master. No per-axis stretch, hair-bounds recentering or face-shaped subtraction.",
+  "sets": [
+    {
+      "id": "girl-taixuan-02",
+      "gender": "girl",
+      "name": "霁雪",
+      "sect": "太玄剑宗",
+      "eye": 2,
+      "mouth": 1,
+      "front": "A soft high arched crown with a light, separated shallow slanted forehead curtain ABOVE the brows and two complete tapering temple wisps. Dark charcoal-brown, few broad lifted soft clumps; all long hair gathered, not a short salon bob.",
+      "rear": "One tall but modest narrow DOUBLE-LOOP folded sword-style knot high behind the crown, one slim silver pin, two indigo short ribbon ends and a quiet long loose rear fall BEHIND the shoulders. No fan ponytail, side braid or huge hair crown.",
+      "cloth": "Deep muted indigo training hanfu with a clearly visible ivory low inner V collar; a cloud-gray lightweight shoulder stole sits low OUTSIDE the neck, soft flat diagonal folds, two small silver cloth knots, one extremely sparse straight cloud stitch. No armor plates. Indigo body and pale shoulder stole contrast with the previous light blue/steel outfit.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 64,
+          "290": 67,
+          "300": 71
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-taixuan-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4183456047117466,
+              0.0,
+              -82.44146788707987
+            ],
+            [
+              0.0,
+              0.4183456047117466,
+              -35.16669136065563
+            ]
+          ],
+          "rawSource": "girl-taixuan-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 148,
+            "inliers": 82,
+            "scale": 0.8704400577515282,
+            "offset720": [
+              46.33324231461992,
+              140.32625592081973
+            ],
+            "medianResidual720": 1.6042427795363507,
+            "maxResidual720": 4.882471093544946,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1131,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 7047,
+          "runtime": "girl-taixuan-02/layers/cloth.png",
+          "sha256": "23436363cb93d11d3d83fd3b7b2145b3c2b4c27c071632cd56108cd64a9305e0",
+          "sourceSha256": "00ad98154d9970a846a686c35c6240198b5869b2b82b4d3834a5d3efa44577d4"
+        },
+        "hair_qian": {
+          "source": "girl-taixuan-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3506749796883079,
+              0.0,
+              -42.00339649772292
+            ],
+            [
+              0.0,
+              0.3506749796883079,
+              -64.88321510482713
+            ]
+          ],
+          "rawSource": "girl-taixuan-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 87,
+            "inliers": 37,
+            "scale": 0.7299415711654623,
+            "offset720": [
+              92.7312551111241,
+              47.53698522341472
+            ],
+            "medianResidual720": 2.983845834709482,
+            "maxResidual720": 6.134654197839946,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              4,
+              1133,
+              122,
+              1251
+            ],
+            [
+              1131,
+              1133,
+              1249,
+              1251
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-taixuan-02/layers/hair_qian.png",
+          "sha256": "9fd803af7fd3b90d013532ddb4a06c934d6b2a2b8a0b375eb6c4fe1eb0324a18",
+          "sourceSha256": "72bc027becafd2b7a8d33412420a0a24075879dc2aa89e87af85640fdd0debc9"
+        },
+        "hair_hou": {
+          "source": "girl-taixuan-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.47516609088941225,
+              0.0,
+              -118.08492164641537
+            ],
+            [
+              0.0,
+              0.47516609088941225,
+              -120.00847279427137
+            ]
+          ],
+          "rawSource": "girl-taixuan-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 90,
+            "inliers": 52,
+            "scale": 0.9882888065374865,
+            "offset720": [
+              4.028441508750323,
+              -0.15349315447544454
+            ],
+            "medianResidual720": 1.3106885584295025,
+            "maxResidual720": 5.1438733985720955,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              123,
+              123
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-taixuan-02/layers/hair_hou.png",
+          "sha256": "dbd48921dbe9f538a7100c8d9b09d09205763c7f886fe73ad8b6390cf7a78851",
+          "sourceSha256": "f30ba3f93a0c6326738669738cee3955226da57fecf107313f17b1e3f8b621db"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-baicao-02",
+      "gender": "girl",
+      "name": "新芽",
+      "sect": "百草谷",
+      "eye": 1,
+      "mouth": 2,
+      "front": "A rounded but lofty dark chestnut main crown, light gently bowed sparse fringe in five or six broad separated curved locks above brows, complete narrow unbraided side wisps. Raised soft roots, not modern cropped curls or a helmet cap.",
+      "rear": "TWO loose LOW oval looped chignons behind the ears with short sage cloth ends and one small carved wood leaf pin; a quiet short rear curtain behind the neck. The two loops are relaxed adult ancient styling, not spherical child buns. No visible braid crossing the face or clothes.",
+      "cloth": "Apricot-ivory herbalist robe with wide soft bamboo-green turned lapels and a narrow ochre under-edge. The throat remains clearly visible above a low inner ivory V; one small amber round cloth clasp on the outer shoulder and one simple leaf sprig stitch. Cream body, deeper green lapels, no necklace or high wrap.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 67,
+          "290": 72,
+          "300": 82
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-baicao-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.44074799618532995,
+              0.0,
+              -96.00053765385677
+            ],
+            [
+              0.0,
+              0.44074799618532995,
+              -106.04743629372267
+            ]
+          ],
+          "rawSource": "girl-baicao-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 136,
+            "inliers": 126,
+            "scale": 1.0000503506237401,
+            "offset720": [
+              -0.14693491605998943,
+              -0.14280092519705007
+            ],
+            "medianResidual720": 0.272970068826141,
+            "maxResidual720": 4.854449764641199,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              4,
+              1133,
+              123,
+              1251
+            ],
+            [
+              1133,
+              1133,
+              1251,
+              1251
+            ]
+          ],
+          "skinLikeNativePixels": 10493,
+          "runtime": "girl-baicao-02/layers/cloth.png",
+          "sha256": "240800be547053226504f2c22c0d016ea7c8dcfaca9f5aece52c5c9bed65cbe2",
+          "sourceSha256": "a741d1b755cefe4dbbd7cdbb3d953b818bee0d4dbedafddcd14f8dc2d822bb1a"
+        },
+        "hair_qian": {
+          "source": "girl-baicao-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.2555286957688882,
+              0.0,
+              18.20867074507379
+            ],
+            [
+              0.0,
+              0.2555286957688882,
+              -41.1068283699114
+            ]
+          ],
+          "rawSource": "girl-baicao-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 104,
+            "inliers": 33,
+            "scale": 0.5794996073842495,
+            "offset720": [
+              146.67639976418891,
+              39.839750755758764
+            ],
+            "medianResidual720": 1.542135973832184,
+            "maxResidual720": 4.975100705759123,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-baicao-02/layers/hair_qian.png",
+          "sha256": "96652f271ba889d60a44add943c86a5a4cd5367cb830c374bb7b69d713328e4d",
+          "sourceSha256": "6875cd0aacd6929a1c69de09eb6b5038349d79121bdd89e041dca4da4f94d334"
+        },
+        "hair_hou": {
+          "source": "girl-baicao-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3471956252487626,
+              0.0,
+              -40.72353889896708
+            ],
+            [
+              0.0,
+              0.3471956252487626,
+              -67.39457545613952
+            ]
+          ],
+          "rawSource": "girl-baicao-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 88,
+            "inliers": 32,
+            "scale": 0.7881276254585768,
+            "offset720": [
+              68.7327315065742,
+              32.283759279095904
+            ],
+            "medianResidual720": 1.917377841489343,
+            "maxResidual720": 5.8282833361296005,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1134,
+              3,
+              1252,
+              121
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 64,
+          "runtime": "girl-baicao-02/layers/hair_hou.png",
+          "sha256": "81d1b50751f4b2572095e9fbc9b474254d8ade5048868dfae7e5303fa17a1dfc",
+          "sourceSha256": "896a3629044d210fa4a1bc201843be0404aa065b6d01ee40319c83c5edba4329"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-tiangong-02",
+      "gender": "girl",
+      "name": "绛火",
+      "sect": "天工阁",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Lofty dark warm-brown long crown with a broad diagonal soft arched curtain flowing toward VIEWER-RIGHT, opposite left forehead open, one right tapered cheek wisp and quiet left root. Few long rounded clumps, not short choppy spikes.",
+      "rear": "A loose HIGH OVAL woven coil on viewer-left, held with one short plain copper pin and a rust cloth wrap, with several quiet long posterior ends behind the shoulders. No low right spiral bun, crown gears or goggles.",
+      "cloth": "Faded madder-red craft robe with ink-gray plain lapels over an ivory low relaxed V, muted bronze narrow binding and one simple square array clasp on the outer shoulder. A soft dark apron-like panel starts LOW on the chest; no crossing strap above collarbones, no steampunk hardware or metal breastplate.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 62,
+          "290": 68,
+          "300": 77
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-tiangong-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4077337312952528,
+              0.0,
+              -74.8983574050793
+            ],
+            [
+              0.0,
+              0.4077337312952528,
+              -55.573358620613575
+            ]
+          ],
+          "rawSource": "girl-tiangong-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 62,
+            "inliers": 37,
+            "scale": 1.0859322245834266,
+            "offset720": [
+              175.411866257857,
+              213.697938324737
+            ],
+            "medianResidual720": 2.4983167900076926,
+            "maxResidual720": 4.814409926062937,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              1000,
+              1000,
+              1151,
+              1151
+            ],
+            [
+              1115,
+              0,
+              1254,
+              139
+            ],
+            [
+              0,
+              1114,
+              139,
+              1254
+            ],
+            [
+              1116,
+              1114,
+              1254,
+              1254
+            ]
+          ],
+          "skinLikeNativePixels": 7314,
+          "runtime": "girl-tiangong-02/layers/cloth.png",
+          "sha256": "677b393a7b164b03b2557bd3d0ba11491586f88dbdab4348ba8d40e566cbf6eb",
+          "sourceSha256": "c552365c44a8a3d67cb66a3b8e4b970cd7042051e2ef2d07bdf96ba915f919c0"
+        },
+        "hair_qian": {
+          "source": "girl-tiangong-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.27484261662314946,
+              0.0,
+              16.90071312593706
+            ],
+            [
+              0.0,
+              0.27484261662314946,
+              -57.727995262318814
+            ]
+          ],
+          "rawSource": "girl-tiangong-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 91,
+            "inliers": 20,
+            "scale": 0.5707340061492804,
+            "offset720": [
+              172.39388465265833,
+              24.17005169891125
+            ],
+            "medianResidual720": 1.8874107747983069,
+            "maxResidual720": 5.71163244493889,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              123
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-tiangong-02/layers/hair_qian.png",
+          "sha256": "2b02ac70a6041b228bb30e887116ac4b0592d799e86971424ec05399e0d7878d",
+          "sourceSha256": "09674bc226cad5539ddbf486a5bd97aba81f0eaafafaa8af16cf4c1d98821b43"
+        },
+        "hair_hou": {
+          "source": "girl-tiangong-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4498639273151368,
+              0.0,
+              -108.12507560238242
+            ],
+            [
+              0.0,
+              0.4498639273151368,
+              -114.05944469386388
+            ]
+          ],
+          "rawSource": "girl-tiangong-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 99,
+            "inliers": 35,
+            "scale": 0.9342886055710962,
+            "offset720": [
+              11.575741103012016,
+              -0.6092184224407404
+            ],
+            "medianResidual720": 1.3368179978340664,
+            "maxResidual720": 4.771230762600286,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              5,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 31,
+          "runtime": "girl-tiangong-02/layers/hair_hou.png",
+          "sha256": "da98ddc801442b3d6d7db10829af7093c1411cec57954b526951c3986a197747",
+          "sourceSha256": "9911e7f4d3a15659024db8289fe730e5794670e40c1a10976aa42bf1e387421e"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-lingshou-02",
+      "gender": "girl",
+      "name": "山雀",
+      "sect": "灵兽山",
+      "eye": 1,
+      "mouth": 2,
+      "front": "Long dark chestnut hair lifted in soft root arches off a mostly open forehead, one loose narrow curved forehead wisp and TWO long flowing temple wisps with rounded attached roots. Airy full crown, not short micro-fringe or pixie hair.",
+      "rear": "A HIGH loosely gathered LONG ponytail on viewer-right, tied with earth-colored rope and a single small wood bead; thick soft tail divides naturally into two long falls behind the shoulder. One small curved carved-wood pin. No shoulder-front braid or giant fur hair ornaments.",
+      "cloth": "Unbleached flax/cream mountain robe with dark ochre woven shoulder edging, moss-green narrow lapels and two small wood toggle fasteners LOW on the upper chest. One low sand-colored woven shoulder flap, no fur pelt. Low ivory V leaves the throat visible, practical light fabric and quiet folds.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 67,
+          "290": 71,
+          "300": 77
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-lingshou-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4811655763795358,
+              0.0,
+              -121.76972063251293
+            ],
+            [
+              0.0,
+              0.4811655763795358,
+              -121.14728426482985
+            ]
+          ],
+          "rawSource": "girl-lingshou-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 228,
+            "inliers": 192,
+            "scale": 0.9983108170488849,
+            "offset720": [
+              0.8867675665996158,
+              1.0784176352247008
+            ],
+            "medianResidual720": 0.5499652128201838,
+            "maxResidual720": 4.686762736581532,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              3,
+              1131,
+              121,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 10078,
+          "runtime": "girl-lingshou-02/layers/cloth.png",
+          "sha256": "28cc6c53405c82afdf1cc6f3b6ab99fa4b081fab5bc8dd869107771426408a0d",
+          "sourceSha256": "5a07215995b54e26d614969493cd87b570def9ad902c0bf7daec38556ef35720"
+        },
+        "hair_qian": {
+          "source": "girl-lingshou-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.2609506645911696,
+              0.0,
+              18.991748574714947
+            ],
+            [
+              0.0,
+              0.2609506645911696,
+              -18.493497707899657
+            ]
+          ],
+          "rawSource": "girl-lingshou-02/sources/hair_qian-board.png",
+          "registration": {
+            "method": "Uniform shared-feature recovery against this NEW master on the complete source canvas; constrained scale/translation consensus, original-face registration follows. No hair shape edits.",
+            "rawLayerToRawMaster": [
+              [
+                0.5413741219224625,
+                0,
+                293.3936719536337
+              ],
+              [
+                0,
+                0.5413741219224625,
+                214.45739607619828
+              ]
+            ],
+            "goodMatches": 173,
+            "inliers": 36,
+            "medianResidualSource": 2.4169695815467023,
+            "pairs": [
+              [
+                [
+                  785.1513671875,
+                  344.6151428222656
+                ],
+                [
+                  718.04638671875,
+                  400.82659912109375
+                ]
+              ],
+              [
+                [
+                  930.1904907226562,
+                  413.0328063964844
+                ],
+                [
+                  791.17041015625,
+                  437.632568359375
+                ]
+              ],
+              [
+                [
+                  271.71527099609375,
+                  413.2391052246094
+                ],
+                [
+                  441.0823669433594,
+                  437.676513671875
+                ]
+              ],
+              [
+                [
+                  318.60260009765625,
+                  317.7255554199219
+                ],
+                [
+                  472.7915954589844,
+                  383.4150085449219
+                ]
+              ],
+              [
+                [
+                  471.4736633300781,
+                  384.6681823730469
+                ],
+                [
+                  548.3623046875,
+                  422.1240234375
+                ]
+              ],
+              [
+                [
+                  433.9407653808594,
+                  509.35357666015625
+                ],
+                [
+                  526.3670654296875,
+                  492.63836669921875
+                ]
+              ],
+              [
+                [
+                  421.5723571777344,
+                  521.6072998046875
+                ],
+                [
+                  517.3807373046875,
+                  501.48028564453125
+                ]
+              ],
+              [
+                [
+                  438.9891052246094,
+                  417.1127014160156
+                ],
+                [
+                  527.90673828125,
+                  443.2342529296875
+                ]
+              ],
+              [
+                [
+                  941.986572265625,
+                  550.533203125
+                ],
+                [
+                  799.6177368164062,
+                  505.5032653808594
+                ]
+              ],
+              [
+                [
+                  531.4598388671875,
+                  284.9189758300781
+                ],
+                [
+                  577.0806884765625,
+                  372.018798828125
+                ]
+              ],
+              [
+                [
+                  467.8658447265625,
+                  373.03900146484375
+                ],
+                [
+                  546.89599609375,
+                  415.2608947753906
+                ]
+              ],
+              [
+                [
+                  426.8576965332031,
+                  516.0074462890625
+                ],
+                [
+                  522.513916015625,
+                  496.8357238769531
+                ]
+              ],
+              [
+                [
+                  379.51971435546875,
+                  240.1402587890625
+                ],
+                [
+                  503.95574951171875,
+                  346.2205810546875
+                ]
+              ],
+              [
+                [
+                  428.1346435546875,
+                  300.31890869140625
+                ],
+                [
+                  527.3710327148438,
+                  376.1431579589844
+                ]
+              ],
+              [
+                [
+                  196.75120544433594,
+                  467.9824523925781
+                ],
+                [
+                  395.4574890136719,
+                  472.5986633300781
+                ]
+              ],
+              [
+                [
+                  455.8834228515625,
+                  384.4771728515625
+                ],
+                [
+                  541.5020141601562,
+                  419.0056457519531
+                ]
+              ],
+              [
+                [
+                  427.98748779296875,
+                  431.8829650878906
+                ],
+                [
+                  522.9520874023438,
+                  449.91058349609375
+                ]
+              ],
+              [
+                [
+                  482.6499328613281,
+                  222.59226989746094
+                ],
+                [
+                  562.171875,
+                  332.8943786621094
+                ]
+              ],
+              [
+                [
+                  854.2161254882812,
+                  385.66552734375
+                ],
+                [
+                  757.9706420898438,
+                  428.5292053222656
+                ]
+              ],
+              [
+                [
+                  355.8495178222656,
+                  448.6180114746094
+                ],
+                [
+                  483.6108093261719,
+                  457.7112731933594
+                ]
+              ],
+              [
+                [
+                  730.1503295898438,
+                  223.93800354003906
+                ],
+                [
+                  690.043701171875,
+                  332.99090576171875
+                ]
+              ],
+              [
+                [
+                  463.0715637207031,
+                  279.7655334472656
+                ],
+                [
+                  545.064697265625,
+                  364.8709716796875
+                ]
+              ],
+              [
+                [
+                  792.01611328125,
+                  388.76959228515625
+                ],
+                [
+                  720.8490600585938,
+                  423.5093994140625
+                ]
+              ],
+              [
+                [
+                  461.93682861328125,
+                  273.8917236328125
+                ],
+                [
+                  544.3010864257812,
+                  361.5193786621094
+                ]
+              ],
+              [
+                [
+                  649.187255859375,
+                  364.0296630859375
+                ],
+                [
+                  644.96826171875,
+                  409.890380859375
+                ]
+              ],
+              [
+                [
+                  474.650146484375,
+                  394.3038635253906
+                ],
+                [
+                  551.006591796875,
+                  425.9883117675781
+                ]
+              ],
+              [
+                [
+                  425.2958984375,
+                  380.4067077636719
+                ],
+                [
+                  523.31494140625,
+                  419.75341796875
+                ]
+              ],
+              [
+                [
+                  301.7472839355469,
+                  485.3377685546875
+                ],
+                [
+                  454.91571044921875,
+                  477.76239013671875
+                ]
+              ],
+              [
+                [
+                  657.8867797851562,
+                  293.3130187988281
+                ],
+                [
+                  650.46875,
+                  374.35137939453125
+                ]
+              ],
+              [
+                [
+                  463.0771179199219,
+                  284.963623046875
+                ],
+                [
+                  547.9022827148438,
+                  367.053466796875
+                ]
+              ],
+              [
+                [
+                  625.6256103515625,
+                  363.47808837890625
+                ],
+                [
+                  634.7098999023438,
+                  413.17230224609375
+                ]
+              ],
+              [
+                [
+                  423.8750305175781,
+                  371.819580078125
+                ],
+                [
+                  522.4991455078125,
+                  414.726318359375
+                ]
+              ],
+              [
+                [
+                  301.7472839355469,
+                  485.3377685546875
+                ],
+                [
+                  454.91571044921875,
+                  477.76239013671875
+                ]
+              ],
+              [
+                [
+                  463.0715637207031,
+                  279.7655334472656
+                ],
+                [
+                  545.064697265625,
+                  364.8709716796875
+                ]
+              ],
+              [
+                [
+                  428.43524169921875,
+                  248.89599609375
+                ],
+                [
+                  525.7044067382812,
+                  348.3174743652344
+                ]
+              ],
+              [
+                [
+                  810.62744140625,
+                  422.88555908203125
+                ],
+                [
+                  733.9750366210938,
+                  443.7278747558594
+                ]
+              ]
+            ],
+            "matcher": {
+              "SIFTFeatures": 7000,
+              "contrastThreshold": 0.006,
+              "edgeThreshold": 18,
+              "ratio": 0.82,
+              "uniformScaleRange": [
+                0.4,
+                1.16
+              ],
+              "consensusRadiusSource": 8
+            }
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              3,
+              1131,
+              121,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-lingshou-02/layers/hair_qian.png",
+          "sha256": "b08e7b8ed5ebf2cff9a320761450dea40db1bd1d7a37660c7743ae37b613045b",
+          "sourceSha256": "539733082910585545b612bfabbfae5608dadec233c9da21962fc910690c491c"
+        },
+        "hair_hou": {
+          "source": "girl-lingshou-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.42253336659533863,
+              0.0,
+              -80.40695191033939
+            ],
+            [
+              0.0,
+              0.42253336659533863,
+              -101.53065793666921
+            ]
+          ],
+          "rawSource": "girl-lingshou-02/sources/hair_hou-board.png",
+          "registration": {
+            "method": "Uniform shared-feature recovery against this NEW master on the complete source canvas; constrained scale/translation consensus, original-face registration follows. No hair shape edits.",
+            "rawLayerToRawMaster": [
+              [
+                0.8765972322081377,
+                0,
+                87.17889078173289
+              ],
+              [
+                0,
+                0.8765972322081377,
+                42.18663456572478
+              ]
+            ],
+            "goodMatches": 294,
+            "inliers": 103,
+            "medianResidualSource": 2.3775951530292336,
+            "pairs": [
+              [
+                [
+                  749.822509765625,
+                  242.02685546875
+                ],
+                [
+                  746.1344604492188,
+                  253.9357147216797
+                ]
+              ],
+              [
+                [
+                  910.3721923828125,
+                  498.1867980957031
+                ],
+                [
+                  883.6422119140625,
+                  481.789306640625
+                ]
+              ],
+              [
+                [
+                  905.2515258789062,
+                  382.2415771484375
+                ],
+                [
+                  879.6835327148438,
+                  381.5970153808594
+                ]
+              ],
+              [
+                [
+                  927.8667602539062,
+                  434.3100280761719
+                ],
+                [
+                  897.4435424804688,
+                  423.8118591308594
+                ]
+              ],
+              [
+                [
+                  883.1192626953125,
+                  334.3139343261719
+                ],
+                [
+                  863.8802490234375,
+                  333.1590881347656
+                ]
+              ],
+              [
+                [
+                  929.0994873046875,
+                  324.8103942871094
+                ],
+                [
+                  900.5555419921875,
+                  326.4218444824219
+                ]
+              ],
+              [
+                [
+                  910.3721923828125,
+                  498.1867980957031
+                ],
+                [
+                  883.6422119140625,
+                  481.789306640625
+                ]
+              ],
+              [
+                [
+                  722.0003662109375,
+                  265.0061950683594
+                ],
+                [
+                  722.461669921875,
+                  273.3043518066406
+                ]
+              ],
+              [
+                [
+                  757.9889526367188,
+                  300.6299743652344
+                ],
+                [
+                  753.6222534179688,
+                  304.4205322265625
+                ]
+              ],
+              [
+                [
+                  685.770751953125,
+                  249.43621826171875
+                ],
+                [
+                  691.9774780273438,
+                  259.2155456542969
+                ]
+              ],
+              [
+                [
+                  935.8585815429688,
+                  307.1692810058594
+                ],
+                [
+                  902.8226928710938,
+                  311.6938781738281
+                ]
+              ],
+              [
+                [
+                  834.6622314453125,
+                  375.7213134765625
+                ],
+                [
+                  819.017578125,
+                  371.41143798828125
+                ]
+              ],
+              [
+                [
+                  855.3677368164062,
+                  363.2109069824219
+                ],
+                [
+                  836.4819946289062,
+                  359.6082458496094
+                ]
+              ],
+              [
+                [
+                  779.4678344726562,
+                  257.2275695800781
+                ],
+                [
+                  773.1734619140625,
+                  266.7220458984375
+                ]
+              ],
+              [
+                [
+                  674.1834106445312,
+                  290.6839294433594
+                ],
+                [
+                  679.2835083007812,
+                  293.4803161621094
+                ]
+              ],
+              [
+                [
+                  818.95068359375,
+                  356.32476806640625
+                ],
+                [
+                  805.1510009765625,
+                  353.54620361328125
+                ]
+              ],
+              [
+                [
+                  892.5343017578125,
+                  360.7928771972656
+                ],
+                [
+                  866.1129150390625,
+                  358.1891784667969
+                ]
+              ],
+              [
+                [
+                  826.3151245117188,
+                  359.9300537109375
+                ],
+                [
+                  812.013916015625,
+                  357.1466064453125
+                ]
+              ],
+              [
+                [
+                  721.2421875,
+                  284.20458984375
+                ],
+                [
+                  721.6396484375,
+                  289.2092590332031
+                ]
+              ],
+              [
+                [
+                  795.3900756835938,
+                  250.10838317871094
+                ],
+                [
+                  786.028076171875,
+                  261.0928039550781
+                ]
+              ],
+              [
+                [
+                  742.57861328125,
+                  264.9380187988281
+                ],
+                [
+                  740.1284790039062,
+                  273.2102355957031
+                ]
+              ],
+              [
+                [
+                  783.7090454101562,
+                  248.9010467529297
+                ],
+                [
+                  778.9193725585938,
+                  258.707763671875
+                ]
+              ],
+              [
+                [
+                  805.9244384765625,
+                  255.89263916015625
+                ],
+                [
+                  791.6016845703125,
+                  267.56268310546875
+                ]
+              ],
+              [
+                [
+                  808.2716064453125,
+                  341.92578125
+                ],
+                [
+                  796.3225708007812,
+                  341.0495910644531
+                ]
+              ],
+              [
+                [
+                  844.9436645507812,
+                  391.28857421875
+                ],
+                [
+                  828.0126953125,
+                  386.1409606933594
+                ]
+              ],
+              [
+                [
+                  679.1798706054688,
+                  242.04177856445312
+                ],
+                [
+                  681.1272583007812,
+                  258.468505859375
+                ]
+              ],
+              [
+                [
+                  817.4224853515625,
+                  366.0592041015625
+                ],
+                [
+                  804.3712158203125,
+                  362.4885559082031
+                ]
+              ],
+              [
+                [
+                  788.0599975585938,
+                  308.3514404296875
+                ],
+                [
+                  776.5360717773438,
+                  308.0584716796875
+                ]
+              ],
+              [
+                [
+                  771.6888427734375,
+                  277.7628173828125
+                ],
+                [
+                  766.5576782226562,
+                  283.9976501464844
+                ]
+              ],
+              [
+                [
+                  910.0770874023438,
+                  344.29620361328125
+                ],
+                [
+                  883.3304443359375,
+                  344.04779052734375
+                ]
+              ],
+              [
+                [
+                  872.3927612304688,
+                  413.6007385253906
+                ],
+                [
+                  850.85107421875,
+                  405.9548645019531
+                ]
+              ],
+              [
+                [
+                  773.7714233398438,
+                  338.3403015136719
+                ],
+                [
+                  767.35693359375,
+                  337.6353454589844
+                ]
+              ],
+              [
+                [
+                  919.9523315429688,
+                  525.279052734375
+                ],
+                [
+                  891.103759765625,
+                  505.44769287109375
+                ]
+              ],
+              [
+                [
+                  894.1170654296875,
+                  473.7436218261719
+                ],
+                [
+                  870.098388671875,
+                  459.5447998046875
+                ]
+              ],
+              [
+                [
+                  902.6920166015625,
+                  485.0077209472656
+                ],
+                [
+                  876.6177978515625,
+                  469.9430236816406
+                ]
+              ],
+              [
+                [
+                  903.5521850585938,
+                  450.0282897949219
+                ],
+                [
+                  875.696533203125,
+                  437.5101013183594
+                ]
+              ],
+              [
+                [
+                  772.2001953125,
+                  270.0464782714844
+                ],
+                [
+                  765.0598754882812,
+                  278.7222900390625
+                ]
+              ],
+              [
+                [
+                  905.0082397460938,
+                  343.9046325683594
+                ],
+                [
+                  880.897705078125,
+                  341.8609619140625
+                ]
+              ],
+              [
+                [
+                  935.8585815429688,
+                  307.1692810058594
+                ],
+                [
+                  902.8226928710938,
+                  311.6938781738281
+                ]
+              ],
+              [
+                [
+                  930.9943237304688,
+                  390.2720031738281
+                ],
+                [
+                  899.3912963867188,
+                  386.4752197265625
+                ]
+              ],
+              [
+                [
+                  674.6337280273438,
+                  281.5641174316406
+                ],
+                [
+                  681.8519897460938,
+                  286.4811706542969
+                ]
+              ],
+              [
+                [
+                  930.3038330078125,
+                  517.2840576171875
+                ],
+                [
+                  901.2595825195312,
+                  500.5422058105469
+                ]
+              ],
+              [
+                [
+                  923.2138061523438,
+                  516.7862548828125
+                ],
+                [
+                  892.975341796875,
+                  497.17340087890625
+                ]
+              ],
+              [
+                [
+                  680.7777099609375,
+                  281.0182189941406
+                ],
+                [
+                  689.1754760742188,
+                  285.52655029296875
+                ]
+              ],
+              [
+                [
+                  887.4805297851562,
+                  342.0135803222656
+                ],
+                [
+                  863.863525390625,
+                  341.0776062011719
+                ]
+              ],
+              [
+                [
+                  828.9658203125,
+                  376.0972595214844
+                ],
+                [
+                  813.695556640625,
+                  371.14404296875
+                ]
+              ],
+              [
+                [
+                  894.0346069335938,
+                  460.5144348144531
+                ],
+                [
+                  869.3197021484375,
+                  447.6402282714844
+                ]
+              ],
+              [
+                [
+                  813.6342163085938,
+                  341.4794616699219
+                ],
+                [
+                  800.261962890625,
+                  339.9744873046875
+                ]
+              ],
+              [
+                [
+                  734.3402709960938,
+                  290.7856750488281
+                ],
+                [
+                  733.3116455078125,
+                  295.3399658203125
+                ]
+              ],
+              [
+                [
+                  690.0303344726562,
+                  298.18511962890625
+                ],
+                [
+                  695.8463745117188,
+                  300.62689208984375
+                ]
+              ],
+              [
+                [
+                  844.9898071289062,
+                  337.2559814453125
+                ],
+                [
+                  828.9741821289062,
+                  337.4759826660156
+                ]
+              ],
+              [
+                [
+                  823.4750366210938,
+                  363.4378967285156
+                ],
+                [
+                  809.3618774414062,
+                  360.3123779296875
+                ]
+              ],
+              [
+                [
+                  857.9713134765625,
+                  423.8935546875
+                ],
+                [
+                  838.125732421875,
+                  414.6175537109375
+                ]
+              ],
+              [
+                [
+                  694.0266723632812,
+                  250.58895874023438
+                ],
+                [
+                  698.1578979492188,
+                  261.154052734375
+                ]
+              ],
+              [
+                [
+                  769.138427734375,
+                  314.9501037597656
+                ],
+                [
+                  763.2205810546875,
+                  317.39434814453125
+                ]
+              ],
+              [
+                [
+                  717.9664916992188,
+                  286.9002990722656
+                ],
+                [
+                  717.558349609375,
+                  290.79034423828125
+                ]
+              ],
+              [
+                [
+                  883.604736328125,
+                  472.9848937988281
+                ],
+                [
+                  861.2110595703125,
+                  459.0647888183594
+                ]
+              ],
+              [
+                [
+                  650.4928588867188,
+                  296.8898010253906
+                ],
+                [
+                  660.35302734375,
+                  298.3923645019531
+                ]
+              ],
+              [
+                [
+                  887.199951171875,
+                  480.1745300292969
+                ],
+                [
+                  864.6452026367188,
+                  466.2395935058594
+                ]
+              ],
+              [
+                [
+                  919.5582275390625,
+                  312.5469055175781
+                ],
+                [
+                  890.99560546875,
+                  319.37103271484375
+                ]
+              ],
+              [
+                [
+                  847.4100341796875,
+                  442.3316955566406
+                ],
+                [
+                  829.8306274414062,
+                  432.25531005859375
+                ]
+              ],
+              [
+                [
+                  869.4678344726562,
+                  430.68218994140625
+                ],
+                [
+                  848.9890747070312,
+                  422.13665771484375
+                ]
+              ],
+              [
+                [
+                  788.268310546875,
+                  284.0068664550781
+                ],
+                [
+                  781.3728637695312,
+                  289.4513854980469
+                ]
+              ],
+              [
+                [
+                  928.1690063476562,
+                  309.0551452636719
+                ],
+                [
+                  899.0540161132812,
+                  313.8103332519531
+                ]
+              ],
+              [
+                [
+                  910.5447387695312,
+                  352.02935791015625
+                ],
+                [
+                  884.1078491210938,
+                  351.4078674316406
+                ]
+              ],
+              [
+                [
+                  887.9346923828125,
+                  463.22869873046875
+                ],
+                [
+                  864.859619140625,
+                  449.1054382324219
+                ]
+              ],
+              [
+                [
+                  862.2862548828125,
+                  446.54510498046875
+                ],
+                [
+                  841.1820068359375,
+                  432.05853271484375
+                ]
+              ],
+              [
+                [
+                  839.8746337890625,
+                  346.7010498046875
+                ],
+                [
+                  825.4032592773438,
+                  344.5038146972656
+                ]
+              ],
+              [
+                [
+                  923.2138061523438,
+                  516.7862548828125
+                ],
+                [
+                  892.975341796875,
+                  497.17340087890625
+                ]
+              ],
+              [
+                [
+                  922.4552612304688,
+                  535.4005126953125
+                ],
+                [
+                  893.4478759765625,
+                  515.3836669921875
+                ]
+              ],
+              [
+                [
+                  816.1249389648438,
+                  377.007080078125
+                ],
+                [
+                  802.5016479492188,
+                  371.6103515625
+                ]
+              ],
+              [
+                [
+                  769.0189208984375,
+                  331.1162109375
+                ],
+                [
+                  762.7098388671875,
+                  330.8525390625
+                ]
+              ],
+              [
+                [
+                  867.0247802734375,
+                  418.7691650390625
+                ],
+                [
+                  846.5460205078125,
+                  409.81488037109375
+                ]
+              ],
+              [
+                [
+                  780.1569213867188,
+                  290.97857666015625
+                ],
+                [
+                  773.42822265625,
+                  295.1690673828125
+                ]
+              ],
+              [
+                [
+                  909.409912109375,
+                  319.54034423828125
+                ],
+                [
+                  882.97412109375,
+                  323.16876220703125
+                ]
+              ],
+              [
+                [
+                  858.4949340820312,
+                  406.8988952636719
+                ],
+                [
+                  838.7115478515625,
+                  399.3548583984375
+                ]
+              ],
+              [
+                [
+                  805.583251953125,
+                  361.3635559082031
+                ],
+                [
+                  793.116943359375,
+                  356.88665771484375
+                ]
+              ],
+              [
+                [
+                  762.7294311523438,
+                  253.779541015625
+                ],
+                [
+                  758.4494018554688,
+                  263.8108825683594
+                ]
+              ],
+              [
+                [
+                  712.401123046875,
+                  223.9088134765625
+                ],
+                [
+                  716.6737670898438,
+                  236.4033660888672
+                ]
+              ],
+              [
+                [
+                  906.9584350585938,
+                  481.0462646484375
+                ],
+                [
+                  880.9183959960938,
+                  466.8729248046875
+                ]
+              ],
+              [
+                [
+                  956.3154296875,
+                  524.2015991210938
+                ],
+                [
+                  921.5619506835938,
+                  506.3875427246094
+                ]
+              ],
+              [
+                [
+                  819.4493408203125,
+                  375.9931640625
+                ],
+                [
+                  805.7052001953125,
+                  370.9693603515625
+                ]
+              ],
+              [
+                [
+                  761.6032104492188,
+                  250.87283325195312
+                ],
+                [
+                  757.552978515625,
+                  261.3398132324219
+                ]
+              ],
+              [
+                [
+                  929.4556274414062,
+                  312.0924072265625
+                ],
+                [
+                  902.0576782226562,
+                  316.04736328125
+                ]
+              ],
+              [
+                [
+                  787.4066772460938,
+                  273.54730224609375
+                ],
+                [
+                  778.6554565429688,
+                  282.10211181640625
+                ]
+              ],
+              [
+                [
+                  753.41162109375,
+                  263.7394104003906
+                ],
+                [
+                  748.927001953125,
+                  273.0604553222656
+                ]
+              ],
+              [
+                [
+                  872.821044921875,
+                  458.0242004394531
+                ],
+                [
+                  852.044921875,
+                  445.2472839355469
+                ]
+              ],
+              [
+                [
+                  894.0346069335938,
+                  460.5144348144531
+                ],
+                [
+                  869.3197021484375,
+                  447.6402282714844
+                ]
+              ],
+              [
+                [
+                  897.2251586914062,
+                  338.9152526855469
+                ],
+                [
+                  873.589111328125,
+                  338.50067138671875
+                ]
+              ],
+              [
+                [
+                  874.4391479492188,
+                  373.6080017089844
+                ],
+                [
+                  854.853759765625,
+                  373.3159484863281
+                ]
+              ],
+              [
+                [
+                  858.9107666015625,
+                  420.2400207519531
+                ],
+                [
+                  839.6845092773438,
+                  411.2357177734375
+                ]
+              ],
+              [
+                [
+                  764.5444946289062,
+                  260.88348388671875
+                ],
+                [
+                  758.3790283203125,
+                  269.72406005859375
+                ]
+              ],
+              [
+                [
+                  810.9152221679688,
+                  351.316162109375
+                ],
+                [
+                  797.94189453125,
+                  348.83062744140625
+                ]
+              ],
+              [
+                [
+                  899.6157836914062,
+                  479.69091796875
+                ],
+                [
+                  873.72607421875,
+                  465.3157958984375
+                ]
+              ],
+              [
+                [
+                  766.1533203125,
+                  255.6233673095703
+                ],
+                [
+                  762.9640502929688,
+                  264.5733947753906
+                ]
+              ],
+              [
+                [
+                  910.4352416992188,
+                  336.846435546875
+                ],
+                [
+                  884.6017456054688,
+                  335.35791015625
+                ]
+              ],
+              [
+                [
+                  676.8267211914062,
+                  321.7930908203125
+                ],
+                [
+                  681.9077758789062,
+                  316.9446105957031
+                ]
+              ],
+              [
+                [
+                  883.604736328125,
+                  472.9848937988281
+                ],
+                [
+                  861.2110595703125,
+                  459.0647888183594
+                ]
+              ],
+              [
+                [
+                  810.462646484375,
+                  364.6814880371094
+                ],
+                [
+                  797.0523071289062,
+                  360.842041015625
+                ]
+              ],
+              [
+                [
+                  852.807861328125,
+                  478.95855712890625
+                ],
+                [
+                  834.5548706054688,
+                  462.61492919921875
+                ]
+              ],
+              [
+                [
+                  663.1952514648438,
+                  309.1329650878906
+                ],
+                [
+                  664.375244140625,
+                  309.0172424316406
+                ]
+              ],
+              [
+                [
+                  938.0553588867188,
+                  527.2713012695312
+                ],
+                [
+                  905.3911743164062,
+                  506.77423095703125
+                ]
+              ],
+              [
+                [
+                  644.4915771484375,
+                  291.84796142578125
+                ],
+                [
+                  656.0393676757812,
+                  293.6932373046875
+                ]
+              ]
+            ],
+            "matcher": {
+              "SIFTFeatures": 7000,
+              "contrastThreshold": 0.006,
+              "edgeThreshold": 18,
+              "ratio": 0.82,
+              "uniformScaleRange": [
+                0.4,
+                1.16
+              ],
+              "consensusRadiusSource": 8
+            }
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 13,
+          "runtime": "girl-lingshou-02/layers/hair_hou.png",
+          "sha256": "0de44c9d68ee5b65e51787ae41fddcd73b0cc497991fb8605d87d0ccab3156a6",
+          "sourceSha256": "33f8792ed03ac65e6aca95cb9ce2be9da8f1756148ecb6f8c8b996e2ba2745cf"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "girl-qingyin-02",
+      "gender": "girl",
+      "name": "听澜",
+      "sect": "清音宫",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Dark cool brown softly parted long hair in two gently falling broad panels, airy high root arches and two narrow tapered temple ends. Mostly open brows, no deep S-curl at the cheek, no huge swept modern bang. Quiet simple line divisions and full soft crown.",
+      "rear": "One elegant HIGH double-petal folded knot at the rear, small and softly rounded, one very thin pale-silver pin and two short pearl ribbon ends; long fine rear fall stays behind the shoulders. No low broad chignon or jade flower braid.",
+      "cloth": "Moon-white and pale water-blue ceremonial hanfu with a low open inner V, a thin translucent-looking blue shoulder stole resting LOW along the shoulders and narrow cool-gray binding. One restrained pale-silver clasp and two sparse curved string-like stitches. No choker, high ruff, music-note symbols or instrument.",
+      "neck": {
+        "centerSkinBelowChin": 85,
+        "skinWidth": {
+          "280": 69,
+          "290": 71,
+          "300": 78
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "girl-qingyin-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.3930092363962615,
+              0.0,
+              -66.10584316533837
+            ],
+            [
+              0.0,
+              0.3930092363962615,
+              -0.4650850492991623
+            ]
+          ],
+          "rawSource": "girl-qingyin-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 84,
+            "inliers": 47,
+            "scale": 0.8184419764878029,
+            "offset720": [
+              65.83044842500027,
+              196.91063423012534
+            ],
+            "medianResidual720": 1.627516302470111,
+            "maxResidual720": 5.511416074580748,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 7354,
+          "runtime": "girl-qingyin-02/layers/cloth.png",
+          "sha256": "69db292a595ef6ce54a032b3eaebbd82d4bf3d8dafbd5efe788d24f772adb8fe",
+          "sourceSha256": "2f0316268cfb68cea71e9f3e0d1d02c86f066bc312f07399ae0f13f5ec4d7d9a"
+        },
+        "hair_qian": {
+          "source": "girl-qingyin-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.31204243838374146,
+              0.0,
+              -16.857397403804804
+            ],
+            [
+              0.0,
+              0.31204243838374146,
+              -64.88179235798711
+            ]
+          ],
+          "rawSource": "girl-qingyin-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 91,
+            "inliers": 30,
+            "scale": 0.6497641127557781,
+            "offset720": [
+              123.60771047952541,
+              28.019178680790787
+            ],
+            "medianResidual720": 2.7026241911298845,
+            "maxResidual720": 4.564357949491468,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1133,
+              4,
+              1251,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1133,
+              1132,
+              1251,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "girl-qingyin-02/layers/hair_qian.png",
+          "sha256": "9215cbd4db9eb30e6c74521a36b35646808332b8434a09bf5588483461f12388",
+          "sourceSha256": "845943d438b71dde8c9baebd3dc960e6f4716cbf41de0d0ea2186611886322c6"
+        },
+        "hair_hou": {
+          "source": "girl-qingyin-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.41245481454379584,
+              0.0,
+              -83.28848978190672
+            ],
+            [
+              0.0,
+              0.41245481454379584,
+              -97.08816655587898
+            ]
+          ],
+          "rawSource": "girl-qingyin-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 62,
+            "inliers": 14,
+            "scale": 0.8587927100805575,
+            "offset720": [
+              41.38140315514431,
+              14.314752697280582
+            ],
+            "medianResidual720": 1.0669202399125064,
+            "maxResidual720": 2.3152521474223806,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              123
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 6,
+          "runtime": "girl-qingyin-02/layers/hair_hou.png",
+          "sha256": "78d77043ba0cf250282c4185d4078884a7739cdc2f095c119bf1814f79344a8d",
+          "sourceSha256": "10645d5145cb3162fa08b19911c1e032f2c42bd8cdeb83544c794a99e1462cee"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/girl/girl_face.png",
+        "sha256": "9903aa7ba71ca6828dca022aea3a5ede092c2c3e6e31964f40a1bc576f7efe1b",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-taixuan-02",
+      "gender": "boy",
+      "name": "青霄",
+      "sect": "太玄剑宗",
+      "eye": 4,
+      "mouth": 1,
+      "front": "Traditional long hair softly swept BACK off a fully OPEN forehead in three large root-lift arches, no descending central M forelocks. Full raised dark ash-black main crown with one long quiet viewer-left temple lock and a shorter right wisp; no modern cropped fringe or radiating spikes.",
+      "rear": "A compact high gathered long ponytail held by a modest flat dark-iron rectangular hair clasp, loosely curved rather than a slick tight tie; long tail divides into two broad flowing ends behind the viewer-left shoulder. No braid and no elaborate jeweled crown.",
+      "cloth": "Frost-gray crossed training robe with an ivory relaxed low inner V; a SINGLE soft navy half-shoulder drape over viewer-right with narrow silver edge and one flat dark clasp. Mostly gray cloth body, restrained navy asymmetry. No metal shoulder armor, scarf, high neck or ornamental chest plate.",
+      "neck": {
+        "centerSkinBelowChin": 56,
+        "skinWidth": {
+          "300": 74,
+          "310": 63,
+          "320": 50
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-taixuan-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4264056211142553,
+              0.0,
+              -90.292549064117
+            ],
+            [
+              0.0,
+              0.4264056211142553,
+              -79.25607307011296
+            ]
+          ],
+          "rawSource": "boy-taixuan-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 105,
+            "inliers": 55,
+            "scale": 0.873647820111824,
+            "offset720": [
+              40.09314540331971,
+              60.74850380931659
+            ],
+            "medianResidual720": 2.0035758297049577,
+            "maxResidual720": 4.523508059629279,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1249,
+              123
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1131,
+              1132,
+              1249,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 3825,
+          "runtime": "boy-taixuan-02/layers/cloth.png",
+          "sha256": "566d09aed56b316c970acc9611b0ae31b4d84a080f2690ebfff21234dac3cac1",
+          "sourceSha256": "9571553547c0c618659384152c631e01752652553b810a6db0e87c6d73c79ef1"
+        },
+        "hair_qian": {
+          "source": "boy-taixuan-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.31392536742033056,
+              0.0,
+              -31.189618904622
+            ],
+            [
+              0.0,
+              0.31392536742033056,
+              -32.232270090307175
+            ]
+          ],
+          "rawSource": "boy-taixuan-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 86,
+            "inliers": 17,
+            "scale": 0.6431182084398644,
+            "offset720": [
+              100.65925878511507,
+              97.45909407772038
+            ],
+            "medianResidual720": 2.2558841000275374,
+            "maxResidual720": 4.6845158242869624,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              123
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-taixuan-02/layers/hair_qian.png",
+          "sha256": "44c1338d01f4546a50a771389d733d87a9740804243f1cc2647f545ec9ade82b",
+          "sourceSha256": "e2d42cbb775dded3affa4fbde79598399c55a7fdc7ab71fdbbe1fb1cde5b1029"
+        },
+        "hair_hou": {
+          "source": "boy-taixuan-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.48661459389062345,
+              0.0,
+              -125.33747675631189
+            ],
+            [
+              0.0,
+              0.48661459389062345,
+              -125.40563731134313
+            ]
+          ],
+          "rawSource": "boy-taixuan-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 97,
+            "inliers": 43,
+            "scale": 0.9971790129556627,
+            "offset720": [
+              0.9562192203860482,
+              -0.2190720322355779
+            ],
+            "medianResidual720": 0.8815611701061328,
+            "maxResidual720": 4.012012168595635,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-taixuan-02/layers/hair_hou.png",
+          "sha256": "e2002138e9cf2f123b8888a5c1338c0697758a0d57abd378009e0fb461923a82",
+          "sourceSha256": "b3c47d09d8c81f960e497ad15f7d64f0b699cfcaea4c590d9d0c8fc1515df597"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-baicao-02",
+      "gender": "boy",
+      "name": "问药",
+      "sect": "百草谷",
+      "eye": 2,
+      "mouth": 1,
+      "front": "Long soft dark brown hair in a relaxed nearly center part, broad lofty upper crown waves and two slender long falling temple locks. Open brows and normal forehead height. Main hair lifts well away from scalp but falls gently, no short curly haircut or dense tiny coils.",
+      "rear": "A loose LOW looped ponytail at the nape with a simple bamboo pin and broad faded willow cloth tie; straight-to-gently-wavy long back tail kept behind shoulders. No top bun, tiny braids or long hair in front of the collar.",
+      "cloth": "Tea-tan physician cross robe with a moss/sage sleeveless ancient outer vest, pale unbleached low inner V collar and warm brown soft binding. One small wood ring fastening at the shoulder, quiet broad folds and one tiny herb stitch. No scarf, tools or bag held; neck stays exposed.",
+      "neck": {
+        "centerSkinBelowChin": 63,
+        "skinWidth": {
+          "300": 82,
+          "310": 70,
+          "320": 58
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-baicao-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4705405058438674,
+              0.0,
+              -116.47950759656607
+            ],
+            [
+              0.0,
+              0.4705405058438674,
+              -122.90309545275167
+            ]
+          ],
+          "rawSource": "boy-baicao-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 59,
+            "inliers": 20,
+            "scale": 0.9841361658497771,
+            "offset720": [
+              2.4578128926419183,
+              25.957872428890127
+            ],
+            "medianResidual720": 2.023967910081361,
+            "maxResidual720": 3.6944066494419667,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              121,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1131,
+              121,
+              1249
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 6773,
+          "runtime": "boy-baicao-02/layers/cloth.png",
+          "sha256": "2fa4463146d5a58692c991c8c28f8c163a6e0e03773989b1e48fdd487009263a",
+          "sourceSha256": "6622ecc802bd3e74b4ca5524edf8db8c326fe9ee5fd657b9b6dca9daa3a13685"
+        },
+        "hair_qian": {
+          "source": "boy-baicao-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.30637776307722997,
+              0.0,
+              -18.79396588172584
+            ],
+            [
+              0.0,
+              0.30637776307722997,
+              -9.691544848941462
+            ]
+          ],
+          "rawSource": "boy-baicao-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 89,
+            "inliers": 32,
+            "scale": 0.640344813924909,
+            "offset720": [
+              115.79351961329377,
+              170.6446790750481
+            ],
+            "medianResidual720": 2.066464714684889,
+            "maxResidual720": 5.44298515777598,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1249,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1131,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-baicao-02/layers/hair_qian.png",
+          "sha256": "6a1059f152a14d7a10cecbdbbaed516d8bf3b73ec18b29e656d2f39b1e702096",
+          "sourceSha256": "27a8a6467a2480f72b33313113d2790e9f2de6e5cd922522c0a82a1eca444e24"
+        },
+        "hair_hou": {
+          "source": "boy-baicao-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4783647715798721,
+              0.0,
+              -119.74842269429233
+            ],
+            [
+              0.0,
+              0.4783647715798721,
+              -138.0084954207665
+            ]
+          ],
+          "rawSource": "boy-baicao-02/sources/hair_hou-board.png",
+          "registration": {
+            "method": "Marker placement fallback; visual review required.",
+            "reason": "Degenerate/out-of-range registration scale",
+            "rejectedCandidate": null
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              4,
+              1131,
+              122,
+              1249
+            ],
+            [
+              1131,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 1,
+          "runtime": "boy-baicao-02/layers/hair_hou.png",
+          "sha256": "03722e179860138fcb8e7315043465df9e76cbcca30fcb069fdcaba0fb22085c",
+          "sourceSha256": "a845ea154f253b03ec7ef3bab3b5e7b57008b6299df6b3cc44255b3e4ac45385"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-tiangong-02",
+      "gender": "boy",
+      "name": "砺青",
+      "sect": "天工阁",
+      "eye": 1,
+      "mouth": 1,
+      "front": "Traditional full-length black hair with a deep VIEWER-LEFT part and one long soft broad arched curtain flowing to VIEWER-RIGHT; opposite forehead open. Lofty raised main crown, complete slim ear-side roots and tapered temple wisps; no squared short fringe, central M pair or modern shag.",
+      "rear": "A small rectangular FOLDED rear knot secured with a flat matte copper bar, long straight rear hair softly gathered into two broad lower sections behind the shoulders. Quiet practical old-style knot, not a spiky topknot or long face-side braid.",
+      "cloth": "Smoke-gray low shoulder mantle over a muted bronze-green cross robe, ivory relaxed low inner V and one flat dark-brown leather patch at the outer shoulder. Sparse straight geometric seams and tiny matte copper fastening only; no neck guard, high collar, zipper or gears.",
+      "neck": {
+        "seedMissing": true
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-tiangong-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.45862146145815175,
+              0.0,
+              -108.47279401997493
+            ],
+            [
+              0.0,
+              0.45862146145815175,
+              -86.72414216844402
+            ]
+          ],
+          "rawSource": "boy-tiangong-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 122,
+            "inliers": 78,
+            "scale": 0.9473140260510193,
+            "offset720": [
+              17.051605209735143,
+              60.72973157832841
+            ],
+            "medianResidual720": 1.545326867391555,
+            "maxResidual720": 4.668784979731883,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              6,
+              123,
+              123
+            ],
+            [
+              1131,
+              6,
+              1249,
+              123
+            ],
+            [
+              5,
+              1131,
+              123,
+              1249
+            ],
+            [
+              1131,
+              1131,
+              1249,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 5793,
+          "runtime": "boy-tiangong-02/layers/cloth.png",
+          "sha256": "95399fdd3419050bcd0ce5943f2c996ee0fca42af2c94128ce773da4a92246d9",
+          "sourceSha256": "021f64acef7ecb47890bdf15c0bfb292295b37d7593a8d4875329c526e6f42f2"
+        },
+        "hair_qian": {
+          "source": "boy-tiangong-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.2760665682831594,
+              0.0,
+              -1.4275730482195854
+            ],
+            [
+              0.0,
+              0.2760665682831594,
+              -25.123990109551812
+            ]
+          ],
+          "rawSource": "boy-tiangong-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 90,
+            "inliers": 22,
+            "scale": 0.5671858221650464,
+            "offset720": [
+              139.1542587052169,
+              91.7563768300495
+            ],
+            "medianResidual720": 1.5004105087790136,
+            "maxResidual720": 4.240496626846319,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              10,
+              5,
+              127,
+              122
+            ],
+            [
+              1127,
+              5,
+              1244,
+              122
+            ],
+            [
+              10,
+              1128,
+              127,
+              1246
+            ],
+            [
+              1126,
+              1128,
+              1244,
+              1245
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-tiangong-02/layers/hair_qian.png",
+          "sha256": "d0a37620eb720243801e926992d02b68ed511d7e32a7f0727c17cb525ae6b6ae",
+          "sourceSha256": "bc0a3aedebb5dbe3c9061b8e360c710a375949e86089adc7930ed34a5ce8766e"
+        },
+        "hair_hou": {
+          "source": "boy-tiangong-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4835706497756536,
+              0.0,
+              -123.20163390397764
+            ],
+            [
+              0.0,
+              0.4835706497756536,
+              -123.52715539940682
+            ]
+          ],
+          "rawSource": "boy-tiangong-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 128,
+            "inliers": 78,
+            "scale": 0.9992149873432619,
+            "offset720": [
+              0.1326232574076877,
+              -0.21000486631498902
+            ],
+            "medianResidual720": 0.7153075027005347,
+            "maxResidual720": 4.806534431459677,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              5,
+              122,
+              123
+            ],
+            [
+              1132,
+              5,
+              1249,
+              123
+            ],
+            [
+              4,
+              1131,
+              122,
+              1248
+            ],
+            [
+              1132,
+              1130,
+              1250,
+              1248
+            ]
+          ],
+          "skinLikeNativePixels": 52,
+          "runtime": "boy-tiangong-02/layers/hair_hou.png",
+          "sha256": "f627108d8c4182d7e28505a2d895c4db7c582686d0df6cc47bfb43c9b803e95d",
+          "sourceSha256": "2203b69873858f177ebee956a02f542e5338269106e34b9a4d8ebe12ec406735"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-lingshou-02",
+      "gender": "boy",
+      "name": "松野",
+      "sect": "灵兽山",
+      "eye": 5,
+      "mouth": 1,
+      "front": "Long dark charcoal-brown hair with a slightly off-center OPEN forehead, two thin curved long temple wisps and a substantial buoyant main crown of three or four broad soft lifted waves. Match the successful tall crown proportions of a classic cultivator, no modern layered short side-fan or radiating leaf spikes.",
+      "rear": "A loose LOW half-tied long ponytail behind the occiput, bound by rough moss cloth rope with two short cord ends and one modest curved wood clasp. The long tail falls behind the shoulders, unbraided. No high round knot, horizontal top pin, three short tails or shoulder-front braid.",
+      "cloth": "Deep forest/moss-green travel cross robe with camel-tan low turned lining, an ivory open low inner V and a soft brown SINGLE shoulder leather panel with simple lacing near its OUTER edge. No fur collar, animal skulls, chest harness or throat covering. Broad quiet folds and one small leaf-scale stitch.",
+      "neck": {
+        "centerSkinBelowChin": 63,
+        "skinWidth": {
+          "300": 78,
+          "310": 68,
+          "320": 56
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-lingshou-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.34551995015999215,
+              0.0,
+              -37.99387799615021
+            ],
+            [
+              0.0,
+              0.34551995015999215,
+              5.117006365480108
+            ]
+          ],
+          "rawSource": "boy-lingshou-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 68,
+            "inliers": 15,
+            "scale": 0.7144841485792662,
+            "offset720": [
+              100.22737853579895,
+              186.67376124985398
+            ],
+            "medianResidual720": 1.4112845801934302,
+            "maxResidual720": 3.545877985432686,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              122,
+              122
+            ],
+            [
+              1131,
+              4,
+              1249,
+              122
+            ],
+            [
+              5,
+              1128,
+              123,
+              1246
+            ],
+            [
+              1131,
+              1128,
+              1249,
+              1246
+            ]
+          ],
+          "skinLikeNativePixels": 7004,
+          "runtime": "boy-lingshou-02/layers/cloth.png",
+          "sha256": "0445b072e3c78fb61345dd0044d1fc2802a650a582fbe97458f8c1d0571ab78d",
+          "sourceSha256": "f38346d5e21f19add9f4e5ca1143f86b375c153019f173b7c6f36709d6e7c6a3"
+        },
+        "hair_qian": {
+          "source": "boy-lingshou-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.28467163457159084,
+              0.0,
+              -0.75107921898244
+            ],
+            [
+              0.0,
+              0.28467163457159084,
+              -31.722560146790556
+            ]
+          ],
+          "rawSource": "boy-lingshou-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 87,
+            "inliers": 21,
+            "scale": 0.5889309675494941,
+            "offset720": [
+              143.42655282890362,
+              82.88383576073623
+            ],
+            "medianResidual720": 1.9294384735284515,
+            "maxResidual720": 4.419700151120241,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              121,
+              121
+            ],
+            [
+              1131,
+              4,
+              1248,
+              121
+            ],
+            [
+              4,
+              1128,
+              122,
+              1246
+            ],
+            [
+              1131,
+              1128,
+              1249,
+              1246
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-lingshou-02/layers/hair_qian.png",
+          "sha256": "5cab5322d37a9f7199807a4bc25e427662db2f45963ada3969d1900c49884522",
+          "sourceSha256": "73a9c597857713453855ccd417da179c8ced4ca62280895dac9b4eb6fe4c85af"
+        },
+        "hair_hou": {
+          "source": "boy-lingshou-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4099493438942837,
+              0.0,
+              -77.22524733854603
+            ],
+            [
+              0.0,
+              0.4099493438942837,
+              -100.15893303263664
+            ]
+          ],
+          "rawSource": "boy-lingshou-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 59,
+            "inliers": 21,
+            "scale": 0.847341241402723,
+            "offset720": [
+              54.697829101684796,
+              9.93701236277361
+            ],
+            "medianResidual720": 1.937347136760801,
+            "maxResidual720": 3.530550781840709,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              5,
+              5,
+              123,
+              122
+            ],
+            [
+              1131,
+              5,
+              1248,
+              122
+            ],
+            [
+              5,
+              1128,
+              123,
+              1246
+            ],
+            [
+              1131,
+              1128,
+              1248,
+              1246
+            ]
+          ],
+          "skinLikeNativePixels": 1,
+          "runtime": "boy-lingshou-02/layers/hair_hou.png",
+          "sha256": "c284eb3b6b86d74721232d7c11cc62d3ff005f8b2d9adc022f5fe36f919bbcc6",
+          "sourceSha256": "9853ab8d0b21e7217cd0386078c74dc2df1796390136febb4326fcb00bd27fab"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "id": "boy-qingyin-02",
+      "gender": "boy",
+      "name": "寒汀",
+      "sect": "清音宫",
+      "eye": 3,
+      "mouth": 1,
+      "front": "Long blue-black hair in a soft nearly symmetric center part, two long rounded forehead-side arches feeding slender temple locks, open central forehead and full elevated upper crown. Calm broad masses rather than the old deep one-sided S-sweep, no short fringe or slick flat shell.",
+      "rear": "A compact half-up folded tie held by a single small flat pale-jade rectangle and a blue-gray cloth cord, with two wide long straight posterior falls. Modest ancient scholar styling, no cloud-shaped jeweled clasp or elaborate headdress.",
+      "cloth": "Dark crow-blue scholar robe with broad moon-white overlapping lapels, muted pale-teal outer shoulder binding and a soft gray-blue thin shoulder sash sitting well below the neck. Ivory low inner V and tiny silver straight stitching near the outer shoulders only. No high scarf, instrument, lettered motifs or neck jewelry.",
+      "neck": {
+        "centerSkinBelowChin": 60,
+        "skinWidth": {
+          "300": 79,
+          "310": 71,
+          "320": 57
+        }
+      },
+      "parts": {
+        "cloth": {
+          "source": "boy-qingyin-02/sources-clean/cloth.png",
+          "sourceToNativeMatrix": [
+            [
+              0.40311578875603027,
+              0.0,
+              -73.7481320708381
+            ],
+            [
+              0.0,
+              0.40311578875603027,
+              -67.73170862742752
+            ]
+          ],
+          "rawSource": "boy-qingyin-02/sources/cloth-board.png",
+          "registration": {
+            "goodMatches": 51,
+            "inliers": 20,
+            "scale": 0.8450485326772177,
+            "offset720": [
+              53.90945221812261,
+              103.49645617543895
+            ],
+            "medianResidual720": 1.8689744811803624,
+            "maxResidual720": 6.745777603019331,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 3652,
+          "runtime": "boy-qingyin-02/layers/cloth.png",
+          "sha256": "be3c954a87b762835d14ac29cb5d4415b07803584a69056330e3dc217f0ebb5e",
+          "sourceSha256": "7686eb7f8703a875aa735a61b75360c0df7871b95e6b4f41b3f793dd6721ecf2"
+        },
+        "hair_qian": {
+          "source": "boy-qingyin-02/sources-clean/hair_qian.png",
+          "sourceToNativeMatrix": [
+            [
+              0.27781596221846083,
+              0.0,
+              1.4180786547086228
+            ],
+            [
+              0.0,
+              0.27781596221846083,
+              -40.45359512756784
+            ]
+          ],
+          "rawSource": "boy-qingyin-02/sources/hair_qian-board.png",
+          "registration": {
+            "goodMatches": 91,
+            "inliers": 27,
+            "scale": 0.5823529836215053,
+            "offset720": [
+              141.55085184005162,
+              95.17711231027693
+            ],
+            "medianResidual720": 2.0277816987440196,
+            "maxResidual720": 6.233449037651431,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              4,
+              4,
+              122,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1131,
+              1250,
+              1249
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-qingyin-02/layers/hair_qian.png",
+          "sha256": "fb4deaebd0ed02bd7e6dea12d738e4d43657906dc9f78a5a3f5ec5bcc822f676",
+          "sourceSha256": "d7e15b36e74e9e216ea809208f71f63ddc9d6151f745f675a3a0839f9b242e1d"
+        },
+        "hair_hou": {
+          "source": "boy-qingyin-02/sources-clean/hair_hou.png",
+          "sourceToNativeMatrix": [
+            [
+              0.4747633528063219,
+              0.0,
+              -117.81105644621772
+            ],
+            [
+              0.0,
+              0.4747633528063219,
+              -137.25308799601348
+            ]
+          ],
+          "rawSource": "boy-qingyin-02/sources/hair_hou-board.png",
+          "registration": {
+            "goodMatches": 95,
+            "inliers": 41,
+            "scale": 0.9954474226805664,
+            "offset720": [
+              1.4240613667876434,
+              0.21280877297527453
+            ],
+            "medianResidual720": 0.49180082501789846,
+            "maxResidual720": 3.703077044924766,
+            "method": "Uniform visible features against this NEW complete master, followed by original-face registration."
+          },
+          "technicalMarkerRemovalSourceBoxes": [
+            [
+              3,
+              4,
+              121,
+              122
+            ],
+            [
+              1132,
+              4,
+              1250,
+              122
+            ],
+            [
+              4,
+              1132,
+              122,
+              1250
+            ],
+            [
+              1132,
+              1132,
+              1250,
+              1250
+            ]
+          ],
+          "skinLikeNativePixels": 0,
+          "runtime": "boy-qingyin-02/layers/hair_hou.png",
+          "sha256": "59d353af460259016c2cdbe2b24fcc2d909b3252a95e47d796a53b1ee4832582",
+          "sourceSha256": "31d1c63e882ea60a74d5d80873233f060a464ab1fa2c342a25901d8fdcabfc12"
+        }
+      },
+      "originalFace": {
+        "path": "NIE/boy/girl_face.png",
+        "sha256": "03454d2acdc4be949f4f9ec38fd08ceb8c9042d443607162cfe50b9ccc7dbbac",
+        "position": [
+          0,
+          0
+        ],
+        "scale": 1
+      }
+    }
+  ]
+}

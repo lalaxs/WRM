@@ -13,7 +13,7 @@
   var DW = 420, DH = 820;
 
   const canvas = document.getElementById('game');
-  const ctx = canvas.getContext('2d');
+  let ctx = null;
   const view = { w: 0, h: 0, dpr: 1, safeTop: 0,
                  scale: 1, offsetX: 0, offsetY: 0, logicalH: DH };
 
@@ -29,9 +29,19 @@
     return v;
   }
 
-  // 画布铺满真实屏（物理像素 = 屏宽 × dpr）
+  // CSS 绘制全屏背景。主画布只接触摸，直到调用方实际需要全屏绘图。
+  canvas.width = canvas.height = 1;
+  function sizeDrawingSurface() {
+    canvas.width = Math.max(1, Math.round(view.w * view.dpr));
+    canvas.height = Math.max(1, Math.round(view.h * view.dpr));
+    ctx.setTransform(view.dpr, 0, 0, view.dpr, 0, 0);
+  }
+  function ensureDrawingSurface() {
+    if (ctx) return;
+    ctx = canvas.getContext('2d');
+    sizeDrawingSurface();
+  }
   // 宽度填满：scale = 屏宽/DW、offsetX=0，横向撑满、无左右留白；纵向占满（logicalH 随屏高动态）
-  // 背景由 render() step① 用真实屏尺寸全屏铺满
   function resize() {
     var dpr = window.devicePixelRatio || 1;
     var w = window.innerWidth;
@@ -39,9 +49,7 @@
     view.w = w; view.h = h; view.dpr = dpr;
     view.safeTop = readSafeInset();
 
-    // Canvas 物理像素 = CSS像素 × DPR（全屏铺满）
-    canvas.width = Math.max(1, Math.round(w * dpr));
-    canvas.height = Math.max(1, Math.round(h * dpr));
+    if (ctx) sizeDrawingSurface();
     canvas.style.width = w + 'px';
     canvas.style.height = h + 'px';
 
@@ -52,8 +60,6 @@
     view.offsetY = 0;
     view.logicalH = Math.max(DH, h / view.scale);
 
-    // 默认变换：纯 DPR（用于全屏背景绘制等）
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
   resize();
   window.addEventListener('resize', resize);
@@ -91,8 +97,8 @@
 
   // ── 对外接口 ──
   window.Platform = {
-    get canvas() { return canvas; },
-    get ctx() { return ctx; },
+    get canvas() { ensureDrawingSurface(); return canvas; },
+    get ctx() { ensureDrawingSurface(); return ctx; },
     get view() { return view; },
 
     // 主屏画布由 index.html 的 <canvas id="game"> 提供；
@@ -106,6 +112,10 @@
     onTouchEnd:   f => handlers.end.push(f),
 
     request(url, opt) { return fetch(url, opt).then(r => r.json()); },
+
+    jsonTextStorage: true,
+    readSaveText(key) { return localStorage.getItem(key); },
+    writeSaveText(key, text) { localStorage.setItem(key, text); },
 
     // 本地存档（后续可换云存档）：自动 JSON 序列化
     save(key, value) {

@@ -1139,7 +1139,7 @@
     }
   }
 
-  function renderBattleScreen(host, active, loadouts) {
+  function renderBattleScreen(host, active) {
     let battle = Ui.contentState.refs.battle;
     if (!battle || !battle.built || battle.actionKey !== active.actionKey ||
         battle.layout !== (active.layout || 'scalar')) {
@@ -1151,7 +1151,7 @@
       updateTeamBattleScreen(battle, active);
       return;
     }
-    updateBattleScreen(battle, active, loadouts);
+    updateBattleScreen(battle, active, Ui.safeQuery('combatLoadouts', undefined, null));
   }
 
   function renderPendingLoot(host, pending) {
@@ -1761,11 +1761,12 @@
     ]);
   }
 
-  function openRegionDetailModal(region, view) {
+  function openRegionDetailModal(region, view, preferredEnemyId) {
     if (!region || !region.id) return;
     Ui.combatUiState.selectedRegionId = region.id;
     const enemies = Array.isArray(region.enemies) ? region.enemies : [];
-    Ui.combatUiState.selectedEnemyId = enemies[0] ? enemies[0].id : null;
+    const selected = enemies.find(enemy => enemy.id === preferredEnemyId) || enemies[0];
+    Ui.combatUiState.selectedEnemyId = selected ? selected.id : null;
     Ui.closeDungeonDetailModal();
     closeEnemyDetailModal();
     const m = Ui.modals.regionDetail;
@@ -2043,7 +2044,7 @@
     });
   }
 
-  function combatListSignature(view, canonical, loadouts) {
+  function combatListSignature(view) {
     const parts = [
       Ui.combatUiState.tab,
       Ui.combatUiState.selectedRegionId || '',
@@ -2054,15 +2055,13 @@
       const injury = src && src.injury;
       parts.push(
         injury
-          ? ((injury.active || injury.recovering) ? 1 : 0) +
-            ':' + (injury.itemId || '') +
-            ':' + (injury.canTreat ? 1 : 0)
+          ? injury.id + ':' + (injury.treatment && injury.treatment.owned || 0)
           : '0'
       );
     }
     function pushLoot(src) {
       const loot = src && src.pendingLoot;
-      parts.push(loot && loot.waiting ? ('1:' + (loot.count || 0)) : '0');
+      parts.push(loot ? loot.id + ':' + loot.requiredFreeSlots + ':' + loot.canClaim : '0');
     }
     function pushRegions(src) {
       const regions = src && src.regions;
@@ -2095,32 +2094,18 @@
       }
     }
     pushInjury(view);
-    pushInjury(canonical);
     pushLoot(view);
-    pushLoot(canonical);
     if (Ui.combatUiState.tab === 'dungeons') pushDungeons(view);
     else pushRegions(view);
-    if (canonical && canonical !== view) pushRegions(canonical);
-    const plans = loadouts && loadouts.plans;
-    if (Array.isArray(plans)) {
-      parts.push(
-        'L' + (loadouts.activeId || '') + ':' + plans.length
-      );
-      for (let i = 0; i < plans.length; i++) {
-        const plan = plans[i];
-        parts.push((plan.id || '') + ':' + (plan.name || ''));
-      }
-    } else {
-      parts.push('L0');
-    }
     return parts.join('|');
   }
 
-  function refreshInjuryCountdown(host, view, canonical) {
-    const injury = (view && view.injury) || (canonical && canonical.injury);
+  function refreshInjuryCountdown(host, view) {
+    const injury = view && view.injury;
     if (!injury || !host || typeof host.querySelector !== 'function') return;
     const node = host.querySelector('.injury-card .injury-time');
-    if (node) node.textContent = '恢复剩余：' + Ui.fmtDur(injury.remainingSeconds);
+    const text = '恢复剩余：' + Ui.fmtDur(injury.remainingSeconds);
+    if (node && node.textContent !== text) node.textContent = text;
   }
 
   function renderCombatView() {
@@ -2141,21 +2126,27 @@
       { tab: Ui.combatUiState.tab },
       null
     );
-    const loadouts = Ui.safeQuery('combatLoadouts', undefined, null);
-    const canonical = Ui.combatUiState.tab === 'regions'
-      ? view
-      : Ui.safeQuery('combat', { tab: 'regions' }, null);
 
     // ── 战斗进行中：切到独立战斗界面（隐藏页签，逐帧增量更新）──
-    const activeBattle = (view && view.active) ||
-      (canonical && canonical.active);
+    const target = Ui.combatUiState.gateTarget;
+    if (target && view) {
+      Ui.combatUiState.gateTarget = null;
+      if (!view.active && target.tab === Ui.combatUiState.tab) {
+        if (target.tab === 'regions') {
+          openRegionDetailModal((view.regions || []).find(row => row.id === target.id), view, target.targetId);
+        } else {
+          openDungeonDetailModal((view.dungeons || []).find(row => row.id === target.id), view);
+        }
+      }
+    }
+    const activeBattle = view && view.active;
     if (activeBattle && (activeBattle.player ||
         activeBattle.layout === 'vertical-team')) {
       closeRegionDetailModal();
       closeDungeonDetailModal();
       refs.combatTabs.style.display = 'none';
       refs.combatSignature = null; // 退出战斗后强制重建列表页
-      renderBattleScreen(host, activeBattle, loadouts);
+      renderBattleScreen(host, activeBattle);
       return;
     }
     refs.combatTabs.style.display = '';
@@ -2163,8 +2154,8 @@
 
     // 轻量结构签名：避免整份 combat/loadouts JSON.stringify。
     // 重伤 remainingSeconds 只走 refreshInjuryCountdown，不进签名。
-    const signature = combatListSignature(view, canonical, loadouts);
-    refreshInjuryCountdown(host, view, canonical);
+    const signature = combatListSignature(view);
+    refreshInjuryCountdown(host, view);
     if (refs.combatSignature === signature) {
       if (Ui.combatUiState.tab === 'regions') syncRegionDetailModal(view);
       if (Ui.combatUiState.tab === 'dungeons') syncDungeonDetailModal(view);
@@ -2176,11 +2167,8 @@
       Ui.buildReserve(host, 'combat-unavailable', '战斗', '战斗数据暂不可用');
       return;
     }
-    renderPendingLoot(
-      host,
-      view.pendingLoot || (canonical && canonical.pendingLoot)
-    );
-    renderInjury(host, view.injury || (canonical && canonical.injury));
+    renderPendingLoot(host, view.pendingLoot);
+    renderInjury(host, view.injury);
     if (Ui.combatUiState.tab === 'dungeons') {
       closeRegionDetailModal();
       renderDungeonCards(host, view);

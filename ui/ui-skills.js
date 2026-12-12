@@ -6,8 +6,9 @@
     'use strict';
 
   function buildProduction(navName, c) {
-    const info = Ui.api().queries.skillPage(navName);
     const refs = Ui.contentState.refs;
+    refs.recipeFilter = refs.recipeFilter || { page: 0, search: '' };
+    const info = Ui.api().queries.skillPage(navName, refs.recipeFilter);
     refs.skillNavName = navName;
     Ui.buildSkillHead(c, info, 'production-page');
     if (!Array.isArray(info.recipes)) {
@@ -24,33 +25,59 @@
       refs.legacyProduction = true;
       return;
     }
-    refs.pageStructure = Ui.productionTopology(info);
-    const grid = Ui.el('div', 'action-grid skill-tile-grid', c);
-    refs.recipeCards = {};
+    const tools = Ui.el('div', 'recipe-tools', c);
+    const label = Ui.el('label', 'recipe-search', tools, '搜索配方');
+    const search = Ui.el('input', '', label);
+    search.type = 'search';
+    search.value = refs.recipeFilter.search;
+    const pager = Ui.el('div', 'recipe-pager', tools);
+    const prev = Ui.el('button', 'small-btn', pager, '上一页');
+    const status = Ui.el('span', '', pager);
+    status.setAttribute('aria-live', 'polite');
+    const next = Ui.el('button', 'small-btn', pager, '下一页');
+    refs.recipeControls = { prev, next, status };
+    refs.recipeGrid = Ui.el('div', 'action-grid skill-tile-grid', c);
+    search.addEventListener('input', function () {
+      refs.recipeFilter.search = search.value;
+      refs.recipeFilter.page = 0;
+      liveProduction(navName);
+    });
+    prev.addEventListener('click', function () { refs.recipeFilter.page--; liveProduction(navName); });
+    next.addEventListener('click', function () { refs.recipeFilter.page++; liveProduction(navName); });
+    renderRecipes(refs, info, navName);
+  }
+
+  function renderRecipes(refs, info, navName) {
+    const page = info.pagination || { index: 0, pages: 1 };
+    refs.recipeFilter.page = page.index;
+    const keys = info.recipes.map(recipe => recipe.recipeId).join('|');
+    const controls = refs.recipeControls;
+    const pageLabel = (page.index + 1) + ' / ' + page.pages;
+    if (controls.status.textContent !== pageLabel) {
+      controls.status.textContent = pageLabel;
+      controls.prev.disabled = page.index === 0;
+      controls.next.disabled = page.index + 1 === page.pages;
+    }
+    if (refs.recipeKeys !== keys) {
+      refs.recipeKeys = keys;
+      refs.recipeGrid.innerHTML = '';
+      refs.recipeCards = {};
+      info.recipes.forEach(function (recipe) {
+        refs.recipeCards[recipe.recipeId] = Ui.createSkillActionTile(refs.recipeGrid, 'recipe-card');
+      });
+      if (!keys) Ui.el('p', '', refs.recipeGrid, '没有匹配的配方');
+    }
     info.recipes.forEach(function (recipe) {
-      const tile = Ui.createSkillActionTile(
-        grid,
-        'recipe-card' + (recipe.unlocked ? '' : ' locked')
-      );
-      refs.recipeCards[recipe.recipeId] = tile;
-      Ui.updateProductionCard(tile, recipe, info.title || navName);
+      Ui.updateProductionCard(refs.recipeCards[recipe.recipeId], recipe, navName);
     });
   }
 
   function liveProduction(navName) {
-    const info = Ui.api().queries.skillPage(navName);
     const refs = Ui.contentState.refs;
+    const info = Ui.api().queries.skillPage(navName, refs.recipeFilter);
     Ui.updateSkillHead(info);
     if (refs.legacyProduction || !Array.isArray(info.recipes)) return;
-    if (refs.pageStructure !== Ui.productionTopology(info)) {
-      Ui.rebuildContent(navName);
-      return;
-    }
-    info.recipes.forEach(function (recipe) {
-      const ref = refs.recipeCards[recipe.recipeId];
-      if (!ref) return;
-      Ui.updateProductionCard(ref, recipe, info.title || navName);
-    });
+    renderRecipes(refs, info, navName);
     Ui.updateSkillActionModal();
   }
 

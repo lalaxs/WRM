@@ -44,6 +44,8 @@
   // A signature certifies only bytes previously committed by this adapter.
   // External edits still go through full acceptance; no mutable tree is cached.
   const committedSignatures = new WeakMap();
+  const runtimeNpcCaches = new WeakMap();
+  const lastStorageText = new WeakMap();
 
   function own(value, key) {
     return Object.prototype.hasOwnProperty.call(value, key);
@@ -989,6 +991,18 @@
         delete comparablePlayer.metPlayer;
       }
       const normalizedPlayer = cloneJson(normalized.player, null);
+      // Earlier v5 saves were created before the late-loaded alchemy catalog was
+      // registered. Missing, untrained recipe progress can be initialized on load.
+      const savedAlchemy = comparablePlayer && comparablePlayer.mastery && comparablePlayer.mastery.alchemy;
+      const currentAlchemy = normalizedPlayer && normalizedPlayer.mastery && normalizedPlayer.mastery.alchemy;
+      if (record(savedAlchemy) && record(currentAlchemy)) {
+        for (const id of Object.keys(currentAlchemy)) {
+          const progress = currentAlchemy[id];
+          if (!own(savedAlchemy, id) && progress && progress.level === 1 && progress.xp === 0) {
+            delete currentAlchemy[id];
+          }
+        }
+      }
       if (allowStage3 && record(normalizedPlayer)) {
         delete normalizedPlayer.realmStage;
         delete normalizedPlayer.xiwei;
@@ -1142,8 +1156,23 @@
   }
 
   function load(adapter, now) {
-    const primary = safeLoad(adapter, SNAPSHOT_KEY);
-    const backup = safeLoad(adapter, BACKUP_KEY);
+    // A failed storage read must reach startup's retry gate. Only an absent key
+    // or unreadable JSON can fall through to the other slot.
+    let protectUnreadable = false;
+    function readSlot(key) {
+      if (adapter && adapter.jsonTextStorage === true) {
+        const text = adapter.readSaveText(key);
+        if (text == null) return null;
+        const parsed = parseStoredText(text);
+        const version = parsed && parsed.schemaVersion;
+        // Explicit older versions follow the existing fresh-start policy.
+        if (!(Number.isInteger(version) && version < SCHEMA_VERSION)) protectUnreadable = true;
+        return parsed;
+      }
+      return safeLoad(adapter, key);
+    }
+    const primary = readSlot(SNAPSHOT_KEY);
+    const backup = readSlot(BACKUP_KEY);
     const futureVersion = highestFutureSchemaVersion(primary, backup);
     const primaryResult = acceptSnapshot(primary, now);
     if (primaryResult) {
@@ -1179,10 +1208,15 @@
         writeProtected: true
       });
     }
+    if (protectUnreadable) {
+      const error = new Error('No readable save checkpoint');
+      error.code = 'invalid-checkpoints';
+      throw error;
+    }
     return emptyLoadResult(now);
   }
 
-  function createRuntimeSnapshot(input, now) {
+  function createRuntimeSnapshot(input, now, adapter) {
     const base = {
       schemaVersion: SCHEMA_VERSION,
       savedAt: finiteNumber(now, Date.now(), 0),
@@ -1195,16 +1229,69 @@
       offlineLimitSeconds: input.offlineLimitSeconds,
       systems: input.systems,
       pendingOfflineReport: normalizeStage2PendingEnvelope(input, now),
-      reportArchive: input.reportArchive || [],
+      reportArchive: normalizeStage2ReportList(input.reportArchive, now),
       processedThroughMs: input.processedThroughMs,
       lastActionStop: input.lastActionStop || null
     };
     const records = base.systems && base.systems.npcs && base.systems.npcs.records;
-    return Stage4State.normalize(records && Object.keys(records).length > 0
-      ? base : Stage4State.ensureWorldPopulation(base));
+    let cache = runtimeNpcCaches.get(adapter);
+    if (!cache) {
+      cache = new Map();
+      runtimeNpcCaches.set(adapter, cache);
+    }
+    return Stage4State.normalizeDetached(records && Object.keys(records).length > 0
+      ? base : Stage4State.ensureWorldPopulation(base), undefined, cache);
+  }
+
+  function parseStoredText(text) {
+    try { return text == null ? null : JSON.parse(text); }
+    catch (error) { return null; }
+  }
+
+  function commitRuntimeText(adapter, input, now) {
+    // Compare the exact bytes in storage, so edits from other tabs still go through
+    // schema validation. Rotate the *persisted* primary, never a live object.
+    try {
+      const primary = adapter.readSaveText(SNAPSHOT_KEY);
+      let backup = adapter.readSaveText(BACKUP_KEY);
+      const known = lastStorageText.get(adapter);
+      const knownPrimary = known && known.primary === primary;
+      const previous = knownPrimary ? null : parseStoredText(primary);
+      if (futureSchemaVersion(previous) != null ||
+          ((!known || known.backup !== backup) &&
+           futureSchemaVersion(parseStoredText(backup)) != null)) return null;
+      const snapshot = createRuntimeSnapshot(input, now, adapter);
+      const next = JSON.stringify(snapshot);
+      const accepted = !knownPrimary && previous ? acceptSnapshot(previous, now) : null;
+      const rotate = knownPrimary ? primary : accepted ? JSON.stringify(accepted.snapshot) : null;
+      const originalBackup = backup;
+      try {
+        if (rotate !== null && rotate !== backup) {
+          adapter.writeSaveText(BACKUP_KEY, rotate);
+          backup = rotate;
+        }
+        adapter.writeSaveText(SNAPSHOT_KEY, next);
+      } catch (error) {
+        // A larger rotation can consume space that the new primary needs. Keep
+        // the earlier, independently loadable checkpoint and retry the primary once.
+        if (!error || error.name !== 'QuotaExceededError' || !originalBackup ||
+            !rotate || rotate.length <= originalBackup.length ||
+            !acceptSnapshot(parseStoredText(originalBackup), now)) return null;
+        if (backup !== originalBackup) adapter.writeSaveText(BACKUP_KEY, originalBackup);
+        backup = originalBackup;
+        adapter.writeSaveText(SNAPSHOT_KEY, next);
+      }
+      lastStorageText.set(adapter, { primary: next, backup });
+      return loadView(Object.assign({}, snapshot));
+    } catch (error) {
+      return null;
+    }
   }
 
   function commit(adapter, input, now, runtimeOwned) {
+    if (runtimeOwned && adapter && adapter.jsonTextStorage === true) {
+      return commitRuntimeText(adapter, input, now);
+    }
     const previous = safeLoad(adapter, SNAPSHOT_KEY);
     const previousBackup = safeLoad(adapter, BACKUP_KEY);
     if (futureSchemaVersion(previous) != null ||
@@ -1212,7 +1299,7 @@
       return null;
     }
     const snapshot = runtimeOwned
-      ? createRuntimeSnapshot(input, now) : createSnapshot(input, now);
+      ? createRuntimeSnapshot(input, now, adapter) : createSnapshot(input, now);
     const previousData = snapshotRecord(previous);
     const canCache = adapter !== null &&
       (typeof adapter === 'object' || typeof adapter === 'function');

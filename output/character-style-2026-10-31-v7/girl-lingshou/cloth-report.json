@@ -1,0 +1,45 @@
+{
+  "part": {
+    "registration": {
+      "goodMatches": 151,
+      "inliers": 66,
+      "scale": 0.9218166708329851,
+      "offset720": [
+        34.54063760728026,
+        61.18470162546001
+      ],
+      "medianResidual720": 2.6276025339283136,
+      "maxResidual720": 6.548275197031726,
+      "method": "shared visible art features versus full master; uniform scale and translation"
+    },
+    "source": "girl-lingshou/sources-clean/cloth.png",
+    "sourceToNativeMatrix": [
+      [
+        0.3530495259139698,
+        0.0,
+        -39.0032258185273
+      ],
+      [
+        0.0,
+        0.3530495259139698,
+        30.409549620144503
+      ]
+    ],
+    "rawSource": "girl-lingshou/sources/cloth-board.png",
+    "fixedCanvasCropSourceBox": [
+      0,
+      158,
+      1254,
+      1099
+    ],
+    "reusedFrom": "V5 low-neck cloth, byte-identical"
+  },
+  "neck": {
+    "centerSkinBelowChin": 85,
+    "skinWidth": {
+      "280": 67,
+      "290": 69,
+      "300": 77
+    }
+  }
+}

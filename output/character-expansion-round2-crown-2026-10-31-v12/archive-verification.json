@@ -1,0 +1,16 @@
+{
+  "revision": "round2-crown-v12",
+  "sets": 10,
+  "correctedHairSets": 7,
+  "runtimeLayers": 30,
+  "allTenGarmentsByteIdenticalToV11": true,
+  "unchangedFemaleHairSets": 3,
+  "selectedSources": 40,
+  "promptRecords": 66,
+  "archiveEntries": 257,
+  "crcErrors": null,
+  "runtimeAndCleanSourceHashesVerified": true,
+  "allPromptSourceCopiesExactAndReferencesPresent": true,
+  "zipBytes": 93945726,
+  "zipSha256": "6e9dd198070814763263037995c3857827fa2d6baaaaa9870400c0968427c8d8"
+}

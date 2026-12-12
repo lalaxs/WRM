@@ -1,0 +1,33 @@
+[
+  {
+    "key": "boy-taixuan-02/hair_qian",
+    "id": "boy-taixuan-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/references/hair_qian-before-layer-cleanup.png",
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/sources/master-board.png"
+    ],
+    "prompt": "Use case: background-extraction + precise-object-edit. Image1 is the EDIT TARGET: an extracted hair layer on real transparency with four numbered corner circles. Preserve full source canvas, all corner circles, art position/scale, exact existing dark muted 2D linework, color and shadows. No rescale/recenter/stretch/recolor. Correct ONLY the layer-separation error described below. Image2 is the corrected complete master, a placement/identity reference only; output no face/skin/neck/cloth. Alpha0 unused background, no checkerboard/backing/text. FRONT HAIR LAYER CORRECTION. The highest oval folded/looped tuft above the broad front crown is the REAR ponytail root, wrongly copied into this front layer. REMOVE that entire upper rear loop and its connecting rear sweep; it belongs exclusively in rear. In the complete master it is above and behind the dark-iron rectangular clasp, and the actual MAIN FRONT crown begins directly BELOW that clasp. Preserve the full tall substantial brushed-back MAIN FRONT crown below the clasp: its broad convex lifted root arches, fixed open-forehead hairline with no M forelocks, both complete slim temple roots and long left/short right wisps. Preserve the main-crown envelope height, shape and thickness; do not flatten it. This layer must contain ONLY main FRONT crown plus forehead/temple locks; no bun/ponytail root, clasp, back tail or detached upper mound. Keep all existing front edges intact; no face/ear-shaped notch."
+  },
+  {
+    "key": "boy-taixuan-02/hair_hou",
+    "id": "boy-taixuan-02",
+    "part": "hair_hou",
+    "refs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/references/hair_hou-before-layer-cleanup.png",
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/boy-taixuan-02/sources/master-board.png"
+    ],
+    "prompt": "Use case: background-extraction + precise-object-edit. Image1 is the EDIT TARGET: an extracted hair layer on real transparency with four numbered corner circles. Preserve full source canvas, all corner circles, art position/scale, exact existing dark muted 2D linework, color and shadows. No rescale/recenter/stretch/recolor. Correct ONLY the layer-separation error described below. Image2 is the corrected complete master, a placement/identity reference only; output no face/skin/neck/cloth. Alpha0 unused background, no checkerboard/backing/text. REAR HAIR LAYER CORRECTION. The original extraction wrongly retained the recognisable front swept fringe and cut out a large face-shaped opening. REMOVE ALL front fringe/forehead hairline, forward-facing center-part fans, scalloped forelocks and temple wisps. Keep the exact high rear ponytail root, dark-iron rectangular clasp and long split rear tail shown in Image2. Reconstruct the hidden posterior head behind the face as ONE SOLID CLOSED gently rounded dark hair mass, with quiet backward-gathering line flow toward the ponytail; fill the face opening with hair. This is a BACK layer: no face-shaped opening, no visible forehead bangs or two descending front fans. Its upper posterior envelope meets the tall front crown smoothly while staying behind it, and lower head mass narrows naturally toward the nape. Keep the correct long rear tail flowing to viewer-left and the original flat portrait-bottom cutoff from Image2, no rounded/shortened end. No foreground temple whiskers, skin, ears, neck or garment."
+  },
+  {
+    "key": "girl-qingyin-02/hair_qian",
+    "id": "girl-qingyin-02",
+    "part": "hair_qian",
+    "refs": [
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/references/hair_qian-before-layer-cleanup.png",
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/sources/master-board.png",
+      "C:/Users/WINDOWS/Desktop/我在修仙界万人迷/output/character-expansion-round2-crown-2026-10-31-v12/girl-qingyin-02/references/v11-front-layer-reference.png"
+    ],
+    "prompt": "Use case: background-extraction + precise-object-edit. Image1 is the EDIT TARGET: an extracted hair layer on real transparency with four numbered corner circles. Preserve full source canvas, all corner circles, art position/scale, exact existing dark muted 2D linework, color and shadows. No rescale/recenter/stretch/recolor. Correct ONLY the layer-separation error described below. Image2 is the corrected complete master, a placement/identity reference only; output no face/skin/neck/cloth. Alpha0 unused background, no checkerboard/backing/text. FRONT HAIR LAYER CORRECTION. The wide long lower curtains that descend from both ear areas to the shoulders/chest are POSTERIOR hair and were wrongly retained in this FRONT layer. Remove those two broad long lower curtains entirely from the front layer. Keep the exact newly RAISED main crown and softly parted forehead panels, their forehead opening, lifted root arches and complete attached ear-side roots. Keep ONLY the slender naturally curling tapered temple wisps near the sides of the cheeks/jaw, ending above shoulder level with coherent two-sided edges. Image3 is ONLY the old V11 front layer showing the correct lower wisps and layer membership: preserve that narrow lower-wisp logic, but KEEP the taller crown from Image1/2, never copy the old low crown height. No long rear hair strips over the neck/collar, no bun/ornaments, no face-shaped clipping or gaps at ear-side roots. Do not alter the crown height or hairline while removing the mistakenly included rear curtains."
+  }
+]

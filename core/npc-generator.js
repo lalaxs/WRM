@@ -2,12 +2,14 @@
   'use strict';
   const api = typeof module === 'object' && module.exports
     ? factory(
+      require('./lineages.js'),
       require('./random.js'),
       require('../content/equipment.js'),
       require('./equipment.js'),
       require('./dns.js')
     )
     : factory(
+      root && root.Lineages,
       root && root.GameRandom,
       root && root.EquipmentContent,
       root && root.Equipment,
@@ -16,6 +18,7 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else if (root) root.NpcGenerator = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function (
+  Lineages,
   GameRandom,
   EquipmentContent,
   Equipment,
@@ -811,6 +814,7 @@
         identity: {
           name: name.value,
           gender: gender.id,
+          speciesId: Lineages.born(id + ':' + appearance.featureId),
           appearance: {
             buildId: appearance.buildId,
             faceId: appearance.faceId,
@@ -819,6 +823,7 @@
           }
         },
         ageYears: ageYears,
+        demonic: Lineages.normalizeDemonic(null),
         ageRemainderSeconds: 0,
         lifespanYears: lifespanYears,
         realmStage: realm.value.realmStage,

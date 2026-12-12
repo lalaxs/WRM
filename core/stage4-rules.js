@@ -51,6 +51,7 @@
   }
 
   function replace(target, source) {
+    if (target === source) return;
     Object.keys(target).forEach(function (key) { delete target[key]; });
     Object.keys(source).forEach(function (key) { target[key] = source[key]; });
   }
@@ -107,7 +108,7 @@
         throw new TypeError('Stage 3 rules.' + name + ' is required');
       }
     });
-    function start(state, key, nowMs) {
+    function start(state, key, nowMs, options) {
       if (state &&
           state.player &&
           ((state.player.lifecycle &&
@@ -121,7 +122,7 @@
         };
       }
       if (typeof key !== 'string' || key.indexOf('social:') !== 0) {
-        return baseRules.start(state, key, nowMs);
+        return baseRules.start(state, key, nowMs, options);
       }
       const action = Social.parseActionKey(key);
       if (!action) {
@@ -184,11 +185,9 @@
       }
       if (!state.player.flags) state.player.flags = {};
       state.player.flags.completedFirstAction = true;
-      const offered = SectSimulation.onFirstActionCompleted(
-        state,
-        worldHelpers(helpers)
-      );
-      if (offered && offered.ok) replace(state, offered.state);
+      const membership = state.systems.sects && state.systems.sects.player;
+      if (!membership || membership.choiceEventOffered || membership.sectId) return;
+      SectSimulation.onFirstActionCompleted(state, worldHelpers(helpers), { inPlace: true });
     }
 
     function recordSocial(report, value, action) {
@@ -695,7 +694,7 @@
         cal.monthAccumulator = finite(cal.monthAccumulator, 0) -
           months * WorldMonth.MONTH_REAL_SECONDS;
         // 长离线一次 resolve 可推进多月；超额由 advanceMonths / offlineMonthBudget
-        // 封顶（见 WorldCalendar.OFFLINE_MONTH_CAP），只推日历与年龄。
+        // 封顶（见 WorldCalendar.OFFLINE_MONTH_CAP），只推日历，避免与 NPC 生命周期重复计时。
         if (typeof WorldMonth.advanceMonths === 'function') {
           WorldMonth.advanceMonths(
             state,
@@ -718,6 +717,7 @@
 
     return Object.freeze({
       rules: rules,
+      flushOfflineNpcProgress,
       lanes: Object.freeze(
         baseRuntime.lanes.concat([
           benefitLane,

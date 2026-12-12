@@ -15,9 +15,11 @@ const NIE = (typeof require !== 'undefined')
   ? require('./nie-manifest.js')
   : (typeof NIE_MANIFEST !== 'undefined' ? NIE_MANIFEST : null);
 
-const HairRules = (typeof require !== 'undefined')
+const HairRulesFactory = (typeof require !== 'undefined')
   ? require('./nie-hair-rules.js')
   : (typeof NieHairRules !== 'undefined' ? NieHairRules : null);
+const HairRules = HairRulesFactory && typeof HairRulesFactory.create === 'function'
+  ? HairRulesFactory.create(NIE) : HairRulesFactory;
 
 // 资源基址：真机为 ''（包内根目录）；浏览器垫片由 index.html 设为 '../'
 const ASSET_BASE = (typeof window !== 'undefined' && window.NIE_ASSET_BASE)
@@ -28,27 +30,8 @@ const CATS = [
   'hair_hou', 'cloth', 'body', 'mouth', 'nose', 'eyes', 'hair_qian', 'deco'
 ];
 
-// 0.5 主题配色
-// 改色只需动这里一处。详见《云隐小师妹_美术UI规范.md》。
-// 背景天空渐变 —— 单一真相取自 styles-shell.css 的 --sky-top / --sky-bottom，
-// 与 DOM UI 的 :root 调色板同源，避免"双调色板"色差。
-function readSkyColors() {
-  try {
-    const cs = getComputedStyle(document.documentElement);
-    return {
-      top: (cs.getPropertyValue('--sky-top') || '').trim() || '#FBF9FF',
-      bottom: (cs.getPropertyValue('--sky-bottom') || '').trim() || '#E3D6F7'
-    };
-  } catch (e) { return { top: '#FBF9FF', bottom: '#E3D6F7' }; }
-}
-
-// 1. 上屏画布 + 画笔（由 index.html 的 <canvas id="game"> 提供，platform.js 管理尺寸）
-const canvas = Platform.canvas;
-const ctx = Platform.ctx;
-
 // 适配变量（真机从系统信息拿，浏览器垫片给真值）
-let W = 420, H = 820, dpr = 1, scale = 1, safeTop = 20, S = 1;
-let bgGrad = null, bgGradH = 0;   // 背景渐变缓存（尺寸变化时重建）
+let W = 420, H = 820, scale = 1, safeTop = 20, S = 1;
 
 // Production and tests share the complete topology in RuntimeModules.
 const stage2Bootstrap = {
@@ -596,7 +579,7 @@ for (const k in SKILL_PAGES) SKILL_TITLE[SKILL_PAGES[k].skill] = SKILL_PAGES[k].
 // 6. 左侧导航（可拖动滚动列表：标签多时上下拖拽查看）
 // 古风浅紫少女风精修：竖向渐变侧栏 + 选中渐变 + 左选中条 + 右指向三角 + 仙珠装饰
 const NAV = [
-  '洞府', '背包', '装备', '商城', '事件', '战斗', '宗门', '天下',
+  '洞府', '背包', '装备', '事件', '战斗', '宗门', '天下',
   '关系', '设置', '采药', '采矿', '伐木', '钓鱼', '炼丹', '炼器', '烹饪',
   '符箓'
 ];
@@ -790,13 +773,17 @@ if (runtimeRoot) {
   runtimeRoot.refreshStage3CombatRuntime = refreshStage3CombatRuntime;
 }
 
-const stage2ProductionQuery = stage2Bootstrap.Production.create({
-      RecipeContent: stage2Bootstrap.RecipeContent,
-      Inventory: stage2Bootstrap.Inventory,
-      SkillProgression: stage2Bootstrap.SkillProgression,
-      GameRandom: stage2Bootstrap.GameRandom,
-      Equipment: equipmentBootstrap.Equipment
-    });
+function buildProductionQuery() {
+  return stage2Bootstrap.Production.create({
+    RecipeContent: stage2Bootstrap.RecipeContent,
+    Inventory: stage2Bootstrap.Inventory,
+    SkillProgression: stage2Bootstrap.SkillProgression,
+    GameRandom: stage2Bootstrap.GameRandom,
+    Equipment: equipmentBootstrap.Equipment
+  });
+}
+
+let stage2ProductionQuery = buildProductionQuery();
 
 function resName(k) {
   return ({ yaocai: '药材', lingkuang: '灵矿', muliao: '木料', shicai: '食材', faqi: '法器', hujia: '护甲', shanshi: '膳食', fu: '符箓', caiqing: '才情',
@@ -936,6 +923,7 @@ function commandResult(ok, code, changed, message, data) {
 }
 
 function replaceCandidateModel(candidate, nextModel) {
+  if (candidate === nextModel) return;
   Object.keys(candidate).forEach(function (field) {
     delete candidate[field];
   });
@@ -1427,33 +1415,19 @@ function render() {
   } catch (err) {
     console.error('[render] runtime frame error:', err && err.stack ? err.stack : err);
   }
+  if (document.hidden) {
+    requestAnimationFrame(render);
+    return;
+  }
 
   // 仅开新查询帧；不要每帧清 TTL——否则 stage2QueryModel 跨帧缓存形同虚设。
   // 写路径（applyModelToRuntime / persist）会自行 invalidate。
   beginQueryModelFrame();
 
   const uiDriven = !!(window.UI && window.UI.renderGame);
-  const gamePhase = state.phase === 'game';
 
   try {
     if (state.dirty) composite();        // 仅变化时合成一次
-    // 游戏态 UI 已全屏盖住主 canvas（立绘在头像小画布），跳过每帧清屏填天空。
-    if (!(uiDriven && gamePhase)) {
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const ph = canvas.height / dpr;
-      if (!bgGrad || bgGradH !== ph) {
-        bgGrad = ctx.createLinearGradient(0, 0, 0, ph);
-        const sky = readSkyColors();
-        bgGrad.addColorStop(0, sky.top);
-        bgGrad.addColorStop(1, sky.bottom);
-        bgGradH = ph;
-      }
-      ctx.clearRect(0, 0, canvas.width / dpr, ph);
-      ctx.fillStyle = bgGrad;
-      ctx.fillRect(0, 0, canvas.width / dpr, ph);
-      var v = Platform.view;
-      ctx.setTransform(dpr * v.scale, 0, 0, dpr * v.scale, v.offsetX * dpr, v.offsetY * dpr);
-    }
   } catch (err) {
     console.error('[render] canvas compose error:', err && err.stack ? err.stack : err);
   }
@@ -1505,7 +1479,6 @@ const bootGame = function bootGame() {
   Platform.getSystemInfoAsync({
     success(res) {
       var v = Platform.view;
-      dpr = v.dpr || res.pixelRatio || 1;
       safeTop = v.safeTop || (res.safeArea ? res.safeArea.top : 0);
       S = v.scale || 1;                        // 等比缩放（platform.js 已算好）
       W = DW; H = v.logicalH || DH;            // 逻辑宽度固定 420，高度随屏幕动态
@@ -1527,9 +1500,22 @@ const bootGame = function bootGame() {
       }
       function beginStartupAfterContent() {
         try {
+          stage2ProductionQuery = buildProductionQuery();
           refreshStage3CombatRuntime();
           const now = Date.now();
-          const loaded = SaveSystem.load(Platform, now);
+          let loaded;
+          try {
+            loaded = SaveSystem.load(Platform, now);
+          } catch (error) {
+            state._persistenceIssue = {
+              kind: 'storage', message: error && error.code === 'invalid-checkpoints'
+                ? '存档校验失败，已保留本地数据，请恢复备份后重试' : '暂时无法读取本地存档，请重试',
+              error: String(error && error.message || error), canRetry: true
+            };
+            state._startupRetry = beginStartupContent;
+            startStartupRender();
+            return;
+          }
           if (snapshotNeedsCombatRuntime(loaded.snapshot) &&
               typeof LazyContent !== 'undefined' && LazyContent &&
               typeof LazyContent.ensureCombatRuntime === 'function') {
@@ -1592,7 +1578,8 @@ const bootGame = function bootGame() {
             canRetry: false
           };
         } else if (loaded.needsRepair) {
-          if (!persistModel(model, save.savedAt)) {
+          const repaired = persistModel(model, save.savedAt);
+          if (!repaired) {
             persistenceRecovery.hold({
               kind: 'repair',
               message: '存档修复保存失败，请重试',
@@ -1602,10 +1589,7 @@ const bootGame = function bootGame() {
               resumeStartupAt: now
             });
           } else {
-            scheduleStartupOfflineSettle(
-              SaveSystem.load(Platform, now).snapshot,
-              now
-            );
+            scheduleStartupOfflineSettle(repaired, now);
           }
         } else {
           scheduleStartupOfflineSettle(save, now);
@@ -1614,10 +1598,20 @@ const bootGame = function bootGame() {
         state._last = now;
         state._hiddenAt = null;
         state._nextAutosaveAt = now + 30000;
-        window.addEventListener('pagehide', () => flushLifecycle(Date.now()));
+        function releaseHiddenArt() {
+          releaseAppearanceCaches();
+          if (window.XiuxianUi && window.XiuxianUi.trimContentPages) {
+            if (window.XiuxianUi.pausePersonList) window.XiuxianUi.pausePersonList(window.XiuxianUi.contentState.refs);
+            window.XiuxianUi.trimContentPages(1);
+          }
+        }
+        window.addEventListener('pagehide', () => {
+          try { flushLifecycle(Date.now()); } finally { releaseHiddenArt(); }
+        });
         window.addEventListener('beforeunload', () => flushLifecycle(Date.now()));
         document.addEventListener('visibilitychange', () => {
-          handleVisibilityChange(!!document.hidden, Date.now());
+          try { handleVisibilityChange(!!document.hidden, Date.now()); }
+          finally { if (document.hidden) releaseHiddenArt(); }
         });
         state.dirty = true;
         // 折中态：仅预创建广告对象（mock 环境下为本地假广告），不展示、不发奖。
@@ -1652,8 +1646,16 @@ function getPlayer() { return ensurePlayer(state.player); }
 // 顶栏信息（名字 / 4 资源药丸 / 境界 / 经验条 / 突破可否）
 function getTopInfo() {
   const p = getPlayer();
-  const st = p.realmStage || 0;
-  const cur = REALM_TABLE[st] || REALM_TABLE[0];
+  // 运行时不一定保留旧版 xiwei / realmStage，顶栏与突破使用同一份权威进度。
+  const progress = p.breakthrough || {};
+  const realm = stage3Bootstrap.RealmContent.getRealm(progress.realmId) ||
+    stage3Bootstrap.RealmContent.getRealm('qi-1');
+  const transition = stage3Bootstrap.RealmContent.getTransition(realm.id);
+  const cultivation = Number.isFinite(progress.cultivation)
+    ? Math.max(0, progress.cultivation)
+    : 0;
+  const need = transition ? transition.cultivationNeed : 0;
+  const completedGates = p.combatProgress && p.combatProgress.completedGates;
   let calendarLabel = '';
   if (stage4Bootstrap && stage4Bootstrap.WorldMonth &&
       typeof stage4Bootstrap.WorldMonth.calendarLabel === 'function' &&
@@ -1671,12 +1673,13 @@ function getTopInfo() {
     }
   }
   return {
-    name: p.name, realm: p.realm, xiwei: p.xiwei, need: cur.need,
+    name: p.name, realm: realm.name, xiwei: cultivation, need: need,
     shouyuan: p.shouyuan, shouMax: p.shouMax,
     pills: { mood: p.mood, jingqi: p.jingqi, lingshi: p.lingshi, shengwang: p.shengwang },
     lingyu: p.lingyu,   // 付费货币（仅商城展示，数据预留）
     calendarLabel: calendarLabel,
-    canBreak: p.xiwei >= cur.need && (cur.dan ? (p.inventory.stacks[cur.dan] || 0) >= 1 : true)
+    canBreak: !!(transition && cultivation >= need &&
+      completedGates && completedGates[transition.gate.id] === true)
   };
 }
 
@@ -1972,11 +1975,11 @@ function stage2ProductionBonuses(model, skillId) {
   };
 }
 
-function stage2RecipeCards(model, page, bonuses) {
+function stage2RecipeCards(model, page, bonuses, definitions) {
   const player = model.player;
   const inventory = player.inventory;
   const progress = stage2Progress(player, page.skillId);
-  return stage2Bootstrap.RecipeContent.list(page.skillId).map(
+  return definitions.map(
     function (recipe) {
       const mastery = stage2Mastery(
         player,
@@ -1985,9 +1988,10 @@ function stage2RecipeCards(model, page, bonuses) {
       );
       const unlocked = progress.level >= recipe.unlockLevel;
       const duration = unlocked
-        ? stage2ProductionQuery.getDuration(
-            player,
+        ? stage2ProductionQuery.durationAtLevels(
             recipe.id,
+            progress.level,
+            mastery.level,
             bonuses
           )
         : recipe.baseSeconds;
@@ -2287,6 +2291,7 @@ function displayCountRows(counts, nameForId) {
 function retreatDisplayName(reason) {
   const names = {
     player_defeated: '重伤撤退',
+    team_defeated: '队伍全灭',
     supply_exhausted: '补给耗尽撤退',
     inventory_full: '背包已满，战利品待领取'
   };
@@ -2425,11 +2430,12 @@ function offlineSummaryView(reports, model) {
 }
 
 // Module wiring is deferred until every script has registered its factory.
-let normalizeParts, appearanceIndices, appearanceCounts, composite, randomNieParts, drawCharacterAppearance, drawCharacter;
+let normalizeParts, appearanceIndices, appearanceCounts, composite, randomNieParts, portraitLayout, drawCharacterAppearance, drawCharacter, releaseAppearanceCaches;
 let isPersistenceLocked, getPersistenceStatus, setPersistenceIssue, persistenceRecovery, persistCurrentModel, persist, persistModel, persistSafely, commitModel, acknowledgeOffline, closeOffline, retryPersistence;
 let simulateModel, PerfStats, advanceRuntime, getLastSimulationReport, advanceGameplay, normalizeStartupModel, sanitizeTimeCursorMs, kickEnsureCombatRuntime, snapshotNeedsCombatRuntime, settleStartupOffline, formatOfflineSettleProgress, scheduleStartupOfflineSettle, runRuntimeFrame, stepCatchup, advanceHidden, handleVisibilityChange, flushLifecycle;
 const initializeGameServices = function initializeGameServices() {
-  ({ normalizeParts, appearanceIndices, appearanceCounts, composite, randomNieParts, drawCharacterAppearance, drawCharacter } = GameAppearance.create({
+  ({ normalizeParts, appearanceIndices, appearanceCounts, composite, randomNieParts, portraitLayout, drawCharacterAppearance, drawCharacter, releaseCaches: releaseAppearanceCaches } = GameAppearance.create({
+    thumbnails: typeof NIE_THUMBNAILS === 'undefined' ? null : NIE_THUMBNAILS,
     get ASSET_BASE() { return typeof ASSET_BASE === 'undefined' ? undefined : ASSET_BASE; },
     get CATS() { return typeof CATS === 'undefined' ? undefined : CATS; },
     get HairRules() { return typeof HairRules === 'undefined' ? undefined : HairRules; },
